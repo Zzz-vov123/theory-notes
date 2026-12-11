@@ -17,11 +17,6 @@ class Handler(SimpleHTTPRequestHandler):
         if any(part.startswith('.') for part in unquote(self.path.split('?')[0]).split('/') if part):
             self.send_error(404)
             return
-        if self.path == '/':
-            self.send_response(302)
-            self.send_header('Location', '/%E7%BD%91%E9%A1%B5/')
-            self.end_headers()
-            return
         super().do_GET()
 
     def end_headers(self):

@@ -242,7 +242,7 @@ app.addEventListener('click', async event => {
 async function init() {
   try {
     // 相对地址同时适用于本地和 GitHub Pages 的仓库子路径。
-    const response = await fetch('../题库/全部题目.json', { cache: 'no-cache' });
+    const response = await fetch(new URL('../题库/全部题目.json', import.meta.url), { cache: 'no-cache' });
     if (!response.ok) throw new Error('题库文件未找到');
     bank = await response.json(); byId = new Map(bank.questions.map(q => [q.id, q]));
     if (byId.size !== 207 || bank.chapters.length !== 18) throw new Error('题库数量不正确');
