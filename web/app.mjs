@@ -13,6 +13,7 @@ const icons = {
   leaf: '<path d="M20 4C8 2 2 8 6 15c7 5 15-1 14-11Z"/><path d="M4 21 15 10"/>',
   collapse: '<path d="m14 6-6 6 6 6"/>',
   expand: '<path d="m10 6 6 6-6 6"/>',
+  transfer: '<path d="M7 4v16m-4-4 4 4 4-4M17 20V4m-4 4 4-4 4 4"/>',
 };
 const icon = (name, cls = '') => `<svg class="icon ${cls}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] ?? ''}</svg>`;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -81,6 +82,7 @@ function sidebar() {
       return `<button class="chapter-button ${active ? 'selected' : ''} ${!count && ui.mode !== 'all' ? 'muted' : ''}" data-chapter="${c.chapter_number}" aria-label="${esc(c.title)}，${count}题${done && ui.mode === 'all' ? '，已完成' : ''}" title="${esc(c.title)} · ${count}题${done && ui.mode === 'all' ? ' · 已完成' : ''}"><span class="chapter-number ${done && ui.mode === 'all' ? 'done' : ''}">${String(c.chapter_number).padStart(2, '0')}</span><span class="chapter-name">${esc(titleOf(c))}</span><small>${count}</small></button>`;
     }).join('')}</nav>
     <button class="history-nav ${ui.view.startsWith('history') ? 'active' : ''}" data-action="history" aria-label="复习记录 ${state.attempts.length}" title="复习记录 · ${state.attempts.length}次">${icon('history')}<span>复习记录</span><span class="history-count">${state.attempts.length}</span></button>
+    <button class="transfer-nav" data-action="migration" aria-label="记录迁移" title="记录迁移">${icon('transfer')}<span>记录迁移</span></button>
     <div class="sidebar-foot"><span class="status-dot"></span>仅在本机浏览器保存</div>
   </aside>`;
 }
@@ -149,7 +151,7 @@ function practice() {
     ${questions.length ? `<footer class="submit-bar"><div>${attempt ? `${icon('check')}<span>本次结果已保存${historical ? '' : '，可以回看每一道题'}</span>` : `<span class="submit-count"><b>${answered}</b> / ${questions.length}</span><span>已作答<span class="draft-caption"> · 选择已自动保存</span></span>`}</div>${attempt ? historical ? '<button class="button primary" data-action="history">返回记录</button>' : `<button class="button primary" data-action="restart">重新练习 ${icon('restart')}</button>` : `<button class="button primary" data-action="submit">${mode === 'all' ? '提交本章' : '提交本次练习'} ${icon('arrow')}</button>`}</footer>` : ''}`;
 }
 function history() {
-  return `<section class="chapter-heading"><div><div class="eyebrow">练习结果</div><h1>复习记录</h1><p>每次提交单独保存。重新练习不会覆盖过去的结果。</p></div><button class="text-button" data-action="migration">记录迁移</button></section>
+  return `<section class="chapter-heading"><div><div class="eyebrow">练习结果</div><h1>复习记录</h1><p>每次提交单独保存。重新练习不会覆盖过去的结果。</p></div></section>
     <div class="history-section-title"><h2>最近提交</h2><span>${state.attempts.length} 次练习</span></div>
     ${state.attempts.length ? `<div class="attempt-list">${[...state.attempts].reverse().map(a => {
       const correct = a.results.filter(r => r.correct).length;
@@ -162,7 +164,7 @@ function render(restoreFocus = false) {
   const active = restoreFocus ? document.activeElement?.id : null;
   const chapterScroll = document.querySelector('.chapters')?.scrollTop ?? 0;
   document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
-  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题 <span>·</span> <button class="migration-entry" data-action="migration">记录迁移</button></div></div></main>`;
+  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
   document.querySelector('.chapters').scrollTop = chapterScroll;
   if (active) document.getElementById(active)?.focus({ preventScroll: true });
 }
