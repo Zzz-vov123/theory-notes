@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "chapter_number": 12,
+  "chapter_title": "第十二章 建设社会主义生态文明",
+  "type": "单选题",
+  "count": 8,
+  "questions": [
+    {
+      "id": "xs-12-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "要树立尊重自然、顺应自然、保护自然的生态文明理念，增强(        )的意识。",
+      "options": [
+        {
+          "label": "A",
+          "text": "金山银山不如绿水青山"
+        },
+        {
+          "label": "B",
+          "text": "绿水青山就是金山银山"
+        },
+        {
+          "label": "C",
+          "text": "金山银山就是绿水青山"
+        },
+        {
+          "label": "D",
+          "text": "绿水青山胜过金山银山"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "绿水青山就是金山银山"
+      ],
+      "source_answer_text": "绿水青山就是金山银山",
+      "explanation": "2023版教材244页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是解决生态环境问题的根本之策。",
+      "options": [
+        {
+          "label": "A",
+          "text": "植树造林"
+        },
+        {
+          "label": "B",
+          "text": "绿色低碳发展"
+        },
+        {
+          "label": "C",
+          "text": "关闭污染企业"
+        },
+        {
+          "label": "D",
+          "text": "增加环保投入"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "绿色低碳发展"
+      ],
+      "source_answer_text": "绿色低碳发展",
+      "explanation": "绿色低碳发展是从源头上解决生态环境问题的根本之策，不是末端治理。",
+      "notes": []
+    },
+    {
+      "id": "xs-12-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是全面建设社会主义现代化国家的重要目标，也是满足人民日益增长的优美生态环境需要的必然要求。",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法治国"
+        },
+        {
+          "label": "B",
+          "text": "建设美丽中国"
+        },
+        {
+          "label": "C",
+          "text": "共同富裕"
+        },
+        {
+          "label": "D",
+          "text": "建设文化强国"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "建设美丽中国"
+      ],
+      "source_answer_text": "建设美丽中国",
+      "explanation": "2023版教材248页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "生态环境保护和经济发展的逻辑关系是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "先发展经济再保护环境"
+        },
+        {
+          "label": "B",
+          "text": "保护生态环境优先于发展经济"
+        },
+        {
+          "label": "C",
+          "text": "在发展中保护、在保护中发展"
+        },
+        {
+          "label": "D",
+          "text": "先发展再治理"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "在发展中保护、在保护中发展"
+      ],
+      "source_answer_text": "在发展中保护、在保护中发展",
+      "explanation": "2023版教材244页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "“天地与我并生，而万物与我为一”的“天人合一”思想，代表着我们祖先对处理(        )的关系的重要认识。",
+      "options": [
+        {
+          "label": "A",
+          "text": "天与地"
+        },
+        {
+          "label": "B",
+          "text": "人与自然"
+        },
+        {
+          "label": "C",
+          "text": "人与社会"
+        },
+        {
+          "label": "D",
+          "text": "人与人"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "人与自然"
+      ],
+      "source_answer_text": "人与自然",
+      "explanation": "2023版教材243页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "(        )是工业文明发展到一定阶段的产物。",
+      "options": [
+        {
+          "label": "A",
+          "text": "农业文明"
+        },
+        {
+          "label": "B",
+          "text": "中华文明"
+        },
+        {
+          "label": "C",
+          "text": "生态文明"
+        },
+        {
+          "label": "D",
+          "text": "文明交流"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "生态文明"
+      ],
+      "source_answer_text": "生态文明",
+      "explanation": "2023版教材243页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "习近平指出:“(        )是最公平的公共产品，是最普惠的民生福祉。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "一带一路"
+        },
+        {
+          "label": "B",
+          "text": "法律面前人人平等"
+        },
+        {
+          "label": "C",
+          "text": "良好的生态环境"
+        },
+        {
+          "label": "D",
+          "text": "按劳分配"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "良好的生态环境"
+      ],
+      "source_answer_text": "良好的生态环境",
+      "explanation": "2023版教材246页",
+      "notes": []
+    },
+    {
+      "id": "xs-12-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "人因自然而生，人与自然是一种(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "利用关系"
+        },
+        {
+          "label": "B",
+          "text": "共生关系"
+        },
+        {
+          "label": "C",
+          "text": "敌对关系"
+        },
+        {
+          "label": "D",
+          "text": "生存关系"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "共生关系"
+      ],
+      "source_answer_text": "共生关系",
+      "explanation": "2023版教材242页",
+      "notes": []
+    }
+  ]
+}

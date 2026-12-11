@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "chapter_number": 5,
+  "chapter_title": "第五章 全面深化改革开放",
+  "type": "单选题",
+  "count": 7,
+  "questions": [
+    {
+      "id": "xs-05-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "改革发展稳定是我国社会主义现代化建设的三个重要支点，(        )是解决一切经济社会问题的关键。",
+      "options": [
+        {
+          "label": "A",
+          "text": "改革"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "稳定"
+        },
+        {
+          "label": "D",
+          "text": "开放"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "发展"
+      ],
+      "source_answer_text": "发展",
+      "explanation": "教材103页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "改革和(        )如鸟之两翼、车之两轮，相辅相成、相伴而生。",
+      "options": [
+        {
+          "label": "A",
+          "text": "开放"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "稳定"
+        },
+        {
+          "label": "D",
+          "text": "法治"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "法治"
+      ],
+      "source_answer_text": "法治",
+      "explanation": "教材104页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "改革开放是决定当代中国命运的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "关键一招"
+        },
+        {
+          "label": "B",
+          "text": "核心举措"
+        },
+        {
+          "label": "C",
+          "text": "关键环节"
+        },
+        {
+          "label": "D",
+          "text": "伟大革命"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "关键一招"
+      ],
+      "source_answer_text": "关键一招",
+      "explanation": "教材91页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )，是一个国家现代化的重要标志。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "B",
+          "text": "实现全体人民共同富裕"
+        },
+        {
+          "label": "C",
+          "text": "社会主义大繁荣大发展"
+        },
+        {
+          "label": "D",
+          "text": "进入世界发达国家行列"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "国家治理体系和治理能力现代化"
+      ],
+      "source_answer_text": "国家治理体系和治理能力现代化",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-05-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "把中国特色社会主义制度坚持好完善好， 最重要的是发挥好这个制度的作用，把制度优势转化为(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "执行力"
+        },
+        {
+          "label": "B",
+          "text": "管理效能"
+        },
+        {
+          "label": "C",
+          "text": "协调能力"
+        },
+        {
+          "label": "D",
+          "text": "治理效能"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "治理效能"
+      ],
+      "source_answer_text": "治理效能",
+      "explanation": "教材102页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "统筹推进各领域各方面改革开放，必须以全面深化改革总目标为引领，以(        )为主线，以经济体制改革为重点，以重要领域和关键环节改革为突破口，使各方面改革协同推进、环环相扣、形成合力。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济建设"
+        },
+        {
+          "label": "B",
+          "text": "政治建设"
+        },
+        {
+          "label": "C",
+          "text": "制度建设"
+        },
+        {
+          "label": "D",
+          "text": "文化建设"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "制度建设"
+      ],
+      "source_answer_text": "制度建设",
+      "explanation": "教材99页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "全面深化改革开放，是新时代坚持和发展中国特色社会主义的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "根本动力"
+        },
+        {
+          "label": "B",
+          "text": "鲜明特色"
+        },
+        {
+          "label": "C",
+          "text": "目标任务"
+        },
+        {
+          "label": "D",
+          "text": "基本路径"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "根本动力"
+      ],
+      "source_answer_text": "根本动力",
+      "explanation": "教材105页",
+      "notes": []
+    }
+  ]
+}

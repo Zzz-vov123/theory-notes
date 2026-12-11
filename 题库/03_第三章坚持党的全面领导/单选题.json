@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "chapter_number": 3,
+  "chapter_title": "第三章坚持党的全面领导",
+  "type": "单选题",
+  "count": 6,
+  "questions": [
+    {
+      "id": "xs-03-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "事在四方，要在中央。(        )是党的领导的最高原则，是党保持团结统一和强大战斗力、不断取得胜利的关键所在。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党中央集中统一领导"
+        },
+        {
+          "label": "B",
+          "text": "不忘初心、牢记使命"
+        },
+        {
+          "label": "C",
+          "text": "全面从严治党"
+        },
+        {
+          "label": "D",
+          "text": "民主集中制"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党中央集中统一领导"
+      ],
+      "source_answer_text": "党中央集中统一领导",
+      "explanation": "教材66页",
+      "notes": []
+    },
+    {
+      "id": "xs-03-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "习近平指出:“在国家治理体系的大棋局中， (        )是坐镇中军帐的‘帅’，车马炮各展其长， 一盘棋大局分明。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "党中央"
+        },
+        {
+          "label": "B",
+          "text": "国家机关"
+        },
+        {
+          "label": "C",
+          "text": "人民军队"
+        },
+        {
+          "label": "D",
+          "text": "人民群众"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党中央"
+      ],
+      "source_answer_text": "党中央",
+      "explanation": "教材64页",
+      "notes": []
+    },
+    {
+      "id": "xs-03-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "中国特色社会主义有很多特点和特征，其中最本质的特征是:",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党领导"
+        },
+        {
+          "label": "B",
+          "text": "以经济建设为中心"
+        },
+        {
+          "label": "C",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "D",
+          "text": "“五位一体”总体布局"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "中国共产党领导"
+      ],
+      "source_answer_text": "中国共产党领导",
+      "explanation": "教材57页",
+      "notes": []
+    },
+    {
+      "id": "xs-03-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )，关系党和国家前途命运，我们的全部事业都建立在这个基础之上，都根植于这个最本质特征和最大优势。",
+      "options": [
+        {
+          "label": "A",
+          "text": "改进和完善党的领导"
+        },
+        {
+          "label": "B",
+          "text": "全面推进党的改革"
+        },
+        {
+          "label": "C",
+          "text": "坚持和加强党的全面领导"
+        },
+        {
+          "label": "D",
+          "text": "扩大党员人数"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "坚持和加强党的全面领导"
+      ],
+      "source_answer_text": "坚持和加强党的全面领导",
+      "explanation": "教材61页",
+      "notes": []
+    },
+    {
+      "id": "xs-03-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "马克思主义政党第一位的能力是:",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治领导力"
+        },
+        {
+          "label": "B",
+          "text": "思想引领力"
+        },
+        {
+          "label": "C",
+          "text": "群众组织力"
+        },
+        {
+          "label": "D",
+          "text": "社会号召力"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "政治领导力"
+      ],
+      "source_answer_text": "政治领导力",
+      "explanation": "教材61页",
+      "notes": []
+    },
+    {
+      "id": "xs-03-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "中国特色社会主义制度是一个严密完整的科学制度体系，起四梁八柱作用的是根本制度、基本制度、重要制度，其中具有统领地位的是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导制度"
+        },
+        {
+          "label": "B",
+          "text": "人民当家作主制度"
+        },
+        {
+          "label": "C",
+          "text": "人民代表大会制度"
+        },
+        {
+          "label": "D",
+          "text": "不忘初心、牢记使命的制度"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党的领导制度"
+      ],
+      "source_answer_text": "党的领导制度",
+      "explanation": "教材69页",
+      "notes": []
+    }
+  ]
+}

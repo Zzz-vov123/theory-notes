@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "chapter_number": 2,
+  "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴",
+  "type": "多选题",
+  "count": 4,
+  "questions": [
+    {
+      "id": "xs-02-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "下面哪些不属于中国式现代化的特征(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人口规模巨大的现代化"
+        },
+        {
+          "label": "B",
+          "text": "全体人民共同发展的现代化"
+        },
+        {
+          "label": "C",
+          "text": "经济高速发展的现代化"
+        },
+        {
+          "label": "D",
+          "text": "人与自然和谐共生的现代化"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全体人民共同发展的现代化",
+        "经济高速发展的现代化"
+      ],
+      "source_answer_text": "全体人民共同发展的现代化; 经济高速发展的现代化",
+      "explanation": "见2023版教材44-46页。",
+      "notes": []
+    },
+    {
+      "id": "xs-02-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "实现中华民族伟大复兴的中国梦，本质是(        )、(        )和(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家富强"
+        },
+        {
+          "label": "B",
+          "text": "社会稳定"
+        },
+        {
+          "label": "C",
+          "text": "民族振兴"
+        },
+        {
+          "label": "D",
+          "text": "人民幸福"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "国家富强",
+        "民族振兴",
+        "人民幸福"
+      ],
+      "source_answer_text": "国家富强; 民族振兴; 人民幸福",
+      "explanation": "见2023版教材37页。",
+      "notes": []
+    },
+    {
+      "id": "xs-02-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "在基本实现社会主义现代化的基础上，到本世纪中叶，把我国建设成为(        )、民主、文明、和谐、(        )的社会主义现代化强国。",
+      "options": [
+        {
+          "label": "A",
+          "text": "繁荣"
+        },
+        {
+          "label": "B",
+          "text": "富强"
+        },
+        {
+          "label": "C",
+          "text": "美丽"
+        },
+        {
+          "label": "D",
+          "text": "绿色"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "富强",
+        "美丽"
+      ],
+      "source_answer_text": "富强; 美丽",
+      "explanation": "见2023版教材40页。",
+      "notes": []
+    },
+    {
+      "id": "xs-02-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "中国梦是(        )的梦，与世界各国人民的美好梦想相通。",
+      "options": [
+        {
+          "label": "A",
+          "text": "和平"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "合作"
+        },
+        {
+          "label": "D",
+          "text": "共享"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "和平",
+        "发展",
+        "合作"
+      ],
+      "source_answer_text": "和平; 发展; 合作",
+      "explanation": "见2023版教材37页。",
+      "notes": []
+    }
+  ]
+}

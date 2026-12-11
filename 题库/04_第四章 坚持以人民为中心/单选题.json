@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "chapter_number": 4,
+  "chapter_title": "第四章 坚持以人民为中心",
+  "type": "单选题",
+  "count": 5,
+  "questions": [
+    {
+      "id": "xs-04-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "(        )是创造历史的真正动力，是历史发展和社会进步的主体力量。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家"
+        },
+        {
+          "label": "B",
+          "text": "政府"
+        },
+        {
+          "label": "C",
+          "text": "人民"
+        },
+        {
+          "label": "D",
+          "text": "经济"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材75页",
+      "notes": []
+    },
+    {
+      "id": "xs-04-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "习近平总书记指出:“时代是出卷人，我们是答卷人，(        )是阅卷人。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民"
+        },
+        {
+          "label": "B",
+          "text": "公民"
+        },
+        {
+          "label": "C",
+          "text": "政府"
+        },
+        {
+          "label": "D",
+          "text": "国家"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材82页",
+      "notes": []
+    },
+    {
+      "id": "xs-04-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是最大的政治，决定事业兴衰成败。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济"
+        },
+        {
+          "label": "B",
+          "text": "政绩"
+        },
+        {
+          "label": "C",
+          "text": "文化"
+        },
+        {
+          "label": "D",
+          "text": "民心"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "民心"
+      ],
+      "source_answer_text": "民心",
+      "explanation": "教材76页",
+      "notes": []
+    },
+    {
+      "id": "xs-04-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是中国共产党的根本政治立场，是马克思主义政党区别于其他政党的显著标志。",
+      "options": [
+        {
+          "label": "A",
+          "text": "一个中国原则"
+        },
+        {
+          "label": "B",
+          "text": "人民立场"
+        },
+        {
+          "label": "C",
+          "text": "为中国人民谋幸福"
+        },
+        {
+          "label": "D",
+          "text": "为中华民族谋复兴"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "人民立场"
+      ],
+      "source_answer_text": "人民立场",
+      "explanation": "教材78页",
+      "notes": []
+    },
+    {
+      "id": "xs-04-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "我国的各级国家  机关和重要机构，都冠以“(        )”的称号，反映了我国政权的基本定位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民"
+        },
+        {
+          "label": "B",
+          "text": "群众"
+        },
+        {
+          "label": "C",
+          "text": "阶级"
+        },
+        {
+          "label": "D",
+          "text": "工人"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材77页",
+      "notes": []
+    }
+  ]
+}

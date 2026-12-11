@@ -1,0 +1,7918 @@
+{
+  "schema_version": 1,
+  "course": "习近平新时代中国特色社会主义思想概论",
+  "captured_date": "2026-12-11",
+  "chapter_count": 18,
+  "question_count": 207,
+  "counts_by_type": {
+    "单选题": 122,
+    "多选题": 85
+  },
+  "chapters": [
+    {
+      "chapter_number": 0,
+      "title": "导论",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "55137896",
+      "captured_date": "2026-12-11",
+      "total_questions": 15,
+      "counts_by_type": {
+        "单选题": 11,
+        "多选题": 4
+      },
+      "directory": "00_导论"
+    },
+    {
+      "chapter_number": 1,
+      "title": "第一章 新时代坚持和发展中国特色社会主义",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "55433065",
+      "captured_date": "2026-12-11",
+      "total_questions": 13,
+      "counts_by_type": {
+        "单选题": 8,
+        "多选题": 5
+      },
+      "directory": "01_第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "chapter_number": 2,
+      "title": "第二章 以中国式现代化全面推进中华民族伟大复兴",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "55433148",
+      "captured_date": "2026-12-11",
+      "total_questions": 13,
+      "counts_by_type": {
+        "单选题": 9,
+        "多选题": 4
+      },
+      "directory": "02_第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "chapter_number": 3,
+      "title": "第三章坚持党的全面领导",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "55815960",
+      "captured_date": "2026-12-11",
+      "total_questions": 11,
+      "counts_by_type": {
+        "单选题": 6,
+        "多选题": 5
+      },
+      "directory": "03_第三章坚持党的全面领导"
+    },
+    {
+      "chapter_number": 4,
+      "title": "第四章 坚持以人民为中心",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "55816058",
+      "captured_date": "2026-12-11",
+      "total_questions": 10,
+      "counts_by_type": {
+        "单选题": 5,
+        "多选题": 5
+      },
+      "directory": "04_第四章 坚持以人民为中心"
+    },
+    {
+      "chapter_number": 5,
+      "title": "第五章 全面深化改革开放",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "56109955",
+      "captured_date": "2026-12-11",
+      "total_questions": 9,
+      "counts_by_type": {
+        "单选题": 7,
+        "多选题": 2
+      },
+      "directory": "05_第五章 全面深化改革开放"
+    },
+    {
+      "chapter_number": 6,
+      "title": "第六章 推动高质量发展",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57050615",
+      "captured_date": "2026-12-11",
+      "total_questions": 16,
+      "counts_by_type": {
+        "单选题": 11,
+        "多选题": 5
+      },
+      "directory": "06_第六章 推动高质量发展"
+    },
+    {
+      "chapter_number": 7,
+      "title": "第七章 社会主义现代化建设的教育、科技、人才战略",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57050836",
+      "captured_date": "2026-12-11",
+      "total_questions": 10,
+      "counts_by_type": {
+        "单选题": 5,
+        "多选题": 5
+      },
+      "directory": "07_第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "chapter_number": 8,
+      "title": "第八章 发展全过程人民民主",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57445971",
+      "captured_date": "2026-12-11",
+      "total_questions": 11,
+      "counts_by_type": {
+        "单选题": 6,
+        "多选题": 5
+      },
+      "directory": "08_第八章 发展全过程人民民主"
+    },
+    {
+      "chapter_number": 9,
+      "title": "第九章 全面依法治国",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57446066",
+      "captured_date": "2026-12-11",
+      "total_questions": 12,
+      "counts_by_type": {
+        "单选题": 5,
+        "多选题": 7
+      },
+      "directory": "09_第九章 全面依法治国"
+    },
+    {
+      "chapter_number": 10,
+      "title": "第十章 建设社会主义文化强国",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57670786",
+      "captured_date": "2026-12-11",
+      "total_questions": 11,
+      "counts_by_type": {
+        "单选题": 6,
+        "多选题": 5
+      },
+      "directory": "10_第十章 建设社会主义文化强国"
+    },
+    {
+      "chapter_number": 11,
+      "title": "第十一章 以保障和改善民生为重点加强社会建设",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57670826",
+      "captured_date": "2026-12-11",
+      "total_questions": 12,
+      "counts_by_type": {
+        "单选题": 7,
+        "多选题": 5
+      },
+      "directory": "11_第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "chapter_number": 12,
+      "title": "第十二章 建设社会主义生态文明",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "57670902",
+      "captured_date": "2026-12-11",
+      "total_questions": 17,
+      "counts_by_type": {
+        "单选题": 8,
+        "多选题": 9
+      },
+      "directory": "12_第十二章 建设社会主义生态文明"
+    },
+    {
+      "chapter_number": 13,
+      "title": "第十三章 维护和塑造国家安全",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "58037961",
+      "captured_date": "2026-12-11",
+      "total_questions": 11,
+      "counts_by_type": {
+        "单选题": 7,
+        "多选题": 4
+      },
+      "directory": "13_第十三章 维护和塑造国家安全"
+    },
+    {
+      "chapter_number": 14,
+      "title": "第十四章 建设巩固国防和强大人民军队",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "58038054",
+      "captured_date": "2026-12-11",
+      "total_questions": 9,
+      "counts_by_type": {
+        "单选题": 5,
+        "多选题": 4
+      },
+      "directory": "14_第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "chapter_number": 15,
+      "title": "第十五章 坚持“一国两制”和推进祖国完全统一",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "58038130",
+      "captured_date": "2026-12-11",
+      "total_questions": 6,
+      "counts_by_type": {
+        "单选题": 4,
+        "多选题": 2
+      },
+      "directory": "15_第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "chapter_number": 16,
+      "title": "第十六章 中国特色大国外交和推动构建人类命运共同体",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "58038195",
+      "captured_date": "2026-12-11",
+      "total_questions": 9,
+      "counts_by_type": {
+        "单选题": 6,
+        "多选题": 3
+      },
+      "directory": "16_第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "chapter_number": 17,
+      "title": "第十七章 全面从严治党",
+      "source": "超星学习通 / 习近平新时代中国特色社会主义思想概论 / 作业详情",
+      "source_work_id": "58038265",
+      "captured_date": "2026-12-11",
+      "total_questions": 12,
+      "counts_by_type": {
+        "单选题": 6,
+        "多选题": 6
+      },
+      "directory": "17_第十七章 全面从严治党"
+    }
+  ],
+  "questions": [
+    {
+      "id": "xs-00-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的理论品格和鲜明特征，是习近平新时代中国特色社会主义思想的世界观、方法论和贯穿其中的立场观点方法，赋予了马克思主义世界观和方法论以新的时代内涵。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "“六个必须坚持”"
+      ],
+      "source_answer_text": "“六个必须坚持”",
+      "explanation": "见2023版教材8页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是我们党在探索中国特色社会主义道路中得出的规律性认识，是我们取得成功的最大法宝。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“两个确立”"
+        },
+        {
+          "label": "B",
+          "text": "马克思主义中国化时代化"
+        },
+        {
+          "label": "C",
+          "text": "“两个结合”"
+        },
+        {
+          "label": "D",
+          "text": "“两个维护”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“两个结合”"
+      ],
+      "source_answer_text": "“两个结合”",
+      "explanation": "见2023版教材4页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "中国特色社会主义最本质的特征是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民共同富裕"
+        },
+        {
+          "label": "B",
+          "text": "人民当家作主"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党领导"
+        },
+        {
+          "label": "D",
+          "text": "社会主义现代化"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "中国共产党领导"
+      ],
+      "source_answer_text": "中国共产党领导",
+      "explanation": "见2023版教材6页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "在深入推进新时代党的建设新的伟大工程中，以习近平同志为核心的党中央找到了(        )这个跳出治乱兴衰历史周期率的第二个答案。",
+      "options": [
+        {
+          "label": "A",
+          "text": "自我提高"
+        },
+        {
+          "label": "B",
+          "text": "自我完善"
+        },
+        {
+          "label": "C",
+          "text": "自我革命"
+        },
+        {
+          "label": "D",
+          "text": "自我革新"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "自我革命"
+      ],
+      "source_answer_text": "自我革命",
+      "explanation": "见2023版教材3页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "下列属于习近平新时代中国特色社会主义思想分领域重要思想的是(        ) ①习近平经济思想 ②习近平文化思想 ③习近平强军思想 ④习近平党建思想",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②③④"
+        },
+        {
+          "label": "B",
+          "text": "①②③"
+        },
+        {
+          "label": "C",
+          "text": "①②④"
+        },
+        {
+          "label": "D",
+          "text": "②③④"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "①②③④"
+      ],
+      "source_answer_text": "①②③④",
+      "explanation": "以上都属于习近平新时代中国特色社会主义思想分领域重要思想。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "习近平新时代中国特色社会主义思想内容十分丰富，下列属于习近平新时代中国特色社会主义思想的是(        )\n①十个明确\n②十四个坚持\n③十三个方面成就\n④建党精神",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②③"
+        },
+        {
+          "label": "B",
+          "text": "①②④"
+        },
+        {
+          "label": "C",
+          "text": "①③④"
+        },
+        {
+          "label": "D",
+          "text": "②③④"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "①②③"
+      ],
+      "source_answer_text": "①②③",
+      "explanation": "“十个明确”“十四个坚持”“十三个方面成就”共同构成习近平新时代中国特色社会主义思想的主要内容。建党精神是中国共产党的精神之源，不属于该思想主要内容。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "党的(        )通过的宪法修正案，郑重地把习近平新时代中国特色社会主义思想载入宪法。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的十八大"
+        },
+        {
+          "label": "B",
+          "text": "党的十九大"
+        },
+        {
+          "label": "C",
+          "text": "十三届全国人大一次会议"
+        },
+        {
+          "label": "D",
+          "text": "十九届六中全会"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "十三届全国人大一次会议"
+      ],
+      "source_answer_text": "十三届全国人大一次会议",
+      "explanation": "见2023版教材9页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的重要组成部分，是在治国理政各方面作出的理论分析和政策指导，构成了新时代坚持和发展中国特色社会主义的基本方略。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "“十四个坚持”"
+      ],
+      "source_answer_text": "“十四个坚持”",
+      "explanation": "见2023版教材7页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-009",
+      "number": 9,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的主体内容，集中体现了这一思想体系的主要观点和基本精神，构成了这一思想体系的四梁八柱，发挥着统摄作用。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“十个明确”"
+      ],
+      "source_answer_text": "“十个明确”",
+      "explanation": "见2023版教材7页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-010",
+      "number": 10,
+      "type": "单选题",
+      "stem": "党的二十大提出的(        )，是习近平新时代中国特色社会主义思想的世界观、方法论和贯穿其中的立场观点方法的重要体现。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“六个必须坚持”"
+        },
+        {
+          "label": "B",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "C",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "D",
+          "text": "“十三个方面成就”"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "“六个必须坚持”"
+      ],
+      "source_answer_text": "“六个必须坚持”",
+      "explanation": "见2023版教材6页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-011",
+      "number": 11,
+      "type": "单选题",
+      "stem": "中国共产党作为最高政治领导力量，全党必须增强“四个意识”、坚定(        )、做到“两个维护”。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“四个伟大”"
+        },
+        {
+          "label": "B",
+          "text": "“四个全面”"
+        },
+        {
+          "label": "C",
+          "text": "“四个自信”"
+        },
+        {
+          "label": "D",
+          "text": "“四位一体”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“四个自信”"
+      ],
+      "source_answer_text": "“四个自信”",
+      "explanation": "见2023版教材6页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "习近平新时代中国特色社会主义思想回答了(        )重大时代课题。",
+      "options": [
+        {
+          "label": "A",
+          "text": "新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义"
+        },
+        {
+          "label": "B",
+          "text": "建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国"
+        },
+        {
+          "label": "C",
+          "text": "建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党"
+        },
+        {
+          "label": "D",
+          "text": "建设什么美好的世界、怎样建设美好世界"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义",
+        "建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国",
+        "建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党"
+      ],
+      "source_answer_text": "新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义; 建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国; 建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党",
+      "explanation": "见2023版教材第6页",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "坚持把马克思主义基本原理同(        )和(        )相结合，用马克思主义观察时代、把握时代、引领时代，继续发展当代中国马克思主义、21世纪马克思主义。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国具体实际相结合"
+        },
+        {
+          "label": "B",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "C",
+          "text": "中国精神"
+        },
+        {
+          "label": "D",
+          "text": "民族特色"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "correct_answer_text": [
+        "中国具体实际相结合",
+        "中华优秀传统文化"
+      ],
+      "source_answer_text": "中国具体实际相结合; 中华优秀传统文化",
+      "explanation": "见2023版教材第4页",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-014",
+      "number": 14,
+      "type": "多选题",
+      "stem": "习近平新时代中国特色社会主义思想创立的时代背景是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "世界百年未有之大变局加速演进"
+        },
+        {
+          "label": "B",
+          "text": "中华民族伟大复兴进入关键时期"
+        },
+        {
+          "label": "C",
+          "text": "我国经济高速度发展"
+        },
+        {
+          "label": "D",
+          "text": "中国式现代化全面推进拓展"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "世界百年未有之大变局加速演进",
+        "中华民族伟大复兴进入关键时期",
+        "中国式现代化全面推进拓展"
+      ],
+      "source_answer_text": "世界百年未有之大变局加速演进; 中华民族伟大复兴进入关键时期; 中国式现代化全面推进拓展",
+      "explanation": "见2023版教材1-3页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-00-015",
+      "number": 15,
+      "type": "多选题",
+      "stem": "“两个确立”反映了全党全军全国各族人民共同心愿，指的是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "确立中国共产党的领导地位"
+        },
+        {
+          "label": "B",
+          "text": "确立习近平同志党中央的核心、全党的核心地位"
+        },
+        {
+          "label": "C",
+          "text": "确立马克思主义理论的指导地位"
+        },
+        {
+          "label": "D",
+          "text": "确立习近平新时代中国特色社会主义思想的指导地位"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "确立习近平同志党中央的核心、全党的核心地位",
+        "确立习近平新时代中国特色社会主义思想的指导地位"
+      ],
+      "source_answer_text": "确立习近平同志党中央的核心、全党的核心地位; 确立习近平新时代中国特色社会主义思想的指导地位",
+      "explanation": "见2023版教材10页。",
+      "notes": [],
+      "chapter_number": 0,
+      "chapter_title": "导论"
+    },
+    {
+      "id": "xs-01-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "中国共产党为什么能，中国特色社会主义为什么好，归根到底是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党能"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义好"
+        },
+        {
+          "label": "C",
+          "text": "马克思主义行，是中国化时代化的马克思主义行"
+        },
+        {
+          "label": "D",
+          "text": "人民力量"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "马克思主义行，是中国化时代化的马克思主义行"
+      ],
+      "source_answer_text": "马克思主义行，是中国化时代化的马克思主义行",
+      "explanation": "见2023版教材29-30页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是坚持和发展中国特色社会主义的行动指南。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的基本理论"
+        },
+        {
+          "label": "B",
+          "text": "党的基本路线"
+        },
+        {
+          "label": "C",
+          "text": "党的基本方略"
+        },
+        {
+          "label": "D",
+          "text": "党的基本政策"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党的基本理论"
+      ],
+      "source_answer_text": "党的基本理论",
+      "explanation": "见2023版教材29页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "习近平总书记在十九大报告中指出，中国特色社会主义进入新时代，我国社会主要矛盾(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+        },
+        {
+          "label": "B",
+          "text": "无产阶级同资产阶级之间的矛盾"
+        },
+        {
+          "label": "C",
+          "text": "官僚资本同民族资本之间的矛盾"
+        },
+        {
+          "label": "D",
+          "text": "是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+      ],
+      "source_answer_text": "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾",
+      "explanation": "见2023版教材25页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是国家的生命线、人民的幸福线。",
+      "options": [
+        {
+          "label": "A",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "B",
+          "text": "党的基本路线"
+        },
+        {
+          "label": "C",
+          "text": "中国特色社会主义道路"
+        },
+        {
+          "label": "D",
+          "text": "全面建成小康社会"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "党的基本路线"
+      ],
+      "source_answer_text": "党的基本路线",
+      "explanation": "见2023版教材30页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "经过长期努力，中国特色社会主义事业进入了新的发展阶段，新时代是我国发展新的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "历史地位"
+        },
+        {
+          "label": "B",
+          "text": "历史时期"
+        },
+        {
+          "label": "C",
+          "text": "历史阶段"
+        },
+        {
+          "label": "D",
+          "text": "历史方位"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "历史方位"
+      ],
+      "source_answer_text": "历史方位",
+      "explanation": "见2023版教材22页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "(        )是关系党的事业兴衰成败的第一位的问题。",
+      "options": [
+        {
+          "label": "A",
+          "text": "道路问题"
+        },
+        {
+          "label": "B",
+          "text": "制度问题"
+        },
+        {
+          "label": "C",
+          "text": "路线问题"
+        },
+        {
+          "label": "D",
+          "text": "方法问题"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "道路问题"
+      ],
+      "source_answer_text": "道路问题",
+      "explanation": "见2023版教材15页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "中国特色社会主义是(        )和人民的选择。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党"
+        },
+        {
+          "label": "B",
+          "text": "历史"
+        },
+        {
+          "label": "C",
+          "text": "实践"
+        },
+        {
+          "label": "D",
+          "text": "现实"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "历史"
+      ],
+      "source_answer_text": "历史",
+      "explanation": "见2023版教材15页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "(        )是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。",
+      "options": [
+        {
+          "label": "A",
+          "text": "道路自信"
+        },
+        {
+          "label": "B",
+          "text": "制度自信"
+        },
+        {
+          "label": "C",
+          "text": "文化自信"
+        },
+        {
+          "label": "D",
+          "text": "理论自信"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "文化自信"
+      ],
+      "source_answer_text": "文化自信",
+      "explanation": "见2023版教材22页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "进入新时代，我国社会主要矛盾的变化(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "没有改变我们对我国社会主义所处历史阶段的判断"
+        },
+        {
+          "label": "B",
+          "text": "我国仍处于并将长期处于社会主义初级阶段的基本国情没有变"
+        },
+        {
+          "label": "C",
+          "text": "我国是世界最大发展中国家的国际地位没有变"
+        },
+        {
+          "label": "D",
+          "text": "没有改变我们对我国所处发展历史方位的判断"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "没有改变我们对我国社会主义所处历史阶段的判断",
+        "我国仍处于并将长期处于社会主义初级阶段的基本国情没有变",
+        "我国是世界最大发展中国家的国际地位没有变"
+      ],
+      "source_answer_text": "没有改变我们对我国社会主义所处历史阶段的判断; 我国仍处于并将长期处于社会主义初级阶段的基本国情没有变; 我国是世界最大发展中国家的国际地位没有变",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "“四个全面”战略布局中的三大战略举措分别是(        )、(        )和(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面深化改革"
+        },
+        {
+          "label": "B",
+          "text": "全面从严治党"
+        },
+        {
+          "label": "C",
+          "text": "全面依法治国"
+        },
+        {
+          "label": "D",
+          "text": "全面建设社会主义现代化国家"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全面深化改革",
+        "全面从严治党",
+        "全面依法治国"
+      ],
+      "source_answer_text": "全面深化改革; 全面从严治党; 全面依法治国",
+      "explanation": "见2023版教材31页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "中国特色社会主义理论中，“四个全面”的战略布局不包括(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面深化改革"
+        },
+        {
+          "label": "B",
+          "text": "全面实现中国梦"
+        },
+        {
+          "label": "C",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "D",
+          "text": "全面建设社会主义现代化国家"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全面实现中国梦",
+        "全面建成小康社会"
+      ],
+      "source_answer_text": "全面实现中国梦; 全面建成小康社会",
+      "explanation": "见2023版教材31页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "中国特色社会主义理论中，“五位一体”的总体布局包括(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济建设"
+        },
+        {
+          "label": "B",
+          "text": "教育建设"
+        },
+        {
+          "label": "C",
+          "text": "文化建设"
+        },
+        {
+          "label": "D",
+          "text": "生态文明建设"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "经济建设",
+        "文化建设",
+        "生态文明建设"
+      ],
+      "source_answer_text": "经济建设; 文化建设; 生态文明建设",
+      "explanation": "见2023版教材31页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-01-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "中国特色社会主义制度包括(        )、(        )、(        )、以及各方面体制机制。",
+      "options": [
+        {
+          "label": "A",
+          "text": "根本制度"
+        },
+        {
+          "label": "B",
+          "text": "主要制度"
+        },
+        {
+          "label": "C",
+          "text": "重要制度"
+        },
+        {
+          "label": "D",
+          "text": "基本制度"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "根本制度",
+        "重要制度",
+        "基本制度"
+      ],
+      "source_answer_text": "根本制度; 重要制度; 基本制度",
+      "explanation": "见2023版教材20页。",
+      "notes": [],
+      "chapter_number": 1,
+      "chapter_title": "第一章 新时代坚持和发展中国特色社会主义"
+    },
+    {
+      "id": "xs-02-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "在推动高质量发展的同时，必须把(        )作为现代化建设的出发点和落脚点。",
+      "options": [
+        {
+          "label": "A",
+          "text": "制造业高质量发展"
+        },
+        {
+          "label": "B",
+          "text": "实现人民对美好生活的向往"
+        },
+        {
+          "label": "C",
+          "text": "创新驱动"
+        },
+        {
+          "label": "D",
+          "text": "发展新质生产力"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "实现人民对美好生活的向往"
+      ],
+      "source_answer_text": "实现人民对美好生活的向往",
+      "explanation": "见2023版教材45页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "一百年来，中国共产党团结带领中国人民进行的一切奋斗、一切牺牲、一切创造，归结起来就是一个主题(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "建立新中国"
+        },
+        {
+          "label": "B",
+          "text": "追求共同富裕"
+        },
+        {
+          "label": "C",
+          "text": "实现中华民族伟大复兴"
+        },
+        {
+          "label": "D",
+          "text": "实现人民对美好生活的向往"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "实现中华民族伟大复兴"
+      ],
+      "source_answer_text": "实现中华民族伟大复兴",
+      "explanation": "见2023版教材36页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是强国建设、民族复兴的唯一正确道路。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中华民族伟大复兴"
+        },
+        {
+          "label": "B",
+          "text": "中国式现代化"
+        },
+        {
+          "label": "C",
+          "text": "中国特色社会主义"
+        },
+        {
+          "label": "D",
+          "text": "中国梦"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "中国式现代化"
+      ],
+      "source_answer_text": "中国式现代化",
+      "explanation": "见2023版教材41页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "党的十九大提出，到(        )各方面制度更加完善，国家治理体系和治理能力现代化基本实现。",
+      "options": [
+        {
+          "label": "A",
+          "text": "2035年"
+        },
+        {
+          "label": "B",
+          "text": "2030年"
+        },
+        {
+          "label": "C",
+          "text": "2025年"
+        },
+        {
+          "label": "D",
+          "text": "2050年"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "2035年"
+      ],
+      "source_answer_text": "2035年",
+      "explanation": "见2023版教材40-41页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "从全面建成社会主义现代化强国总的战略安排来看，到2035年我国将(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面建成小康社会"
+        },
+        {
+          "label": "B",
+          "text": "实现中华民族伟大复兴的中国梦"
+        },
+        {
+          "label": "C",
+          "text": "把我国建设成为富强美丽文明和谐的社会现代化强国"
+        },
+        {
+          "label": "D",
+          "text": "基本实现社会主义现代化"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "基本实现社会主义现代化"
+      ],
+      "source_answer_text": "基本实现社会主义现代化",
+      "explanation": "见2023版教材40页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "关于中国式现代化，说法正确的是(        )\n①中国式现代化是中国共产党领导的社会主义现代化\n②共同富裕是中国式现代化的重要特征\n③走和平发展道路是中国式现代化的特色\n④中国式现代化就是西方模式的现代化",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②③"
+        },
+        {
+          "label": "B",
+          "text": "①②④"
+        },
+        {
+          "label": "C",
+          "text": "①③④"
+        },
+        {
+          "label": "D",
+          "text": "②③④"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "①②③"
+      ],
+      "source_answer_text": "①②③",
+      "explanation": "中国式现代化摒弃西方现代化老路，不是照搬西方模式，④错误。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "中国梦归根到底是(        )，必须紧紧依靠人民来实现，必须不断为人民造福。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家的梦"
+        },
+        {
+          "label": "B",
+          "text": "人民的梦"
+        },
+        {
+          "label": "C",
+          "text": "民族的梦"
+        },
+        {
+          "label": "D",
+          "text": "世界的梦"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "人民的梦"
+      ],
+      "source_answer_text": "人民的梦",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "习近平《在庆祝中国共产党成立105周年大会上的讲话》。讲话指出，党领导人民推进中国式现代化，______，拓展了发展中国家走向现代化的途径 。",
+      "options": [
+        {
+          "label": "A",
+          "text": "完全复制西方现代化模式"
+        },
+        {
+          "label": "B",
+          "text": "创造了人类文明新形态"
+        },
+        {
+          "label": "C",
+          "text": "已经实现共产主义"
+        },
+        {
+          "label": "D",
+          "text": "主要依靠对外掠夺实现发展"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "创造了人类文明新形态"
+      ],
+      "source_answer_text": "创造了人类文明新形态",
+      "explanation": "总书记讲话原文:“今天，党领导人民推进中国式现代化，创造了人类文明新形态，拓展了发展中国家走向现代化的途径” 。中国式现代化不走西方老路，不靠对外掠夺，共产主义是远大理想，并非当下已经实现，ACD错误。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-009",
+      "number": 9,
+      "type": "单选题",
+      "stem": "2021年7月1日，习近平在天安门城楼上庄严宣告，经过全党全国各族人民持续奋斗，我们实现了(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "第一个百年奋斗目标"
+        },
+        {
+          "label": "B",
+          "text": "社会主义现代化国家"
+        },
+        {
+          "label": "C",
+          "text": "社会主义现代化强国"
+        },
+        {
+          "label": "D",
+          "text": "中华民族伟大复兴"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "第一个百年奋斗目标"
+      ],
+      "source_answer_text": "第一个百年奋斗目标",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "下面哪些不属于中国式现代化的特征(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人口规模巨大的现代化"
+        },
+        {
+          "label": "B",
+          "text": "全体人民共同发展的现代化"
+        },
+        {
+          "label": "C",
+          "text": "经济高速发展的现代化"
+        },
+        {
+          "label": "D",
+          "text": "人与自然和谐共生的现代化"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全体人民共同发展的现代化",
+        "经济高速发展的现代化"
+      ],
+      "source_answer_text": "全体人民共同发展的现代化; 经济高速发展的现代化",
+      "explanation": "见2023版教材44-46页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "实现中华民族伟大复兴的中国梦，本质是(        )、(        )和(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家富强"
+        },
+        {
+          "label": "B",
+          "text": "社会稳定"
+        },
+        {
+          "label": "C",
+          "text": "民族振兴"
+        },
+        {
+          "label": "D",
+          "text": "人民幸福"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "国家富强",
+        "民族振兴",
+        "人民幸福"
+      ],
+      "source_answer_text": "国家富强; 民族振兴; 人民幸福",
+      "explanation": "见2023版教材37页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "在基本实现社会主义现代化的基础上，到本世纪中叶，把我国建设成为(        )、民主、文明、和谐、(        )的社会主义现代化强国。",
+      "options": [
+        {
+          "label": "A",
+          "text": "繁荣"
+        },
+        {
+          "label": "B",
+          "text": "富强"
+        },
+        {
+          "label": "C",
+          "text": "美丽"
+        },
+        {
+          "label": "D",
+          "text": "绿色"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "富强",
+        "美丽"
+      ],
+      "source_answer_text": "富强; 美丽",
+      "explanation": "见2023版教材40页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-02-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "中国梦是(        )的梦，与世界各国人民的美好梦想相通。",
+      "options": [
+        {
+          "label": "A",
+          "text": "和平"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "合作"
+        },
+        {
+          "label": "D",
+          "text": "共享"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "和平",
+        "发展",
+        "合作"
+      ],
+      "source_answer_text": "和平; 发展; 合作",
+      "explanation": "见2023版教材37页。",
+      "notes": [],
+      "chapter_number": 2,
+      "chapter_title": "第二章 以中国式现代化全面推进中华民族伟大复兴"
+    },
+    {
+      "id": "xs-03-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "事在四方，要在中央。(        )是党的领导的最高原则，是党保持团结统一和强大战斗力、不断取得胜利的关键所在。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党中央集中统一领导"
+        },
+        {
+          "label": "B",
+          "text": "不忘初心、牢记使命"
+        },
+        {
+          "label": "C",
+          "text": "全面从严治党"
+        },
+        {
+          "label": "D",
+          "text": "民主集中制"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党中央集中统一领导"
+      ],
+      "source_answer_text": "党中央集中统一领导",
+      "explanation": "教材66页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "习近平指出:“在国家治理体系的大棋局中， (        )是坐镇中军帐的‘帅’，车马炮各展其长， 一盘棋大局分明。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "党中央"
+        },
+        {
+          "label": "B",
+          "text": "国家机关"
+        },
+        {
+          "label": "C",
+          "text": "人民军队"
+        },
+        {
+          "label": "D",
+          "text": "人民群众"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党中央"
+      ],
+      "source_answer_text": "党中央",
+      "explanation": "教材64页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "中国特色社会主义有很多特点和特征，其中最本质的特征是:",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党领导"
+        },
+        {
+          "label": "B",
+          "text": "以经济建设为中心"
+        },
+        {
+          "label": "C",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "D",
+          "text": "“五位一体”总体布局"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "中国共产党领导"
+      ],
+      "source_answer_text": "中国共产党领导",
+      "explanation": "教材57页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )，关系党和国家前途命运，我们的全部事业都建立在这个基础之上，都根植于这个最本质特征和最大优势。",
+      "options": [
+        {
+          "label": "A",
+          "text": "改进和完善党的领导"
+        },
+        {
+          "label": "B",
+          "text": "全面推进党的改革"
+        },
+        {
+          "label": "C",
+          "text": "坚持和加强党的全面领导"
+        },
+        {
+          "label": "D",
+          "text": "扩大党员人数"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "坚持和加强党的全面领导"
+      ],
+      "source_answer_text": "坚持和加强党的全面领导",
+      "explanation": "教材61页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "马克思主义政党第一位的能力是:",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治领导力"
+        },
+        {
+          "label": "B",
+          "text": "思想引领力"
+        },
+        {
+          "label": "C",
+          "text": "群众组织力"
+        },
+        {
+          "label": "D",
+          "text": "社会号召力"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "政治领导力"
+      ],
+      "source_answer_text": "政治领导力",
+      "explanation": "教材61页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "中国特色社会主义制度是一个严密完整的科学制度体系，起四梁八柱作用的是根本制度、基本制度、重要制度，其中具有统领地位的是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导制度"
+        },
+        {
+          "label": "B",
+          "text": "人民当家作主制度"
+        },
+        {
+          "label": "C",
+          "text": "人民代表大会制度"
+        },
+        {
+          "label": "D",
+          "text": "不忘初心、牢记使命的制度"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党的领导制度"
+      ],
+      "source_answer_text": "党的领导制度",
+      "explanation": "教材69页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "党的领导是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面的"
+        },
+        {
+          "label": "B",
+          "text": "系统的"
+        },
+        {
+          "label": "C",
+          "text": "整体的"
+        },
+        {
+          "label": "D",
+          "text": "一元化的"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全面的",
+        "系统的",
+        "整体的"
+      ],
+      "source_answer_text": "全面的; 系统的; 整体的",
+      "explanation": "教材65页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "党章规定的民主集中制要求(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党员个人服从党的组织"
+        },
+        {
+          "label": "B",
+          "text": "少数服从多数"
+        },
+        {
+          "label": "C",
+          "text": "下级组织服从上级组织"
+        },
+        {
+          "label": "D",
+          "text": "全党各个组织和全体党员服从党的全国代表大会和中央委员会"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "党员个人服从党的组织",
+        "少数服从多数",
+        "下级组织服从上级组织",
+        "全党各个组织和全体党员服从党的全国代表大会和中央委员会"
+      ],
+      "source_answer_text": "党员个人服从党的组织; 少数服从多数; 下级组织服从上级组织; 全党各个组织和全体党员服从党的全国代表大会和中央委员会",
+      "explanation": "教材68页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "中国最大的国情就是中国共产党的领导。以下说法正确的是:(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党的领导地位是在历史奋斗中形成的。"
+        },
+        {
+          "label": "B",
+          "text": "中国共产党领导是人民当家作主的可靠保障。"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党领导关系中国特色社会主义的性质、方向和命运。"
+        },
+        {
+          "label": "D",
+          "text": "中国共产党领导是实现中华民族伟大复兴的根本保证。"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "中国共产党的领导地位是在历史奋斗中形成的。",
+        "中国共产党领导是人民当家作主的可靠保障。",
+        "中国共产党领导关系中国特色社会主义的性质、方向和命运。",
+        "中国共产党领导是实现中华民族伟大复兴的根本保证。"
+      ],
+      "source_answer_text": "中国共产党的领导地位是在历史奋斗中形成的。; 中国共产党领导是人民当家作主的可靠保障。; 中国共产党领导关系中国特色社会主义的性质、方向和命运。; 中国共产党领导是实现中华民族伟大复兴的根本保证。",
+      "explanation": "教材57-59页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "党在推进各项事业发展中发挥着(        )的作用，通过总揽全局、协调各方，把党的领导落实到国家治理各领域各方面各环节。",
+      "options": [
+        {
+          "label": "A",
+          "text": "把方向"
+        },
+        {
+          "label": "B",
+          "text": "谋大局"
+        },
+        {
+          "label": "C",
+          "text": "定政策"
+        },
+        {
+          "label": "D",
+          "text": "促改革"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "把方向",
+        "谋大局",
+        "定政策",
+        "促改革"
+      ],
+      "source_answer_text": "把方向; 谋大局; 定政策; 促改革",
+      "explanation": "教材66页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-03-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "中国共产党作为最高政治领导力量是由我国(        )和(        )决定的。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家性质"
+        },
+        {
+          "label": "B",
+          "text": "政治制度体系"
+        },
+        {
+          "label": "C",
+          "text": "经济基础"
+        },
+        {
+          "label": "D",
+          "text": "经济制度体系"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "correct_answer_text": [
+        "国家性质",
+        "政治制度体系"
+      ],
+      "source_answer_text": "国家性质; 政治制度体系",
+      "explanation": "教材64页",
+      "notes": [],
+      "chapter_number": 3,
+      "chapter_title": "第三章坚持党的全面领导"
+    },
+    {
+      "id": "xs-04-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "(        )是创造历史的真正动力，是历史发展和社会进步的主体力量。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家"
+        },
+        {
+          "label": "B",
+          "text": "政府"
+        },
+        {
+          "label": "C",
+          "text": "人民"
+        },
+        {
+          "label": "D",
+          "text": "经济"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材75页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "习近平总书记指出:“时代是出卷人，我们是答卷人，(        )是阅卷人。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民"
+        },
+        {
+          "label": "B",
+          "text": "公民"
+        },
+        {
+          "label": "C",
+          "text": "政府"
+        },
+        {
+          "label": "D",
+          "text": "国家"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材82页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是最大的政治，决定事业兴衰成败。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济"
+        },
+        {
+          "label": "B",
+          "text": "政绩"
+        },
+        {
+          "label": "C",
+          "text": "文化"
+        },
+        {
+          "label": "D",
+          "text": "民心"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "民心"
+      ],
+      "source_answer_text": "民心",
+      "explanation": "教材76页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是中国共产党的根本政治立场，是马克思主义政党区别于其他政党的显著标志。",
+      "options": [
+        {
+          "label": "A",
+          "text": "一个中国原则"
+        },
+        {
+          "label": "B",
+          "text": "人民立场"
+        },
+        {
+          "label": "C",
+          "text": "为中国人民谋幸福"
+        },
+        {
+          "label": "D",
+          "text": "为中华民族谋复兴"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "人民立场"
+      ],
+      "source_answer_text": "人民立场",
+      "explanation": "教材78页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "我国的各级国家  机关和重要机构，都冠以“(        )”的称号，反映了我国政权的基本定位。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民"
+        },
+        {
+          "label": "B",
+          "text": "群众"
+        },
+        {
+          "label": "C",
+          "text": "阶级"
+        },
+        {
+          "label": "D",
+          "text": "工人"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民"
+      ],
+      "source_answer_text": "人民",
+      "explanation": "教材77页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-006",
+      "number": 6,
+      "type": "多选题",
+      "stem": "中国共产党作为以马克思主义为指导的无产阶级政党，除了国家、民族、人民的利益，没有自己特殊的利益，从来不代表(        )的利益。",
+      "options": [
+        {
+          "label": "A",
+          "text": "任何利益集团"
+        },
+        {
+          "label": "B",
+          "text": "任何权势团体"
+        },
+        {
+          "label": "C",
+          "text": "任何特权阶层"
+        },
+        {
+          "label": "D",
+          "text": "任何普通群众"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "任何利益集团",
+        "任何权势团体",
+        "任何特权阶层"
+      ],
+      "source_answer_text": "任何利益集团; 任何权势团体; 任何特权阶层",
+      "explanation": "教材77页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "扎实推进共同富裕必须坚持正确的原则包括(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "鼓励勤劳创新致富"
+        },
+        {
+          "label": "B",
+          "text": "坚持基本经济制度"
+        },
+        {
+          "label": "C",
+          "text": "尽力而为量力而行"
+        },
+        {
+          "label": "D",
+          "text": "坚持循序渐进"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "鼓励勤劳创新致富",
+        "坚持基本经济制度",
+        "尽力而为量力而行",
+        "坚持循序渐进"
+      ],
+      "source_answer_text": "鼓励勤劳创新致富; 坚持基本经济制度; 尽力而为量力而行; 坚持循序渐进",
+      "explanation": "教材88页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "我们党的最大政治优势是(        )，党执政后的最大危险是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "马克思主义"
+        },
+        {
+          "label": "B",
+          "text": "放弃指导思想"
+        },
+        {
+          "label": "C",
+          "text": "密切联系群众"
+        },
+        {
+          "label": "D",
+          "text": "脱离群众"
+        }
+      ],
+      "correct_answer": [
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "密切联系群众",
+        "脱离群众"
+      ],
+      "source_answer_text": "密切联系群众; 脱离群众",
+      "explanation": "教材79页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "对“江山就是人民、人民就是江山”的理解是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "闪耀着历史唯物主义的真理光芒"
+        },
+        {
+          "label": "B",
+          "text": "充分说明我国国体政体的人民性"
+        },
+        {
+          "label": "C",
+          "text": "人民是我们党的生命之根、执政之基、力量之源"
+        },
+        {
+          "label": "D",
+          "text": "这是由我们党的性质、宗旨决定的"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "闪耀着历史唯物主义的真理光芒",
+        "充分说明我国国体政体的人民性",
+        "人民是我们党的生命之根、执政之基、力量之源",
+        "这是由我们党的性质、宗旨决定的"
+      ],
+      "source_answer_text": "闪耀着历史唯物主义的真理光芒; 充分说明我国国体政体的人民性; 人民是我们党的生命之根、执政之基、力量之源; 这是由我们党的性质、宗旨决定的",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-04-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "以下关于共同富裕的理解，正确的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "共同富裕是社会主义的本质要求，是中国式现代化的重要特征。"
+        },
+        {
+          "label": "B",
+          "text": "共同富裕是全体人民共同富裕"
+        },
+        {
+          "label": "C",
+          "text": "共同富裕只是人民群众物质生活富裕"
+        },
+        {
+          "label": "D",
+          "text": "共同富裕不是整齐划一的平均主义"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "共同富裕是社会主义的本质要求，是中国式现代化的重要特征。",
+        "共同富裕是全体人民共同富裕",
+        "共同富裕不是整齐划一的平均主义"
+      ],
+      "source_answer_text": "共同富裕是社会主义的本质要求，是中国式现代化的重要特征。; 共同富裕是全体人民共同富裕; 共同富裕不是整齐划一的平均主义",
+      "explanation": "教材87-88页",
+      "notes": [],
+      "chapter_number": 4,
+      "chapter_title": "第四章 坚持以人民为中心"
+    },
+    {
+      "id": "xs-05-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "改革发展稳定是我国社会主义现代化建设的三个重要支点，(        )是解决一切经济社会问题的关键。",
+      "options": [
+        {
+          "label": "A",
+          "text": "改革"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "稳定"
+        },
+        {
+          "label": "D",
+          "text": "开放"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "发展"
+      ],
+      "source_answer_text": "发展",
+      "explanation": "教材103页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "改革和(        )如鸟之两翼、车之两轮，相辅相成、相伴而生。",
+      "options": [
+        {
+          "label": "A",
+          "text": "开放"
+        },
+        {
+          "label": "B",
+          "text": "发展"
+        },
+        {
+          "label": "C",
+          "text": "稳定"
+        },
+        {
+          "label": "D",
+          "text": "法治"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "法治"
+      ],
+      "source_answer_text": "法治",
+      "explanation": "教材104页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "改革开放是决定当代中国命运的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "关键一招"
+        },
+        {
+          "label": "B",
+          "text": "核心举措"
+        },
+        {
+          "label": "C",
+          "text": "关键环节"
+        },
+        {
+          "label": "D",
+          "text": "伟大革命"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "关键一招"
+      ],
+      "source_answer_text": "关键一招",
+      "explanation": "教材91页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )，是一个国家现代化的重要标志。",
+      "options": [
+        {
+          "label": "A",
+          "text": "国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "B",
+          "text": "实现全体人民共同富裕"
+        },
+        {
+          "label": "C",
+          "text": "社会主义大繁荣大发展"
+        },
+        {
+          "label": "D",
+          "text": "进入世界发达国家行列"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "国家治理体系和治理能力现代化"
+      ],
+      "source_answer_text": "国家治理体系和治理能力现代化",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "把中国特色社会主义制度坚持好完善好， 最重要的是发挥好这个制度的作用，把制度优势转化为(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "执行力"
+        },
+        {
+          "label": "B",
+          "text": "管理效能"
+        },
+        {
+          "label": "C",
+          "text": "协调能力"
+        },
+        {
+          "label": "D",
+          "text": "治理效能"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "治理效能"
+      ],
+      "source_answer_text": "治理效能",
+      "explanation": "教材102页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "统筹推进各领域各方面改革开放，必须以全面深化改革总目标为引领，以(        )为主线，以经济体制改革为重点，以重要领域和关键环节改革为突破口，使各方面改革协同推进、环环相扣、形成合力。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济建设"
+        },
+        {
+          "label": "B",
+          "text": "政治建设"
+        },
+        {
+          "label": "C",
+          "text": "制度建设"
+        },
+        {
+          "label": "D",
+          "text": "文化建设"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "制度建设"
+      ],
+      "source_answer_text": "制度建设",
+      "explanation": "教材99页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "全面深化改革开放，是新时代坚持和发展中国特色社会主义的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "根本动力"
+        },
+        {
+          "label": "B",
+          "text": "鲜明特色"
+        },
+        {
+          "label": "C",
+          "text": "目标任务"
+        },
+        {
+          "label": "D",
+          "text": "基本路径"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "根本动力"
+      ],
+      "source_answer_text": "根本动力",
+      "explanation": "教材105页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "全面深化改革总目标是:(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "完善和发展中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "推进国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "C",
+          "text": "促进经济社会发展"
+        },
+        {
+          "label": "D",
+          "text": "加强政府宏观调控"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "correct_answer_text": [
+        "完善和发展中国特色社会主义制度",
+        "推进国家治理体系和治理能力现代化"
+      ],
+      "source_answer_text": "完善和发展中国特色社会主义制度; 推进国家治理体系和治理能力现代化",
+      "explanation": "教材98页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-05-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "推进国家治理体系和治理能力现代化，必须把中国特色社会主义制度优势转化为国家治理效能。要更加注重治理能力建设，增强按制度办事、依法办事意识，善于运用制度和法律治理国家，把各方面制度优势转化为管理国家的效能，提高党(        )水平。",
+      "options": [
+        {
+          "label": "A",
+          "text": "科学执政"
+        },
+        {
+          "label": "B",
+          "text": "民主执政"
+        },
+        {
+          "label": "C",
+          "text": "依法执政"
+        },
+        {
+          "label": "D",
+          "text": "合理执政"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "科学执政",
+        "民主执政",
+        "依法执政"
+      ],
+      "source_answer_text": "科学执政; 民主执政; 依法执政",
+      "explanation": "教材102页",
+      "notes": [],
+      "chapter_number": 5,
+      "chapter_title": "第五章 全面深化改革开放"
+    },
+    {
+      "id": "xs-06-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "高质量发展是新时代我国经济社会发展的鲜明主题，是全面建设社会主义现代化国家的首要任务。推动高质量发展的主线是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "改革创新"
+        },
+        {
+          "label": "B",
+          "text": "实施扩大内需战略"
+        },
+        {
+          "label": "C",
+          "text": "深化供给侧结构性改革"
+        },
+        {
+          "label": "D",
+          "text": "加快构建新发展格局"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "深化供给侧结构性改革"
+      ],
+      "source_answer_text": "深化供给侧结构性改革",
+      "explanation": "见教材118页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "发展理念是发展行动的先导，是发展思路、发展方式、发展着力点的集中体现。发展理念从根本上决定着发展成效乃至成败。新发展阶段必须坚定不移贯彻创新、协调、绿色、开放、共享的新发展理念。其中，创新是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "引领发展的第一动力"
+        },
+        {
+          "label": "B",
+          "text": "国家繁荣发展的必由之路"
+        },
+        {
+          "label": "C",
+          "text": "持续健康发展的内在要求"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义的本质要求"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "引领发展的第一动力"
+      ],
+      "source_answer_text": "引领发展的第一动力",
+      "explanation": "见教材115页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "高质量发展是全面建设社会主义现代化国家的首要任务，推动高质量发展的战略基点是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "加快实现高水平科技自立自强"
+        },
+        {
+          "label": "B",
+          "text": "加快构建新发展格局"
+        },
+        {
+          "label": "C",
+          "text": "推进农业现代化"
+        },
+        {
+          "label": "D",
+          "text": "更好统筹质的有效提升和量的合理增长"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "加快构建新发展格局"
+      ],
+      "source_answer_text": "加快构建新发展格局",
+      "explanation": "见教材125页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "党的十八大以来，习近平总书记顺应时代和实践发展的新要求，坚持以人民为中心的发展思想，鲜明提出要坚定不移贯彻创新、协调、绿色、开放、共享的新发展理念，引领我国发展全局发生历史性变革。其中，开放发展注重的是解决(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "发展不平衡问题"
+        },
+        {
+          "label": "B",
+          "text": "发展动力问题"
+        },
+        {
+          "label": "C",
+          "text": "发展内外联动问题"
+        },
+        {
+          "label": "D",
+          "text": "社会公平正义问题"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "发展内外联动问题"
+      ],
+      "source_answer_text": "发展内外联动问题",
+      "explanation": "见教材115页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "全面建成新发展格局任重道远，必须坚持问题导向和系统观念，着力破除制约加快构建新发展格局的主要矛盾和问题，不断扬优势、补短板、强弱项。要坚持把发展经济的着力点放在(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "制度创新上"
+        },
+        {
+          "label": "B",
+          "text": "乡村振兴上"
+        },
+        {
+          "label": "C",
+          "text": "对外开放上"
+        },
+        {
+          "label": "D",
+          "text": "实体经济上"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "实体经济上"
+      ],
+      "source_answer_text": "实体经济上",
+      "explanation": "见教材129页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "促进区域协调发展，是贯彻新发展理念的重要内容，也是实现高质量发展的必然要求。新形势下促进区域协调发展，要深人实施区域协调发展战略、区域重大战略、主体功能区战略。以下属于区域协调发展战略的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "高标准、高质量建设雄安新区"
+        },
+        {
+          "label": "B",
+          "text": "推进长江经济带发展"
+        },
+        {
+          "label": "C",
+          "text": "推进粤港澳大湾区建设"
+        },
+        {
+          "label": "D",
+          "text": "鼓励东部地区加快推进现代化"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "鼓励东部地区加快推进现代化"
+      ],
+      "source_answer_text": "鼓励东部地区加快推进现代化",
+      "explanation": "见教材133页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "国家富强，就是要在全面建成小康社会基础上，全面建成富强民主文明和谐美丽的社会主义现代化强国。社会主义现代化强国的根基是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "农业强国"
+        },
+        {
+          "label": "B",
+          "text": "实体经济"
+        },
+        {
+          "label": "C",
+          "text": "现代服务业"
+        },
+        {
+          "label": "D",
+          "text": "保持优势产业的领先地位"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "农业强国"
+      ],
+      "source_answer_text": "农业强国",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "坚持和发展中国特色社会主义，是一个长期的、不断前进的奋斗历程。党的十八大以来，以习近平同志为核心的党中央领导全党全国各族人民开创了中国特色社会主义新时代，实现了具有里程碑意义的伟大变革。新时代我国发展壮大的必由之路是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "团结奋斗"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义"
+        },
+        {
+          "label": "C",
+          "text": "贯彻新发展理念"
+        },
+        {
+          "label": "D",
+          "text": "全面从严治党"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "贯彻新发展理念"
+      ],
+      "source_answer_text": "贯彻新发展理念",
+      "explanation": "见教材114页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-009",
+      "number": 9,
+      "type": "单选题",
+      "stem": "构建新发展格局，是根据我国发展阶段、发展环境、条件变化，特别是基于我国比较优势变化，审时度势作出的重大决策，是关系我国发展全局的重大战略任务。构建新发展格局最本质的特征是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "实现高水平的自立自强"
+        },
+        {
+          "label": "B",
+          "text": "推动实施扩大内需战略同深化供给侧结构性改革有机结合"
+        },
+        {
+          "label": "C",
+          "text": "推动产业链供应链优化升级"
+        },
+        {
+          "label": "D",
+          "text": "建设现代化经济体系"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "实现高水平的自立自强"
+      ],
+      "source_answer_text": "实现高水平的自立自强",
+      "explanation": "见教材129页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-010",
+      "number": 10,
+      "type": "单选题",
+      "stem": "2023年9月，习近平总书记在黑龙江考察时首次提出了一个令人耳目一新的概念——“新质生产力”。相对于传统生产力，新质生产力呈现出颠覆性创新驱动、产业链条新、发展质量高等特征。推动新质生产力形成，我们要(        )\n①加强科技创新驱动力，推动国有资本向前瞻性战略性新兴产业集中\n②以国际国内双循环为主体，进一步提高我国经济发展的质量和效益\n③着力于创新政府干预市场的方式方法，拓展政府干预的广度和深度\n④深化体制机制改革，促进资本、数据等关键生产要素更充分的流动",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②"
+        },
+        {
+          "label": "B",
+          "text": "①④"
+        },
+        {
+          "label": "C",
+          "text": "②③"
+        },
+        {
+          "label": "D",
+          "text": "③④"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "①④"
+      ],
+      "source_answer_text": "①④",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-011",
+      "number": 11,
+      "type": "单选题",
+      "stem": "现代化产业体系是国家经济现代化的重要标志。引领国家未来产业发展的决定性力量是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "战略性新兴产业"
+        },
+        {
+          "label": "B",
+          "text": "现代服务业"
+        },
+        {
+          "label": "C",
+          "text": "数字经济"
+        },
+        {
+          "label": "D",
+          "text": "现代农业"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "战略性新兴产业"
+      ],
+      "source_answer_text": "战略性新兴产业",
+      "explanation": "见教材130页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "高质量发展是全面建设社会主义现代化国家的首要任务。高质量发展，就是",
+      "options": [
+        {
+          "label": "A",
+          "text": "能够很好满足人民日益增长的美好生活需要的发展"
+        },
+        {
+          "label": "B",
+          "text": "体现新发展理念的发展"
+        },
+        {
+          "label": "C",
+          "text": "创新成为第一动力、协调成为内生特点、绿色成为普遍形态、开放成为必由之路、共享成为根本目的的发展"
+        },
+        {
+          "label": "D",
+          "text": "从“有没有”转向“好不好”的发展"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "能够很好满足人民日益增长的美好生活需要的发展",
+        "体现新发展理念的发展",
+        "创新成为第一动力、协调成为内生特点、绿色成为普遍形态、开放成为必由之路、共享成为根本目的的发展",
+        "从“有没有”转向“好不好”的发展"
+      ],
+      "source_answer_text": "能够很好满足人民日益增长的美好生活需要的发展; 体现新发展理念的发展; 创新成为第一动力、协调成为内生特点、绿色成为普遍形态、开放成为必由之路、共享成为根本目的的发展; 从“有没有”转向“好不好”的发展",
+      "explanation": "见教材117页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "迈上新征程，我国民营经济只能壮大，不能弱化，而且要走向更加广阔的舞台。民营经济是",
+      "options": [
+        {
+          "label": "A",
+          "text": "非公有制经济的主要经济组织形式"
+        },
+        {
+          "label": "B",
+          "text": "推进中国式现代化的生力军"
+        },
+        {
+          "label": "C",
+          "text": "高质量发展的重要基础"
+        },
+        {
+          "label": "D",
+          "text": "推动我国全面建成社会主义现代化强国、实现第二个百年奋斗目标的重要力量"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "非公有制经济的主要经济组织形式",
+        "推进中国式现代化的生力军",
+        "高质量发展的重要基础",
+        "推动我国全面建成社会主义现代化强国、实现第二个百年奋斗目标的重要力量"
+      ],
+      "source_answer_text": "非公有制经济的主要经济组织形式; 推进中国式现代化的生力军; 高质量发展的重要基础; 推动我国全面建成社会主义现代化强国、实现第二个百年奋斗目标的重要力量",
+      "explanation": "见教材122页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-014",
+      "number": 14,
+      "type": "多选题",
+      "stem": "我国非公有制经济是改革开放以来在中国共产党的方针政策指引下发展起来的，是社会主义场经济的重要组成部分，是",
+      "options": [
+        {
+          "label": "A",
+          "text": "稳定经济的重要基础"
+        },
+        {
+          "label": "B",
+          "text": "国家税收的重要来源和就业创业的重要领域"
+        },
+        {
+          "label": "C",
+          "text": "金融发展的重要依托"
+        },
+        {
+          "label": "D",
+          "text": "技术创新的重要主体和经济持续健康发展的重要力量"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "稳定经济的重要基础",
+        "国家税收的重要来源和就业创业的重要领域",
+        "金融发展的重要依托",
+        "技术创新的重要主体和经济持续健康发展的重要力量"
+      ],
+      "source_answer_text": "稳定经济的重要基础; 国家税收的重要来源和就业创业的重要领域; 金融发展的重要依托; 技术创新的重要主体和经济持续健康发展的重要力量",
+      "explanation": "见教材121-122页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-015",
+      "number": 15,
+      "type": "多选题",
+      "stem": "创新、协调、绿色、开放、共享的新发展理念相互贯通、相互促进，是具有内在联系的集合体。以下说法正确的有",
+      "options": [
+        {
+          "label": "A",
+          "text": "协调发展注重的是解决发展内外联动问题"
+        },
+        {
+          "label": "B",
+          "text": "绿色发展注重的是解决人与自然和谐共生问题"
+        },
+        {
+          "label": "C",
+          "text": "开放发展注重的是解决发展不平衡问题"
+        },
+        {
+          "label": "D",
+          "text": "共享发展注重的是解决社会公平正义问题"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "绿色发展注重的是解决人与自然和谐共生问题",
+        "共享发展注重的是解决社会公平正义问题"
+      ],
+      "source_answer_text": "绿色发展注重的是解决人与自然和谐共生问题; 共享发展注重的是解决社会公平正义问题",
+      "explanation": "见教材115页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-06-016",
+      "number": 16,
+      "type": "多选题",
+      "stem": "公有制经济是全体人民的宝贵财富，公有制主体地位不能动摇，国有经济主导作用不能动摇这是我国各族人民共享发展成果的制度性保证，也是巩固党的执政地位、坚持我国社会主义制度的重要保证。国有企业是",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国特色社会主义的重要物质基础"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义的政治基础"
+        },
+        {
+          "label": "C",
+          "text": "我们党执政兴国的重要支柱"
+        },
+        {
+          "label": "D",
+          "text": "我们党执政兴国的依靠力量"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "中国特色社会主义的重要物质基础",
+        "中国特色社会主义的政治基础",
+        "我们党执政兴国的重要支柱",
+        "我们党执政兴国的依靠力量"
+      ],
+      "source_answer_text": "中国特色社会主义的重要物质基础; 中国特色社会主义的政治基础; 我们党执政兴国的重要支柱; 我们党执政兴国的依靠力量",
+      "explanation": "见教材121页",
+      "notes": [],
+      "chapter_number": 6,
+      "chapter_title": "第六章 推动高质量发展"
+    },
+    {
+      "id": "xs-07-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "教育是国之大计、党之大计，是功在当代、利在千秋的德政工程。发展教育的根本尺度是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "立德树人"
+        },
+        {
+          "label": "B",
+          "text": "价值观塑造"
+        },
+        {
+          "label": "C",
+          "text": "人民满意"
+        },
+        {
+          "label": "D",
+          "text": "服务中华民族伟大复兴"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "人民满意"
+      ],
+      "source_answer_text": "人民满意",
+      "explanation": "见教材144页",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "建设教育强国是全面建成社会主义现代化强国的战略先导。我们要建设的教育强国，是中国特色社会主义教育强国。建设中国特色社会主义教育强国的根本任务是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "立德树人"
+        },
+        {
+          "label": "B",
+          "text": "为党育人、为国育才"
+        },
+        {
+          "label": "C",
+          "text": "服务中华民族伟大复兴"
+        },
+        {
+          "label": "D",
+          "text": "支撑引领中国式现代化"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "立德树人"
+      ],
+      "source_answer_text": "立德树人",
+      "explanation": "见教材140页",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是我们攀登世界科技高峰的必由之路。",
+      "options": [
+        {
+          "label": "A",
+          "text": "技术引进"
+        },
+        {
+          "label": "B",
+          "text": "自主创新"
+        },
+        {
+          "label": "C",
+          "text": "国际合作"
+        },
+        {
+          "label": "D",
+          "text": "模仿创新"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "自主创新"
+      ],
+      "source_answer_text": "自主创新",
+      "explanation": "关键核心技术是要不来、买不来、讨不来的，必须依靠自主创新。",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "全面建设社会主义现代化国家，教育是根本，科技是关键，人才是基础。其中，科技是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "第一生产力"
+        },
+        {
+          "label": "B",
+          "text": "第一资源"
+        },
+        {
+          "label": "C",
+          "text": "第一动力"
+        },
+        {
+          "label": "D",
+          "text": "第一路径"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "第一生产力"
+      ],
+      "source_answer_text": "第一生产力",
+      "explanation": "见教材135",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "必须坚持(        )是第一生产力、(        )是第一资源、(        )是第一动力。",
+      "options": [
+        {
+          "label": "A",
+          "text": "科技;人才;创新"
+        },
+        {
+          "label": "B",
+          "text": "人才;科技;创新"
+        },
+        {
+          "label": "C",
+          "text": "科技;创新;人才"
+        },
+        {
+          "label": "D",
+          "text": "创新;科技;人才"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "科技;人才;创新"
+      ],
+      "source_answer_text": "科技;人才;创新",
+      "explanation": "这是党的二十大报告中的重要论断:科技是第一生产力，人才是第一资源，创新是第一动力。",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-006",
+      "number": 6,
+      "type": "多选题",
+      "stem": "教育是功在当代、利在千秋的德政工程，对提高人民综合素质、促进人的全面发展、增强中华民族创新创造活力、实现中华民族伟大复兴具有决定性意义。办好中国特色社会主义教育的基本原则是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持党对教育工作的全面领导"
+        },
+        {
+          "label": "B",
+          "text": "坚持党的教育方针"
+        },
+        {
+          "label": "C",
+          "text": "坚持社会主义办学方向"
+        },
+        {
+          "label": "D",
+          "text": "坚持扎根中国大地办教育"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持党对教育工作的全面领导",
+        "坚持党的教育方针",
+        "坚持社会主义办学方向",
+        "坚持扎根中国大地办教育"
+      ],
+      "source_answer_text": "坚持党对教育工作的全面领导; 坚持党的教育方针; 坚持社会主义办学方向; 坚持扎根中国大地办教育",
+      "explanation": "见教材141-142",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "教育、科技、人才是全面建设社会主义现代化国家的基础性、战略性支撑。全面建设社会主义，(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "教育是根本，科技是关键，人才是基础"
+        },
+        {
+          "label": "B",
+          "text": "必须坚持科技是第一生产力、人才是第一资源、创新是第一动力"
+        },
+        {
+          "label": "C",
+          "text": "必须坚持教育优先发展、科技自立自强、人才引领驱动"
+        },
+        {
+          "label": "D",
+          "text": "必须深入实施科教兴国战略、人才强国战略、创新驱动发展战略"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "教育是根本，科技是关键，人才是基础",
+        "必须坚持科技是第一生产力、人才是第一资源、创新是第一动力",
+        "必须坚持教育优先发展、科技自立自强、人才引领驱动",
+        "必须深入实施科教兴国战略、人才强国战略、创新驱动发展战略"
+      ],
+      "source_answer_text": "教育是根本，科技是关键，人才是基础; 必须坚持科技是第一生产力、人才是第一资源、创新是第一动力; 必须坚持教育优先发展、科技自立自强、人才引领驱动; 必须深入实施科教兴国战略、人才强国战略、创新驱动发展战略",
+      "explanation": "见教材135、136页",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "千秋基业，人才为先。全面建设社会主义现代化国家，要聚天下英才而用之，推动我国由人才大国迈向人才强国。人才是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "人力资源中能力和素质较高的劳动者"
+        },
+        {
+          "label": "B",
+          "text": "实现民族振兴、赢得国际竞争主动的战略资源"
+        },
+        {
+          "label": "C",
+          "text": "我们党执政的最大底气和最深厚的根基"
+        },
+        {
+          "label": "D",
+          "text": "引领发展的第一动力"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "correct_answer_text": [
+        "人力资源中能力和素质较高的劳动者",
+        "实现民族振兴、赢得国际竞争主动的战略资源"
+      ],
+      "source_answer_text": "人力资源中能力和素质较高的劳动者; 实现民族振兴、赢得国际竞争主动的战略资源",
+      "explanation": "见教材151页",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "科技自立自强是国家强盛之基、安全之要。加快建设科技强国，必须坚持走中国特色自主创新道路，发挥新型举国体制优势，完善国家创新体系，加快关键核心技术攻关，实现高水平科技自立自强。要打赢关键核心技术攻坚战，这是因为 (        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "关键核心技术是要不来、买不来、讨不来的"
+        },
+        {
+          "label": "B",
+          "text": "关键核心技术是国之重器"
+        },
+        {
+          "label": "C",
+          "text": "关键核心技术必须掌握在自己手中"
+        },
+        {
+          "label": "D",
+          "text": "掌握最关键最核心的技术才能从根本上保障国家经济安全、国防安全和其他安全"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "关键核心技术是要不来、买不来、讨不来的",
+        "关键核心技术是国之重器",
+        "关键核心技术必须掌握在自己手中",
+        "掌握最关键最核心的技术才能从根本上保障国家经济安全、国防安全和其他安全"
+      ],
+      "source_answer_text": "关键核心技术是要不来、买不来、讨不来的; 关键核心技术是国之重器; 关键核心技术必须掌握在自己手中; 掌握最关键最核心的技术才能从根本上保障国家经济安全、国防安全和其他安全",
+      "explanation": "ABCD 答案解析见教材148页",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-07-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "落实立德树人根本任务，必须着力解决好(        )的问题，这是教育的根本问题。",
+      "options": [
+        {
+          "label": "A",
+          "text": "培养什么人"
+        },
+        {
+          "label": "B",
+          "text": "怎样培养人"
+        },
+        {
+          "label": "C",
+          "text": "为谁培养人"
+        },
+        {
+          "label": "D",
+          "text": "谁来培养人"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "培养什么人",
+        "怎样培养人",
+        "为谁培养人"
+      ],
+      "source_answer_text": "培养什么人; 怎样培养人; 为谁培养人",
+      "explanation": "“培养什么人、怎样培养人、为谁培养人”是教育的根本问题，也是建设教育强国的核心课题。",
+      "notes": [],
+      "chapter_number": 7,
+      "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略"
+    },
+    {
+      "id": "xs-08-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "统一战线是中国共产党夺取革命、建设、改革事业胜利的重要法宝，也是实现中华民族伟大复兴的重要法宝。统战工作的本质要求是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "大团结大联合"
+        },
+        {
+          "label": "B",
+          "text": "围绕中心、服务大局"
+        },
+        {
+          "label": "C",
+          "text": "在尊重多样性中寻求一致性"
+        },
+        {
+          "label": "D",
+          "text": "统一思想"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "大团结大联合"
+      ],
+      "source_answer_text": "大团结大联合",
+      "explanation": "见教材175页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "中国特色社会主义政治发展道路，是近代以来中国人民长期奋斗历史逻辑、理论逻辑、实践逻辑的必然结果，是坚持党的本质属性、践行党的根本宗旨的必然要求。走中国特色社会主义政治发展道路，最根本的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持人民当家作主"
+        },
+        {
+          "label": "B",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "C",
+          "text": "坚持以人民为中心"
+        },
+        {
+          "label": "D",
+          "text": "坚持独立自主"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "坚持党的领导"
+      ],
+      "source_answer_text": "坚持党的领导",
+      "explanation": "见教材163页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "多民族是我国的一大特色，也是我国发展的一大有利因素。中华民族和各民族的关系，是一个大家庭和家庭成员的关系，各民族的关系是一个大家庭里不同成员的关系。民族团结之本是 (        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "民族区域自治制度"
+        },
+        {
+          "label": "B",
+          "text": "各民族共同团结奋斗、共同繁荣发展"
+        },
+        {
+          "label": "C",
+          "text": "保障少数民族当家作主，管理本民族、本地区事务的权利"
+        },
+        {
+          "label": "D",
+          "text": "中华民族共同体意识"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "中华民族共同体意识"
+      ],
+      "source_answer_text": "中华民族共同体意识",
+      "explanation": "见教材177页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "统一战线是凝聚人心、汇聚力量的强大法宝。统一战线最鲜明的特征(或:统一战线最核心最根本的问题)是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民至上"
+        },
+        {
+          "label": "B",
+          "text": "求同存异"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "团结奋斗"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的领导"
+      ],
+      "source_answer_text": "党的领导",
+      "explanation": "见教材176页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "新时代我国民主政治领域具有重大创新意义的标志性成果是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "协商民主"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义政治发展道路"
+        },
+        {
+          "label": "C",
+          "text": "党内民主"
+        },
+        {
+          "label": "D",
+          "text": "全过程人民民主"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "全过程人民民主"
+      ],
+      "source_answer_text": "全过程人民民主",
+      "explanation": "见教材164页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "制度优势是一个政党、一个国家的最大优势。坚定中国特色社会主义制度自信，首先要(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚定对社会主义基本经济制度的自信"
+        },
+        {
+          "label": "B",
+          "text": "坚定对中国特色社会主义政治制度的自信"
+        },
+        {
+          "label": "C",
+          "text": "坚定对中国传统文化的自信"
+        },
+        {
+          "label": "D",
+          "text": "坚定对马克思主义立场观点方法的自信"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "坚定对中国特色社会主义政治制度的自信"
+      ],
+      "source_answer_text": "坚定对中国特色社会主义政治制度的自信",
+      "explanation": "见教材158页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "铸牢中华民族共同体意识，就是要引导各族人民牢固树立共同体理念。共同体理念的内容是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "休戚与共"
+        },
+        {
+          "label": "B",
+          "text": "荣辱与共"
+        },
+        {
+          "label": "C",
+          "text": "生死与共"
+        },
+        {
+          "label": "D",
+          "text": "命运与共"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "休戚与共",
+        "荣辱与共",
+        "生死与共",
+        "命运与共"
+      ],
+      "source_answer_text": "休戚与共; 荣辱与共; 生死与共; 命运与共",
+      "explanation": "见教材177页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "全过程人民民主的“全过程”，集中体现为(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "全链条"
+        },
+        {
+          "label": "B",
+          "text": "全方位"
+        },
+        {
+          "label": "C",
+          "text": "全覆盖"
+        },
+        {
+          "label": "D",
+          "text": "全领域"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全链条",
+        "全方位",
+        "全覆盖"
+      ],
+      "source_answer_text": "全链条; 全方位; 全覆盖",
+      "explanation": "全过程人民民主是全链条、全方位、全覆盖的民主。它把民主选举、协商、决策、管理、监督贯通起来，涵盖经济、政治、文化、社会、生态文明等各方面。",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "全过程人民民主的提出、实践和发展，鲜明展示了我们党始终高举人民民主旗帜、实现人民当家作主的坚定立场，深刻彰显了我国人民民主的鲜明特色和显著优势，实现了(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "过程民主和成果民主相统一"
+        },
+        {
+          "label": "B",
+          "text": "程序民主和实质民主相统一"
+        },
+        {
+          "label": "C",
+          "text": "直接民主和间接民主相统一"
+        },
+        {
+          "label": "D",
+          "text": "人民民主和国家意志相统一"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "过程民主和成果民主相统一",
+        "程序民主和实质民主相统一",
+        "直接民主和间接民主相统一",
+        "人民民主和国家意志相统一"
+      ],
+      "source_answer_text": "过程民主和成果民主相统一; 程序民主和实质民主相统一; 直接民主和间接民主相统一; 人民民主和国家意志相统一",
+      "explanation": "见教材165-166页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "全过程人民民主，是中国共产党团结带领人民追求民主、发展民主、实现民主的伟大创造，是新时代我国民主政治领域具有重大创新意义的标志性成果。全过程人民民主是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "全链条的民主"
+        },
+        {
+          "label": "B",
+          "text": "全方位的民主"
+        },
+        {
+          "label": "C",
+          "text": "全覆盖的民主"
+        },
+        {
+          "label": "D",
+          "text": "全负荷的民主"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "全链条的民主",
+        "全方位的民主",
+        "全覆盖的民主"
+      ],
+      "source_answer_text": "全链条的民主; 全方位的民主; 全覆盖的民主",
+      "explanation": "见教材166-167页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-08-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "人民民主是一种新型的社会主义民主，人民民主(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "建立在社会主义经济基础之上"
+        },
+        {
+          "label": "B",
+          "text": "体现了社会主义国家的性质"
+        },
+        {
+          "label": "C",
+          "text": "反映了社会主义制度的本质要求"
+        },
+        {
+          "label": "D",
+          "text": "是人人民主"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "建立在社会主义经济基础之上",
+        "体现了社会主义国家的性质",
+        "反映了社会主义制度的本质要求"
+      ],
+      "source_answer_text": "建立在社会主义经济基础之上; 体现了社会主义国家的性质; 反映了社会主义制度的本质要求",
+      "explanation": "见教材158页",
+      "notes": [],
+      "chapter_number": 8,
+      "chapter_title": "第八章 发展全过程人民民主"
+    },
+    {
+      "id": "xs-09-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "坚持依法治国首先要坚持依宪治国，坚持依法执政首先要坚持以宪执政。坚持依宪治国、以宪执政，作为首要任务的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面贯彻实施宪法"
+        },
+        {
+          "label": "B",
+          "text": "法治国家建设"
+        },
+        {
+          "label": "C",
+          "text": "法治社会建设"
+        },
+        {
+          "label": "D",
+          "text": "法治政府建设"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "全面贯彻实施宪法"
+      ],
+      "source_answer_text": "全面贯彻实施宪法",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "全面推进依法治国涉及很多方面，在实际工作中必须有一个总揽全局、牵引各方的总抓手，这个总抓手是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "建设社会主义法治国家"
+        },
+        {
+          "label": "B",
+          "text": "建设中国特色社会主义法治体系"
+        },
+        {
+          "label": "C",
+          "text": "坚持依法治国、依法执政、依法行政共同推进"
+        },
+        {
+          "label": "D",
+          "text": "坚持法治国家、法治政府、法治社会一体建设"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "建设中国特色社会主义法治体系"
+      ],
+      "source_answer_text": "建设中国特色社会主义法治体系",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "全面依法治国是“四个全面”战略布局的重要内容之一。推进全面依法治国，根本目的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法保障人民群益"
+        },
+        {
+          "label": "B",
+          "text": "努力让人民群众在每一司法案件中感受到公平正义"
+        },
+        {
+          "label": "C",
+          "text": "提高依法执政水平"
+        },
+        {
+          "label": "D",
+          "text": "保障法律面前人人平等"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "依法保障人民群益"
+      ],
+      "source_answer_text": "依法保障人民群益",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是中国特色社会主义法治体系的根本制度基础，是全面推进依法治国的根本制度保障。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "C",
+          "text": "贯彻中国特色社会主义法治理论"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义基本经济制度"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "坚持中国特色社会主义制度"
+      ],
+      "source_answer_text": "坚持中国特色社会主义制度",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "习近平指出:“全面推进依法治国，必须走对路。如果路走错了，南辕北辙了，那再提什么要求和举措也都没有意义了。”我们党长期探索走出的中国特色社会主义道路，是全面依法治国的唯一正确道路。中国特色社会主义法治之魂是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法治国和以德治国相结合"
+        },
+        {
+          "label": "B",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "法律面前人人平等"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的领导"
+      ],
+      "source_answer_text": "党的领导",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-006",
+      "number": 6,
+      "type": "多选题",
+      "stem": "我们党领导人民长期探索走出的中国特色社会主义法治道路，是全面依法治国的唯一正确道路。我国法治建设的成就可以列举出十几条、几十条，但归结起来就是开辟了中国特色社会主义法治道路这一条。中国特色社会主义法治道路的核心要义是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "B",
+          "text": "坚持以人民为中心"
+        },
+        {
+          "label": "C",
+          "text": "坚持中国特色社会主义制度"
+        },
+        {
+          "label": "D",
+          "text": "贯彻中国特色社会主义法治理论"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持党的领导",
+        "坚持中国特色社会主义制度",
+        "贯彻中国特色社会主义法治理论"
+      ],
+      "source_answer_text": "坚持党的领导; 坚持中国特色社会主义制度; 贯彻中国特色社会主义法治理论",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "全面依法治国必须正确处理政治和法治的关系，因此:(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的领导和社会主义法治是一致的"
+        },
+        {
+          "label": "B",
+          "text": "社会主义法治必须依靠坚持党的领导"
+        },
+        {
+          "label": "C",
+          "text": "党的领导必须依靠社会主义法治"
+        },
+        {
+          "label": "D",
+          "text": "依法治国必须虚化、弱化甚至动摇、否定党的领导"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的领导和社会主义法治是一致的",
+        "社会主义法治必须依靠坚持党的领导",
+        "党的领导必须依靠社会主义法治"
+      ],
+      "source_answer_text": "党的领导和社会主义法治是一致的; 社会主义法治必须依靠坚持党的领导; 党的领导必须依靠社会主义法治",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "全面依法治国涉及一系列重大关系、利益格局和体制机制问题。全面依法治国必须统筹处理的重大关系是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治和法治的关系"
+        },
+        {
+          "label": "B",
+          "text": "改革和法治的关系"
+        },
+        {
+          "label": "C",
+          "text": "依法治国和以德治国的关系"
+        },
+        {
+          "label": "D",
+          "text": "依法治国和依规治党的关系"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "政治和法治的关系",
+        "改革和法治的关系",
+        "依法治国和以德治国的关系",
+        "依法治国和依规治党的关系"
+      ],
+      "source_answer_text": "政治和法治的关系; 改革和法治的关系; 依法治国和以德治国的关系; 依法治国和依规治党的关系",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "(        )三者各有侧重、相辅相成，是法治中国建设的三大支柱。",
+      "options": [
+        {
+          "label": "A",
+          "text": "法治国家"
+        },
+        {
+          "label": "B",
+          "text": "法治体系"
+        },
+        {
+          "label": "C",
+          "text": "法治政府"
+        },
+        {
+          "label": "D",
+          "text": "法治社会"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "法治国家",
+        "法治政府",
+        "法治社会"
+      ],
+      "source_answer_text": "法治国家; 法治政府; 法治社会",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "中国特色社会主义法治道路是全面依法治国的唯一正确道路。坚持和拓展中国特色社会主义法治道路，必须毫不动摇坚持的原则有(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持中国共产党的领导"
+        },
+        {
+          "label": "B",
+          "text": "坚持以人民为中心"
+        },
+        {
+          "label": "C",
+          "text": "坚持法律面前人人平等"
+        },
+        {
+          "label": "D",
+          "text": "坚持依法治国和以德治国相结合"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持中国共产党的领导",
+        "坚持以人民为中心",
+        "坚持法律面前人人平等",
+        "坚持依法治国和以德治国相结合"
+      ],
+      "source_answer_text": "坚持中国共产党的领导; 坚持以人民为中心; 坚持法律面前人人平等; 坚持依法治国和以德治国相结合",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "“全面推进依法治国，必须走对路。如果路走错了，南辕北辙了，那再提什么要求和举措也都没有意义了。”我们党长期探索走出的中国特色社会主义道路，是全面依法治国的唯一正确道路。中国特色社会主义法治道路的核心要义就是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "传承中华优秀传统法律文化"
+        },
+        {
+          "label": "B",
+          "text": "坚持中国特色社会主义制度"
+        },
+        {
+          "label": "C",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "D",
+          "text": "贯彻中国特色社会主义法治理论"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持中国特色社会主义制度",
+        "坚持党的领导",
+        "贯彻中国特色社会主义法治理论"
+      ],
+      "source_answer_text": "坚持中国特色社会主义制度; 坚持党的领导; 贯彻中国特色社会主义法治理论",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-09-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "加快建设法治中国，准确把握全面推进依法治国重点任务，全面推进(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "科学立法"
+        },
+        {
+          "label": "B",
+          "text": "严格执法"
+        },
+        {
+          "label": "C",
+          "text": "公正司法"
+        },
+        {
+          "label": "D",
+          "text": "全民守法"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "科学立法",
+        "严格执法",
+        "公正司法",
+        "全民守法"
+      ],
+      "source_answer_text": "科学立法; 严格执法; 公正司法; 全民守法",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 9,
+      "chapter_title": "第九章 全面依法治国"
+    },
+    {
+      "id": "xs-10-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "建设社会主义文化强国，必须深化文化体制改革，推动社会主义文化大发展大繁荣。对此，我们必须坚持放在首位的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "社会效益"
+        },
+        {
+          "label": "B",
+          "text": "经济效益"
+        },
+        {
+          "label": "C",
+          "text": "人文效益"
+        },
+        {
+          "label": "D",
+          "text": "产业效益"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "社会效益"
+      ],
+      "source_answer_text": "社会效益",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "新闻舆论工作处在意识形态斗争前沿,是治国理政、定国安邦的大事。舆论导向正确,就能凝聚人心、汇聚力量,推动事业发展;舆论导向错误,就会动摇人心、瓦解斗志,危害党和人民事业。做好新闻舆论工作的第一位要求是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持正确的政治方向"
+        },
+        {
+          "label": "B",
+          "text": "做大做强主流舆论阵地"
+        },
+        {
+          "label": "C",
+          "text": "管好用好互联网"
+        },
+        {
+          "label": "D",
+          "text": "提高网络综合治理能力"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "坚持正确的政治方向"
+      ],
+      "source_answer_text": "坚持正确的政治方向",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "新闻舆论工作处在意识形态斗争前沿,是治国理政、定国安邦的大事。意识形态工作的主阵地、主战场、最前沿是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "互联网"
+        },
+        {
+          "label": "B",
+          "text": "精品读物"
+        },
+        {
+          "label": "C",
+          "text": "宗教活动"
+        },
+        {
+          "label": "D",
+          "text": "传统节日纪念活动"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "互联网"
+      ],
+      "source_answer_text": "互联网",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "文化自信是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。建设社会主义文化强国、推动社会主义文化繁荣兴盛，关键在于(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持百花齐放、百家争鸣"
+        },
+        {
+          "label": "B",
+          "text": "坚持为人民服务、为社会主义服务"
+        },
+        {
+          "label": "C",
+          "text": "坚定中国特色社会主义文化自信"
+        },
+        {
+          "label": "D",
+          "text": "坚定创新创造"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "坚定中国特色社会主义文化自信"
+      ],
+      "source_answer_text": "坚定中国特色社会主义文化自信",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "习近平总书记深刻指出:\"意识形态工作是为国家立心、为民族立魂的工作。”之所以要建设具有强大凝聚力和引领力的社会主义意识形态，是因为(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "做好意识形态工作是中国共产党的中心任务"
+        },
+        {
+          "label": "B",
+          "text": "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路"
+        },
+        {
+          "label": "C",
+          "text": "意识形态领域的矛盾是当前我国社会的主要矛盾"
+        },
+        {
+          "label": "D",
+          "text": "做好意识形态工作是全面建设社会主义现代化国家的基础性、战略性支撑"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路"
+      ],
+      "source_answer_text": "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "“当今世界,要说哪个政党、哪个国家、哪个民族能够自信的话,那中国共产党、中华人民共和国、中华民族是最有理由自信的。”我们坚定文化自信的深厚基础是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义伟大实践"
+        },
+        {
+          "label": "C",
+          "text": "革命文化"
+        },
+        {
+          "label": "D",
+          "text": "社会主义先进文化"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "中华优秀传统文化"
+      ],
+      "source_answer_text": "中华优秀传统文化",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "习近平总书记强调:“把培育和弘扬社会主义核心价值观作为凝魂聚气、强基固本的基础工程。”这是因为(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国特色社会主义需要一个能够被全社会共同接受和认同的价值观来引领"
+        },
+        {
+          "label": "B",
+          "text": "核心价值观是一个国家的重要稳定器"
+        },
+        {
+          "label": "C",
+          "text": "坚守社会主义核心价值观是实现人民当家作主的根本保证"
+        },
+        {
+          "label": "D",
+          "text": "社会主义核心价值观能够内化为人们的精神追求，外化为人们的自觉行动"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "中国特色社会主义需要一个能够被全社会共同接受和认同的价值观来引领",
+        "核心价值观是一个国家的重要稳定器",
+        "社会主义核心价值观能够内化为人们的精神追求，外化为人们的自觉行动"
+      ],
+      "source_answer_text": "中国特色社会主义需要一个能够被全社会共同接受和认同的价值观来引领; 核心价值观是一个国家的重要稳定器; 社会主义核心价值观能够内化为人们的精神追求，外化为人们的自觉行动",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "没有文化事业和文化产业的发展,文化资源就不可能转变为现实的文化力量。发展文化事业和文化产业，要体现社会主义的制度特色。发展文化事业，就是要(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持市场主导"
+        },
+        {
+          "label": "B",
+          "text": "践行公益性、基本性、均等性、便利性的要求"
+        },
+        {
+          "label": "C",
+          "text": "满足人民群众的基本精神文化需求"
+        },
+        {
+          "label": "D",
+          "text": "创造出更多的经济效益"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "践行公益性、基本性、均等性、便利性的要求",
+        "满足人民群众的基本精神文化需求"
+      ],
+      "source_answer_text": "践行公益性、基本性、均等性、便利性的要求; 满足人民群众的基本精神文化需求",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "提升国家文化软实力和中华文化影响力，要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "讲好中国故事、传播好中国声音"
+        },
+        {
+          "label": "B",
+          "text": "展现可信、可爱、可敬的中国形象"
+        },
+        {
+          "label": "C",
+          "text": "加强国际传播能力建设"
+        },
+        {
+          "label": "D",
+          "text": "推动中华文化走向世界"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "讲好中国故事、传播好中国声音",
+        "展现可信、可爱、可敬的中国形象",
+        "加强国际传播能力建设",
+        "推动中华文化走向世界"
+      ],
+      "source_answer_text": "讲好中国故事、传播好中国声音; 展现可信、可爱、可敬的中国形象; 加强国际传播能力建设; 推动中华文化走向世界",
+      "explanation": "这是文化强国建设在对外传播方面的主要举措，增强中华文明传播力影响力。",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "人类社会发展的历史表明，对一个民族、一个国家来说，最持久、最深层次的力量是全社会共同认可的核心价值观。面对世界范围思想文化交流交融交锋形势下价值观较量的新态势，面对改革开放和发展社会主义市场经济条件下思想意识多元多样多变的新特点，积极培育和践行社会主义核心价值观，有利于(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "巩固马克思主义在意识形态领域的指导地位"
+        },
+        {
+          "label": "B",
+          "text": "巩固全党全国人民团结奋斗的共同思想基础"
+        },
+        {
+          "label": "C",
+          "text": "聚集实现中华民族伟大复兴中国梦的强大正能量"
+        },
+        {
+          "label": "D",
+          "text": "促进人的全面发展和引领社会全面进步"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "巩固马克思主义在意识形态领域的指导地位",
+        "巩固全党全国人民团结奋斗的共同思想基础",
+        "聚集实现中华民族伟大复兴中国梦的强大正能量",
+        "促进人的全面发展和引领社会全面进步"
+      ],
+      "source_answer_text": "巩固马克思主义在意识形态领域的指导地位; 巩固全党全国人民团结奋斗的共同思想基础; 聚集实现中华民族伟大复兴中国梦的强大正能量; 促进人的全面发展和引领社会全面进步",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-10-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "网络内容建设要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "加强网络内容建设，做强网上正面宣传"
+        },
+        {
+          "label": "B",
+          "text": "依法加强网络空间治理"
+        },
+        {
+          "label": "C",
+          "text": "培育积极健康、向上向善的网络文化"
+        },
+        {
+          "label": "D",
+          "text": "坚决打击网络谣言和有害信息"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "加强网络内容建设，做强网上正面宣传",
+        "依法加强网络空间治理",
+        "培育积极健康、向上向善的网络文化",
+        "坚决打击网络谣言和有害信息"
+      ],
+      "source_answer_text": "加强网络内容建设，做强网上正面宣传; 依法加强网络空间治理; 培育积极健康、向上向善的网络文化; 坚决打击网络谣言和有害信息",
+      "explanation": "网络空间是亿万民众共同的精神家园，需要综合治理，上述选项均为重要手段。",
+      "notes": [],
+      "chapter_number": 10,
+      "chapter_title": "第十章 建设社会主义文化强国"
+    },
+    {
+      "id": "xs-11-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "改革、发展、稳定是我国社会主义现代化建设的三个重要支点。其中，发展是解决一切经济社会问题的关键。发展的根本目的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "消除绝对贫困"
+        },
+        {
+          "label": "B",
+          "text": "增进民生福祉"
+        },
+        {
+          "label": "C",
+          "text": "跳出历史周期律"
+        },
+        {
+          "label": "D",
+          "text": "促进社会稳定"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "增进民生福祉"
+      ],
+      "source_answer_text": "增进民生福祉",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "经过接续奋斗，我国社会建设全面加强，人民安居乐业、社会安定有序的良好局面不断巩固发展，人民对美好生活的向往不断变为现实。新时代加强社会建设的重要着力点是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "健全和完善社会保障体系"
+        },
+        {
+          "label": "B",
+          "text": "正确把握民生和发展的关系"
+        },
+        {
+          "label": "C",
+          "text": "全面推进健康中国建设"
+        },
+        {
+          "label": "D",
+          "text": "防范化解重大风险"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "健全和完善社会保障体系"
+      ],
+      "source_answer_text": "健全和完善社会保障体系",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "加快完善社会治理体系,是一项系统性工程,要根据社会治理实际和人民新期待,进一步创新社会治理理念，健全社会治理制度,改进社会治理方式,不断推进社会治理体系和治理能力现社代化。加快完善社会治理体系,必须坚持的社会治理理念是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "系统治理"
+        },
+        {
+          "label": "B",
+          "text": "依法治理"
+        },
+        {
+          "label": "C",
+          "text": "综合治理"
+        },
+        {
+          "label": "D",
+          "text": "共建共治共享"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "共建共治共享"
+      ],
+      "source_answer_text": "共建共治共享",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "共同富裕是全体人民共同富裕,是人民群众物质生活和精神生活都富裕,不是少数人的富裕,也不是整齐划一的平均主义。促进共同富裕的基础性制度是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "社会主义基本经济制度"
+        },
+        {
+          "label": "B",
+          "text": "所有制制度"
+        },
+        {
+          "label": "C",
+          "text": "分配制度"
+        },
+        {
+          "label": "D",
+          "text": "社会主义市场经济体制"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "分配制度"
+      ],
+      "source_answer_text": "分配制度",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "基础不牢,地动山摇。习近平指出,基层强则国家强,基层安则天下安,必须抓好基层治理现代化这项基础性工作。基层治理是国家治理的基石,社会治理最基本的单元是基(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "城乡社区"
+        },
+        {
+          "label": "B",
+          "text": "县级政府"
+        },
+        {
+          "label": "C",
+          "text": "市级政府"
+        },
+        {
+          "label": "D",
+          "text": "基层党组织"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "城乡社区"
+      ],
+      "source_answer_text": "城乡社区",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "分配制度是促进共同富裕的基础性制度。要坚持按劳分配为主体、多种分配方式并存,构建初次分配、再分配、第三次分配协调配套的制度体系。下列属于第三次分配手段的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "增加劳动者特别是一线劳动者的劳动报酬，提高劳动报酬在初次分配中的比重定报酬的机制"
+        },
+        {
+          "label": "B",
+          "text": "健全劳动、资本、土地、知识、技术、管理、数据等生产要素由市场评价贡献、按贡献决定报酬的机制。"
+        },
+        {
+          "label": "C",
+          "text": "引导、支持有意愿有能力的企业、社会组织和个人积极参与公益慈善事业"
+        },
+        {
+          "label": "D",
+          "text": "健全以税收、社会保障、转移支付等为主要手段的调节机制"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "引导、支持有意愿有能力的企业、社会组织和个人积极参与公益慈善事业"
+      ],
+      "source_answer_text": "引导、支持有意愿有能力的企业、社会组织和个人积极参与公益慈善事业",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "人民健康是民族昌盛和国家富强的重要标志。要把(        )放在优先发展的战略位置。",
+      "options": [
+        {
+          "label": "A",
+          "text": "医疗服务"
+        },
+        {
+          "label": "B",
+          "text": "公共卫生"
+        },
+        {
+          "label": "C",
+          "text": "人民健康"
+        },
+        {
+          "label": "D",
+          "text": "医疗保障"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "人民健康"
+      ],
+      "source_answer_text": "人民健康",
+      "explanation": "健康中国战略的核心就是把人民健康放在优先发展的战略位置。",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "推进健康中国建设，要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "完善国民健康政策"
+        },
+        {
+          "label": "B",
+          "text": "深化医药卫生体制改革"
+        },
+        {
+          "label": "C",
+          "text": "坚持预防为主"
+        },
+        {
+          "label": "D",
+          "text": "健全公共卫生体系"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "完善国民健康政策",
+        "深化医药卫生体制改革",
+        "坚持预防为主",
+        "健全公共卫生体系"
+      ],
+      "source_answer_text": "完善国民健康政策; 深化医药卫生体制改革; 坚持预防为主; 健全公共卫生体系",
+      "explanation": "健康中国建设是多维度系统工程，上述选项均为教材中的核心措施。",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "社会治理体系是进行社会治理的基础,也是提高社会治理效能的保障。加快完善社会治理体系,是一项系统性工程,要根据社会治理实际和人民新期待,进一步创新社会治理理念,健全社会治理制度，改进社会治理方式，不断推进社会治理体系和治理能力现代化。完善社会治理体系必须(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持共建共治共享的社会治理理念"
+        },
+        {
+          "label": "B",
+          "text": "健全社会治理制度,提升社会治理效能"
+        },
+        {
+          "label": "C",
+          "text": "不断创新社会治理方式、途径和手段"
+        },
+        {
+          "label": "D",
+          "text": "以制度建设为先导"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "坚持共建共治共享的社会治理理念",
+        "健全社会治理制度,提升社会治理效能",
+        "不断创新社会治理方式、途径和手段"
+      ],
+      "source_answer_text": "坚持共建共治共享的社会治理理念; 健全社会治理制度,提升社会治理效能; 不断创新社会治理方式、途径和手段",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "加强和创新社会治理，要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "完善社会治理体系"
+        },
+        {
+          "label": "B",
+          "text": "推进市域社会治理现代化"
+        },
+        {
+          "label": "C",
+          "text": "坚持和发展新时代“枫桥经验”"
+        },
+        {
+          "label": "D",
+          "text": "构建共建共治共享的社会治理格局"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "完善社会治理体系",
+        "推进市域社会治理现代化",
+        "坚持和发展新时代“枫桥经验”",
+        "构建共建共治共享的社会治理格局"
+      ],
+      "source_answer_text": "完善社会治理体系; 推进市域社会治理现代化; 坚持和发展新时代“枫桥经验”; 构建共建共治共享的社会治理格局",
+      "explanation": "社会治理是民生保障的重要延伸，上述均为推进社会治理现代化的关键举措。",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "创新社会治理,必须着眼于维护最广大人民的根本利益,最大限度增加和谐因素,增强社会发展活力，提高社会治理水平，全面推进平安中国建设，维护国家安全，确保人民安居乐业、社会安定有序。为此我们必须(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "改进社会治理方式"
+        },
+        {
+          "label": "B",
+          "text": "激发社会组织活力"
+        },
+        {
+          "label": "C",
+          "text": "创新有效预防和化解社会矛盾体制"
+        },
+        {
+          "label": "D",
+          "text": "健全公共安全体系"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "改进社会治理方式",
+        "激发社会组织活力",
+        "创新有效预防和化解社会矛盾体制",
+        "健全公共安全体系"
+      ],
+      "source_answer_text": "改进社会治理方式; 激发社会组织活力; 创新有效预防和化解社会矛盾体制; 健全公共安全体系",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-11-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "增进人民福祉、促进人的全面发展是我们党立党为公、执政为民的本质要求。党的十九届四中全会提出“完善覆盖全民的社会保障体系”，建立健全社会保障体系的必要性在于(        )",
+      "options": [
+        {
+          "label": "B",
+          "text": "是实现社会全面进步的需要"
+        },
+        {
+          "label": "A",
+          "text": "是社会主义市场经济发展的客观需要"
+        },
+        {
+          "label": "C",
+          "text": "是转换企业经营机制，搞活企业的需要"
+        },
+        {
+          "label": "D",
+          "text": "是保持社会稳定和国家长治久安的需要"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "是社会主义市场经济发展的客观需要",
+        "是实现社会全面进步的需要",
+        "是转换企业经营机制，搞活企业的需要",
+        "是保持社会稳定和国家长治久安的需要"
+      ],
+      "source_answer_text": "ABCD",
+      "explanation": "",
+      "notes": [
+        "题干内含A—D选项，按多选题整理，正确答案为ABCD。"
+      ],
+      "chapter_number": 11,
+      "chapter_title": "第十一章 以保障和改善民生为重点加强社会建设"
+    },
+    {
+      "id": "xs-12-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "要树立尊重自然、顺应自然、保护自然的生态文明理念，增强(        )的意识。",
+      "options": [
+        {
+          "label": "A",
+          "text": "金山银山不如绿水青山"
+        },
+        {
+          "label": "B",
+          "text": "绿水青山就是金山银山"
+        },
+        {
+          "label": "C",
+          "text": "金山银山就是绿水青山"
+        },
+        {
+          "label": "D",
+          "text": "绿水青山胜过金山银山"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "绿水青山就是金山银山"
+      ],
+      "source_answer_text": "绿水青山就是金山银山",
+      "explanation": "2023版教材244页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是解决生态环境问题的根本之策。",
+      "options": [
+        {
+          "label": "A",
+          "text": "植树造林"
+        },
+        {
+          "label": "B",
+          "text": "绿色低碳发展"
+        },
+        {
+          "label": "C",
+          "text": "关闭污染企业"
+        },
+        {
+          "label": "D",
+          "text": "增加环保投入"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "绿色低碳发展"
+      ],
+      "source_answer_text": "绿色低碳发展",
+      "explanation": "绿色低碳发展是从源头上解决生态环境问题的根本之策，不是末端治理。",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是全面建设社会主义现代化国家的重要目标，也是满足人民日益增长的优美生态环境需要的必然要求。",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法治国"
+        },
+        {
+          "label": "B",
+          "text": "建设美丽中国"
+        },
+        {
+          "label": "C",
+          "text": "共同富裕"
+        },
+        {
+          "label": "D",
+          "text": "建设文化强国"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "建设美丽中国"
+      ],
+      "source_answer_text": "建设美丽中国",
+      "explanation": "2023版教材248页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "生态环境保护和经济发展的逻辑关系是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "先发展经济再保护环境"
+        },
+        {
+          "label": "B",
+          "text": "保护生态环境优先于发展经济"
+        },
+        {
+          "label": "C",
+          "text": "在发展中保护、在保护中发展"
+        },
+        {
+          "label": "D",
+          "text": "先发展再治理"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "在发展中保护、在保护中发展"
+      ],
+      "source_answer_text": "在发展中保护、在保护中发展",
+      "explanation": "2023版教材244页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "“天地与我并生，而万物与我为一”的“天人合一”思想，代表着我们祖先对处理(        )的关系的重要认识。",
+      "options": [
+        {
+          "label": "A",
+          "text": "天与地"
+        },
+        {
+          "label": "B",
+          "text": "人与自然"
+        },
+        {
+          "label": "C",
+          "text": "人与社会"
+        },
+        {
+          "label": "D",
+          "text": "人与人"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "人与自然"
+      ],
+      "source_answer_text": "人与自然",
+      "explanation": "2023版教材243页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "(        )是工业文明发展到一定阶段的产物。",
+      "options": [
+        {
+          "label": "A",
+          "text": "农业文明"
+        },
+        {
+          "label": "B",
+          "text": "中华文明"
+        },
+        {
+          "label": "C",
+          "text": "生态文明"
+        },
+        {
+          "label": "D",
+          "text": "文明交流"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "生态文明"
+      ],
+      "source_answer_text": "生态文明",
+      "explanation": "2023版教材243页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "习近平指出:“(        )是最公平的公共产品，是最普惠的民生福祉。”",
+      "options": [
+        {
+          "label": "A",
+          "text": "一带一路"
+        },
+        {
+          "label": "B",
+          "text": "法律面前人人平等"
+        },
+        {
+          "label": "C",
+          "text": "良好的生态环境"
+        },
+        {
+          "label": "D",
+          "text": "按劳分配"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "良好的生态环境"
+      ],
+      "source_answer_text": "良好的生态环境",
+      "explanation": "2023版教材246页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "人因自然而生，人与自然是一种(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "利用关系"
+        },
+        {
+          "label": "B",
+          "text": "共生关系"
+        },
+        {
+          "label": "C",
+          "text": "敌对关系"
+        },
+        {
+          "label": "D",
+          "text": "生存关系"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "共生关系"
+      ],
+      "source_answer_text": "共生关系",
+      "explanation": "2023版教材242页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "对我国推进碳达峰碳中和的理解，正确的说法是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "这是破解资源环境约束突出问题、实现可持续发展的迫切需要"
+        },
+        {
+          "label": "B",
+          "text": "这是一场广泛而深刻的经济社会系统性变革"
+        },
+        {
+          "label": "C",
+          "text": "实现“双碳”目标，是别人让我们这样做，不是我们自己要做"
+        },
+        {
+          "label": "D",
+          "text": "要把“双碳”工作纳入生态文明建设整体布局和经济社会发展全局"
+        },
+        {
+          "label": "E",
+          "text": "既坚定不移走绿色低碳发展的新路子，又不急于求成、偏激冒进"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "correct_answer_text": [
+        "这是破解资源环境约束突出问题、实现可持续发展的迫切需要",
+        "这是一场广泛而深刻的经济社会系统性变革",
+        "要把“双碳”工作纳入生态文明建设整体布局和经济社会发展全局",
+        "既坚定不移走绿色低碳发展的新路子，又不急于求成、偏激冒进"
+      ],
+      "source_answer_text": "这是破解资源环境约束突出问题、实现可持续发展的迫切需要; 这是一场广泛而深刻的经济社会系统性变革; 要把“双碳”工作纳入生态文明建设整体布局和经济社会发展全局; 既坚定不移走绿色低碳发展的新路子，又不急于求成、偏激冒进",
+      "explanation": "2023版教材249页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "积极稳妥推进碳达峰碳中和，要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "立足我国能源资源禀赋"
+        },
+        {
+          "label": "B",
+          "text": "坚持先立后破，有计划分步骤实施"
+        },
+        {
+          "label": "C",
+          "text": "推动能源清洁低碳高效利用"
+        },
+        {
+          "label": "D",
+          "text": "积极参与应对气候变化全球治理"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "立足我国能源资源禀赋",
+        "坚持先立后破，有计划分步骤实施",
+        "推动能源清洁低碳高效利用",
+        "积极参与应对气候变化全球治理"
+      ],
+      "source_answer_text": "立足我国能源资源禀赋; 坚持先立后破，有计划分步骤实施; 推动能源清洁低碳高效利用; 积极参与应对气候变化全球治理",
+      "explanation": "“双碳”工作要坚持全国统筹、节约优先、双轮驱动、内外畅通、防范风险的原则",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "绿水青山就是金山银山，阐述了(        )的关系。",
+      "options": [
+        {
+          "label": "A",
+          "text": "社会和谐"
+        },
+        {
+          "label": "B",
+          "text": "经济发展"
+        },
+        {
+          "label": "C",
+          "text": "生态环境保护"
+        },
+        {
+          "label": "D",
+          "text": "人类生存"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "经济发展",
+        "生态环境保护"
+      ],
+      "source_answer_text": "经济发展; 生态环境保护",
+      "explanation": "2023版教材244页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "把建设美丽中国转化为全体人民自觉行动,要做到(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持用最严格制度最严密法治保护生态环境的同时，激发起全社会共同呵护生态环境的内生动力"
+        },
+        {
+          "label": "B",
+          "text": "增强全民节约意识、环保意识、生态意识"
+        },
+        {
+          "label": "C",
+          "text": "培育生态道德和行为准则，开展全民绿色行动"
+        },
+        {
+          "label": "D",
+          "text": "加快形成绿色生产方式和生活方式"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持用最严格制度最严密法治保护生态环境的同时，激发起全社会共同呵护生态环境的内生动力",
+        "增强全民节约意识、环保意识、生态意识",
+        "培育生态道德和行为准则，开展全民绿色行动",
+        "加快形成绿色生产方式和生活方式"
+      ],
+      "source_answer_text": "坚持用最严格制度最严密法治保护生态环境的同时，激发起全社会共同呵护生态环境的内生动力; 增强全民节约意识、环保意识、生态意识; 培育生态道德和行为准则，开展全民绿色行动; 加快形成绿色生产方式和生活方式",
+      "explanation": "2023版教材250页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-013",
+      "number": 13,
+      "type": "多选题",
+      "stem": "绿水青山是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "自然财富"
+        },
+        {
+          "label": "B",
+          "text": "生态财富"
+        },
+        {
+          "label": "C",
+          "text": "社会财富"
+        },
+        {
+          "label": "D",
+          "text": "经济财富"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "自然财富",
+        "生态财富",
+        "社会财富",
+        "经济财富"
+      ],
+      "source_answer_text": "自然财富; 生态财富; 社会财富; 经济财富",
+      "explanation": "2023版教材244页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-014",
+      "number": 14,
+      "type": "多选题",
+      "stem": "保护生态环境必须依靠制度、依靠法治,要做到(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "构建产权清晰、多元参与、激励约束并重、系统完整的生态文明制度体系"
+        },
+        {
+          "label": "B",
+          "text": "实行最严格的生态环境保护制度"
+        },
+        {
+          "label": "C",
+          "text": "全面建立资源高效利用制度"
+        },
+        {
+          "label": "D",
+          "text": "严明生态环境保护责任制度"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "构建产权清晰、多元参与、激励约束并重、系统完整的生态文明制度体系",
+        "实行最严格的生态环境保护制度",
+        "全面建立资源高效利用制度",
+        "严明生态环境保护责任制度"
+      ],
+      "source_answer_text": "构建产权清晰、多元参与、激励约束并重、系统完整的生态文明制度体系; 实行最严格的生态环境保护制度; 全面建立资源高效利用制度; 严明生态环境保护责任制度",
+      "explanation": "2023版教材251页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-015",
+      "number": 15,
+      "type": "多选题",
+      "stem": "在整个发展过程中，我们都要坚持(        )的方针，要像保护眼睛一样保护生态环境",
+      "options": [
+        {
+          "label": "A",
+          "text": "节约优先"
+        },
+        {
+          "label": "B",
+          "text": "发展为主"
+        },
+        {
+          "label": "C",
+          "text": "保护优先"
+        },
+        {
+          "label": "D",
+          "text": "自然恢复为主"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "节约优先",
+        "保护优先",
+        "自然恢复为主"
+      ],
+      "source_answer_text": "节约优先; 保护优先; 自然恢复为主",
+      "explanation": "2023版教材251页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-016",
+      "number": 16,
+      "type": "多选题",
+      "stem": "加快形成绿色生产方式和生活方式,要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "加快推动产业结构、能源结构、交通运输结构等调整优化"
+        },
+        {
+          "label": "B",
+          "text": "推进各类资源节约集约利用"
+        },
+        {
+          "label": "C",
+          "text": "积极稳妥推进碳达峰碳中和"
+        },
+        {
+          "label": "D",
+          "text": "健全绿色发展的保障体系"
+        },
+        {
+          "label": "E",
+          "text": "把建设美丽中国转化为全体人民的自觉行动"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer_text": [
+        "加快推动产业结构、能源结构、交通运输结构等调整优化",
+        "推进各类资源节约集约利用",
+        "积极稳妥推进碳达峰碳中和",
+        "健全绿色发展的保障体系",
+        "把建设美丽中国转化为全体人民的自觉行动"
+      ],
+      "source_answer_text": "加快推动产业结构、能源结构、交通运输结构等调整优化; 推进各类资源节约集约利用; 积极稳妥推进碳达峰碳中和; 健全绿色发展的保障体系; 把建设美丽中国转化为全体人民的自觉行动",
+      "explanation": "2023版教材249页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-12-017",
+      "number": 17,
+      "type": "多选题",
+      "stem": "共建清洁美丽世界，必须(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持以人为本"
+        },
+        {
+          "label": "B",
+          "text": "坚持多边主义"
+        },
+        {
+          "label": "C",
+          "text": "坚持共同但有区别的责任原则"
+        },
+        {
+          "label": "D",
+          "text": "坚持科学治理"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持以人为本",
+        "坚持多边主义",
+        "坚持共同但有区别的责任原则",
+        "坚持科学治理"
+      ],
+      "source_answer_text": "坚持以人为本; 坚持多边主义; 坚持共同但有区别的责任原则; 坚持科学治理",
+      "explanation": "2023版教材255页",
+      "notes": [],
+      "chapter_number": 12,
+      "chapter_title": "第十二章 建设社会主义生态文明"
+    },
+    {
+      "id": "xs-13-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "维护制度安全，最主要是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持和完善中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "坚持和完善人民代表大会制度"
+        },
+        {
+          "label": "C",
+          "text": "推进国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "D",
+          "text": "全面深化改革"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "坚持和完善中国特色社会主义制度"
+      ],
+      "source_answer_text": "坚持和完善中国特色社会主义制度",
+      "explanation": "2023版教材268页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "国家安全工作，归根结底是保障(        )，为群众安居乐业提供坚强保障。有了安全感，获得感才有保障，幸福感才会持久。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民利益"
+        },
+        {
+          "label": "B",
+          "text": "社会稳定"
+        },
+        {
+          "label": "C",
+          "text": "经济发展"
+        },
+        {
+          "label": "D",
+          "text": "领土完整"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民利益"
+      ],
+      "source_answer_text": "人民利益",
+      "explanation": "",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "每年(        )被确定为全民国家安全教育日。",
+      "options": [
+        {
+          "label": "A",
+          "text": "4月15日"
+        },
+        {
+          "label": "B",
+          "text": "5月17日"
+        },
+        {
+          "label": "C",
+          "text": "6月15日"
+        },
+        {
+          "label": "D",
+          "text": "7月30日"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "4月15日"
+      ],
+      "source_answer_text": "4月15日",
+      "explanation": "2023版教材265页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "总体国家安全观以(        )为宗旨，坚持国家安全一切为了人民。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民安全"
+        },
+        {
+          "label": "B",
+          "text": "政治安全"
+        },
+        {
+          "label": "C",
+          "text": "国内安全"
+        },
+        {
+          "label": "D",
+          "text": "国际安全"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "人民安全"
+      ],
+      "source_answer_text": "人民安全",
+      "explanation": "2023版教材262页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "(        )是国家安全工作的根本遵循。",
+      "options": [
+        {
+          "label": "A",
+          "text": "总体国家安全观"
+        },
+        {
+          "label": "B",
+          "text": "新发展理念"
+        },
+        {
+          "label": "C",
+          "text": "人类命运共同体"
+        },
+        {
+          "label": "D",
+          "text": "社会主义核心价值观"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "总体国家安全观"
+      ],
+      "source_answer_text": "总体国家安全观",
+      "explanation": "总体国家安全观是新时代国家安全工作的根本遵循和行动指南。",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "(        )是安邦定国的重要基石。",
+      "options": [
+        {
+          "label": "A",
+          "text": "经济发展"
+        },
+        {
+          "label": "B",
+          "text": "国家安全"
+        },
+        {
+          "label": "C",
+          "text": "社会稳定"
+        },
+        {
+          "label": "D",
+          "text": "文化繁荣"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "国家安全"
+      ],
+      "source_answer_text": "国家安全",
+      "explanation": "国家安全是安邦定国的重要基石，维护国家安全是全国各族人民根本利益所在。",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "维护意识形态安全，最主要是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "落实意识形态工作责任制"
+        },
+        {
+          "label": "B",
+          "text": "把意识形态工作的领导权、管理权、话语权牢牢掌握在党的手中"
+        },
+        {
+          "label": "C",
+          "text": "及时掌握意识形态形势和动态"
+        },
+        {
+          "label": "D",
+          "text": "坚持和巩固马克思主义在意识形态领域的指导地位"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持和巩固马克思主义在意识形态领域的指导地位"
+      ],
+      "source_answer_text": "坚持和巩固马克思主义在意识形态领域的指导地位",
+      "explanation": "2023版教材268页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "提高防范化解重大风险能力,要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持底线思维和极限思维,从最坏处着眼，做最充分的准备"
+        },
+        {
+          "label": "B",
+          "text": "既要有防范风险的先手，也要有应对和化解风险挑战的高招"
+        },
+        {
+          "label": "C",
+          "text": "既要打好防范和抵御风险的有准备之战，也要打好化险为夷、转危为机的战略主动战"
+        },
+        {
+          "label": "D",
+          "text": "既要高度警惕“黑天鹅”事件，也要防范“灰犀牛”事件"
+        },
+        {
+          "label": "E",
+          "text": "在重大风险、强大对手面前，总想过太平日子、不想斗争是不切实际的"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer_text": [
+        "坚持底线思维和极限思维,从最坏处着眼，做最充分的准备",
+        "既要有防范风险的先手，也要有应对和化解风险挑战的高招",
+        "既要打好防范和抵御风险的有准备之战，也要打好化险为夷、转危为机的战略主动战",
+        "既要高度警惕“黑天鹅”事件，也要防范“灰犀牛”事件",
+        "在重大风险、强大对手面前，总想过太平日子、不想斗争是不切实际的"
+      ],
+      "source_answer_text": "坚持底线思维和极限思维,从最坏处着眼，做最充分的准备; 既要有防范风险的先手，也要有应对和化解风险挑战的高招; 既要打好防范和抵御风险的有准备之战，也要打好化险为夷、转危为机的战略主动战; 既要高度警惕“黑天鹅”事件，也要防范“灰犀牛”事件; 在重大风险、强大对手面前，总想过太平日子、不想斗争是不切实际的",
+      "explanation": "2023版教材273页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "坚持走中国特色国家安全道路，要(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持党对国家安全工作的绝对领导"
+        },
+        {
+          "label": "B",
+          "text": "坚持统筹发展和安全两件大事"
+        },
+        {
+          "label": "C",
+          "text": "坚持把政治安全放在首要位置"
+        },
+        {
+          "label": "D",
+          "text": "坚持防范化解重大风险"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "坚持党对国家安全工作的绝对领导",
+        "坚持统筹发展和安全两件大事",
+        "坚持把政治安全放在首要位置",
+        "坚持防范化解重大风险"
+      ],
+      "source_answer_text": "坚持党对国家安全工作的绝对领导; 坚持统筹发展和安全两件大事; 坚持把政治安全放在首要位置; 坚持防范化解重大风险",
+      "explanation": "以上均为走中国特色国家安全道路的重要原则和基本要求。",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "政治安全涉及国家(        )的稳固，是一个国家最根本的需求。",
+      "options": [
+        {
+          "label": "A",
+          "text": "主权"
+        },
+        {
+          "label": "B",
+          "text": "政权"
+        },
+        {
+          "label": "C",
+          "text": "制度"
+        },
+        {
+          "label": "D",
+          "text": "意识形态"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "主权",
+        "政权",
+        "制度",
+        "意识形态"
+      ],
+      "source_answer_text": "主权; 政权; 制度; 意识形态",
+      "explanation": "2023版教材267页",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-13-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "关于总体国家安全观，下列表述正确的有(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "以人民安全为宗旨"
+        },
+        {
+          "label": "B",
+          "text": "以政治安全为根本"
+        },
+        {
+          "label": "C",
+          "text": "以经济安全为基础"
+        },
+        {
+          "label": "D",
+          "text": "以军事科技文化社会安全为保障"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "以人民安全为宗旨",
+        "以政治安全为根本",
+        "以经济安全为基础",
+        "以军事科技文化社会安全为保障"
+      ],
+      "source_answer_text": "以人民安全为宗旨; 以政治安全为根本; 以经济安全为基础; 以军事科技文化社会安全为保障",
+      "explanation": "这是总体国家安全观“五大要素”的标准表述，此外还包括“以促进国际安全为依托”。",
+      "notes": [],
+      "chapter_number": 13,
+      "chapter_title": "第十三章 维护和塑造国家安全"
+    },
+    {
+      "id": "xs-14-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "习近平强军思想明确(        )是人民军队建军之本、强军之魂.",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治工作"
+        },
+        {
+          "label": "B",
+          "text": "党对人民军队的绝对领导"
+        },
+        {
+          "label": "C",
+          "text": "练兵备战"
+        },
+        {
+          "label": "D",
+          "text": "先进科技"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "党对人民军队的绝对领导"
+      ],
+      "source_answer_text": "党对人民军队的绝对领导",
+      "explanation": "见2023版教材287页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "在新时代的强军目标中，(        )是核心。",
+      "options": [
+        {
+          "label": "A",
+          "text": "听党指挥"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "C",
+          "text": "作风优良"
+        },
+        {
+          "label": "D",
+          "text": "全面建成世界一流军队"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "能打胜仗"
+      ],
+      "source_answer_text": "能打胜仗",
+      "explanation": "见2023版教材283页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是党指挥枪原则落地生根的坚实基础。",
+      "options": [
+        {
+          "label": "A",
+          "text": "支部建在排上"
+        },
+        {
+          "label": "B",
+          "text": "支部建在连上"
+        },
+        {
+          "label": "C",
+          "text": "支部建在营上"
+        },
+        {
+          "label": "D",
+          "text": "支部建在团上"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "支部建在连上"
+      ],
+      "source_answer_text": "支部建在连上",
+      "explanation": "见2023版教材287页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是人民军队的鲜明特色和政治优势，也是人民军队战无不胜、攻无不克的重要保证。",
+      "options": [
+        {
+          "label": "A",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "B",
+          "text": "军民情谊"
+        },
+        {
+          "label": "C",
+          "text": "听党指挥"
+        },
+        {
+          "label": "D",
+          "text": "作风优良"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "作风优良"
+      ],
+      "source_answer_text": "作风优良",
+      "explanation": "见2023版教材284页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "把(        )作为唯一的根本的标准，是有效履行我军根本职能的要求，也是提高军队建设质量效益的要求。",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建军"
+        },
+        {
+          "label": "B",
+          "text": "军事改革"
+        },
+        {
+          "label": "C",
+          "text": "战斗力"
+        },
+        {
+          "label": "D",
+          "text": "军事创新"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "战斗力"
+      ],
+      "source_answer_text": "战斗力",
+      "explanation": "见2023版教材291页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-006",
+      "number": 6,
+      "type": "多选题",
+      "stem": "党在新时代强军目标的科学内涵是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "听党指挥是灵魂，决定军队建设的政治方向"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗是核心，反映军队的根本职能和军队建设的根本指向"
+        },
+        {
+          "label": "C",
+          "text": "作风优良是保证，关系军队的性质、宗旨、本色"
+        },
+        {
+          "label": "D",
+          "text": "体现了坚持党的建军原则、人民军队根本职能、特有政治优势的高度统一"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "听党指挥是灵魂，决定军队建设的政治方向",
+        "能打胜仗是核心，反映军队的根本职能和军队建设的根本指向",
+        "作风优良是保证，关系军队的性质、宗旨、本色",
+        "体现了坚持党的建军原则、人民军队根本职能、特有政治优势的高度统一"
+      ],
+      "source_answer_text": "听党指挥是灵魂，决定军队建设的政治方向; 能打胜仗是核心，反映军队的根本职能和军队建设的根本指向; 作风优良是保证，关系军队的性质、宗旨、本色; 体现了坚持党的建军原则、人民军队根本职能、特有政治优势的高度统一",
+      "explanation": "见2023版教材283页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "推进强军事业必须坚持(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建军"
+        },
+        {
+          "label": "B",
+          "text": "改革强军"
+        },
+        {
+          "label": "C",
+          "text": "科技强军"
+        },
+        {
+          "label": "D",
+          "text": "人才强军"
+        },
+        {
+          "label": "E",
+          "text": "依法治军"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "correct_answer_text": [
+        "政治建军",
+        "改革强军",
+        "科技强军",
+        "人才强军",
+        "依法治军"
+      ],
+      "source_answer_text": "政治建军; 改革强军; 科技强军; 人才强军; 依法治军",
+      "explanation": "见2023版教材288页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "新时代人民军队使命任务是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "为巩固中国共产党领导和我国社会主义制度提供战略支撑"
+        },
+        {
+          "label": "B",
+          "text": "为捍卫国家主权、统一和领土完整提供战略支撑"
+        },
+        {
+          "label": "C",
+          "text": "为维护我国海外利益提供战略支撑"
+        },
+        {
+          "label": "D",
+          "text": "为促进世界和平与发展提供战略支撑"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "为巩固中国共产党领导和我国社会主义制度提供战略支撑",
+        "为捍卫国家主权、统一和领土完整提供战略支撑",
+        "为维护我国海外利益提供战略支撑",
+        "为促进世界和平与发展提供战略支撑"
+      ],
+      "source_answer_text": "为巩固中国共产党领导和我国社会主义制度提供战略支撑; 为捍卫国家主权、统一和领土完整提供战略支撑; 为维护我国海外利益提供战略支撑; 为促进世界和平与发展提供战略支撑",
+      "explanation": "见2023版教材281页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-14-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "党在新时代的强军目标是建设一支(        )的人民军队。",
+      "options": [
+        {
+          "label": "A",
+          "text": "听党指挥"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "C",
+          "text": "作风优良"
+        },
+        {
+          "label": "D",
+          "text": "敢于创新"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "听党指挥",
+        "能打胜仗",
+        "作风优良"
+      ],
+      "source_answer_text": "听党指挥; 能打胜仗; 作风优良",
+      "explanation": "见2023版教材282页",
+      "notes": [],
+      "chapter_number": 14,
+      "chapter_title": "第十四章 建设巩固国防和强大人民军队"
+    },
+    {
+      "id": "xs-15-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "中央依据宪法和基本法对特别行政区拥有(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "行政管理权"
+        },
+        {
+          "label": "B",
+          "text": "高度自治权"
+        },
+        {
+          "label": "C",
+          "text": "全面管治权"
+        },
+        {
+          "label": "D",
+          "text": "独立的司法权和终审权"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "全面管治权"
+      ],
+      "source_answer_text": "全面管治权",
+      "explanation": "2023版教材299页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-15-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是两岸关系的政治基础。",
+      "options": [
+        {
+          "label": "A",
+          "text": "继续推进两岸“三通”"
+        },
+        {
+          "label": "B",
+          "text": "促进两岸人文交流"
+        },
+        {
+          "label": "C",
+          "text": "协商解决两岸同胞关心的问题"
+        },
+        {
+          "label": "D",
+          "text": "一个中国原则"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "一个中国原则"
+      ],
+      "source_answer_text": "一个中国原则",
+      "explanation": "2023版教材310页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-15-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "一国两制就是在统一的国家之内，国家主体实行(        )，个别地区依法实行资本主义制度。",
+      "options": [
+        {
+          "label": "A",
+          "text": "现代化"
+        },
+        {
+          "label": "B",
+          "text": "军事工作"
+        },
+        {
+          "label": "C",
+          "text": "社会主义制度"
+        },
+        {
+          "label": "D",
+          "text": "资本主义制度"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "社会主义制度"
+      ],
+      "source_answer_text": "社会主义制度",
+      "explanation": "2023版教材297页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-15-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "“一国两制”是中国共产党领导人民实现祖国和平统一的伟大构想。“一国两制”方针的最高原则是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "维护国家主权、安全、发展利益"
+        },
+        {
+          "label": "B",
+          "text": "实现祖国和平统一"
+        },
+        {
+          "label": "C",
+          "text": "确保中华民族伟大复兴进程不被迟滞甚至中断"
+        },
+        {
+          "label": "D",
+          "text": "政权必须掌握在爱国者手中"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "维护国家主权、安全、发展利益"
+      ],
+      "source_answer_text": "维护国家主权、安全、发展利益",
+      "explanation": "2023版教材299页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-15-005",
+      "number": 5,
+      "type": "多选题",
+      "stem": "“一国两制”方针是一个完整的体系。关于“一国”与“两制”的关系，以下说法正确的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "“一国”是实行“两制”的前提和基础"
+        },
+        {
+          "label": "B",
+          "text": "“两制”从属和派生于“一国”,并统一于“一国”之内"
+        },
+        {
+          "label": "C",
+          "text": "“一国”是根，根深才能叶茂，本固才能枝荣"
+        },
+        {
+          "label": "D",
+          "text": "“一国”之内的“两制”等量齐观、比肩并列"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "“一国”是实行“两制”的前提和基础",
+        "“两制”从属和派生于“一国”,并统一于“一国”之内",
+        "“一国”是根，根深才能叶茂，本固才能枝荣"
+      ],
+      "source_answer_text": "“一国”是实行“两制”的前提和基础; “两制”从属和派生于“一国”,并统一于“一国”之内; “一国”是根，根深才能叶茂，本固才能枝荣",
+      "explanation": "2023版教材299页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-15-006",
+      "number": 6,
+      "type": "多选题",
+      "stem": "随着中国特色社会主义进入新时代，“一国两制”事业也进入了新时代，继续推动香港、澳门各项事业向前发展，要全面准确理解和贯彻(        )的方针。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“一国两制”"
+        },
+        {
+          "label": "B",
+          "text": "港人治港"
+        },
+        {
+          "label": "C",
+          "text": "澳人治澳"
+        },
+        {
+          "label": "D",
+          "text": "高度自治"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "“一国两制”",
+        "港人治港",
+        "澳人治澳",
+        "高度自治"
+      ],
+      "source_answer_text": "“一国两制”; 港人治港; 澳人治澳; 高度自治",
+      "explanation": "2023版教材296页",
+      "notes": [],
+      "chapter_number": 15,
+      "chapter_title": "第十五章 坚持“一国两制”和推进祖国完全统一"
+    },
+    {
+      "id": "xs-16-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "周边是我国安身立命之所、发展繁荣之基。无论从地理方位、自然环境还是相互关系看，周边对我国都具有极为重要的战略意义。我国始终将周边置于外交全局的首要位置，乘持的周边外交理念是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "与邻为善、以邻为伴"
+        },
+        {
+          "label": "B",
+          "text": "真实亲诚"
+        },
+        {
+          "label": "C",
+          "text": "亲诚惠容"
+        },
+        {
+          "label": "D",
+          "text": "求同存异、相互尊重、互学互鉴"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "亲诚惠容"
+      ],
+      "source_answer_text": "亲诚惠容",
+      "explanation": "2023版教材324页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "推动构建人类命运共同体，是(        )的核心理念。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国特色大国外交"
+        },
+        {
+          "label": "B",
+          "text": "全球治理体系改革"
+        },
+        {
+          "label": "C",
+          "text": "“一带一路”倡议"
+        },
+        {
+          "label": "D",
+          "text": "全球发展倡议"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "中国特色大国外交"
+      ],
+      "source_answer_text": "中国特色大国外交",
+      "explanation": "推动构建人类命运共同体是中国特色大国外交的核心理念和鲜明旗帜。",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "新时代新征程，要继续全面推进我国对外工作，不断开创中国特色大国外交新局面。我国对外工作的出发点和落脚点是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚定奉行独立自主的和平外交政策"
+        },
+        {
+          "label": "B",
+          "text": "维护国家主权、安全、发展利益"
+        },
+        {
+          "label": "C",
+          "text": "推动构建人类命运共同体"
+        },
+        {
+          "label": "D",
+          "text": "坚持走和平发展道路"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "维护国家主权、安全、发展利益"
+      ],
+      "source_answer_text": "维护国家主权、安全、发展利益",
+      "explanation": "2023版教材326页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "构建人类命运共同体，建设持久和平、普遍安全、(        )、包容互鉴、清洁美丽的世界。",
+      "options": [
+        {
+          "label": "A",
+          "text": "共同繁荣、开放包容"
+        },
+        {
+          "label": "B",
+          "text": "共同繁荣、合作共赢"
+        },
+        {
+          "label": "C",
+          "text": "合作共赢、开放包容"
+        },
+        {
+          "label": "D",
+          "text": "共同繁荣、公平正义"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "共同繁荣、开放包容"
+      ],
+      "source_answer_text": "共同繁荣、开放包容",
+      "explanation": "标准表述为“持久和平、普遍安全、共同繁荣、开放包容、清洁美丽”的世界。",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "我国将秉持(        )的全球治理观，积极参与全球治理体系改革和建设。",
+      "options": [
+        {
+          "label": "A",
+          "text": "相互尊重"
+        },
+        {
+          "label": "B",
+          "text": "公平正义"
+        },
+        {
+          "label": "C",
+          "text": "合作共赢"
+        },
+        {
+          "label": "D",
+          "text": "共商共建共享"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "共商共建共享"
+      ],
+      "source_answer_text": "共商共建共享",
+      "explanation": "2023版教材333页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "外交工作是党和国家工作全局的重要组成部分。中国特色大国外交牢牢把握的主线是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "服务民族复兴、促进人类进步"
+        },
+        {
+          "label": "B",
+          "text": "相互尊重、合作共赢"
+        },
+        {
+          "label": "C",
+          "text": "打造全球伙伴关系、维护多边主义"
+        },
+        {
+          "label": "D",
+          "text": "维护世界和平、促进共同发展"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "服务民族复兴、促进人类进步"
+      ],
+      "source_answer_text": "服务民族复兴、促进人类进步",
+      "explanation": "2023版教材318页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "推动构建新型国际关系要秉持的原则是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "和平共处"
+        },
+        {
+          "label": "B",
+          "text": "相互尊重"
+        },
+        {
+          "label": "C",
+          "text": "公平正义"
+        },
+        {
+          "label": "D",
+          "text": "合作共赢"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "相互尊重",
+        "公平正义",
+        "合作共赢"
+      ],
+      "source_answer_text": "相互尊重; 公平正义; 合作共赢",
+      "explanation": "2023版教材323页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "构建人类命运共同体，就是为了造福各国人民，促进世界和平，实现共同繁荣和发展。共建“一带一路”(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "是对中国与世界实现开放共赢路径的顶层设计"
+        },
+        {
+          "label": "B",
+          "text": "是推动构建人类命运共同体的实践平台"
+        },
+        {
+          "label": "C",
+          "text": "根植历史、更面向未来，源于中国、更属于世界"
+        },
+        {
+          "label": "D",
+          "text": "追求的是发展，崇尚的是共赢，传递的是希望"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "是对中国与世界实现开放共赢路径的顶层设计",
+        "是推动构建人类命运共同体的实践平台",
+        "根植历史、更面向未来，源于中国、更属于世界",
+        "追求的是发展，崇尚的是共赢，传递的是希望"
+      ],
+      "source_answer_text": "是对中国与世界实现开放共赢路径的顶层设计; 是推动构建人类命运共同体的实践平台; 根植历史、更面向未来，源于中国、更属于世界; 追求的是发展，崇尚的是共赢，传递的是希望",
+      "explanation": "2023版教材334页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-16-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "坚持走和平发展道路，是我们党根据时代发展潮流和我国根本利益作出的战略抉择。走和平发展道路(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "是由中国共产党性质宗旨和我国社会主义制度决定的"
+        },
+        {
+          "label": "B",
+          "text": "是基于中国历史文化传统作出的必然选择"
+        },
+        {
+          "label": "C",
+          "text": "是新时代对外工作的总目标"
+        },
+        {
+          "label": "D",
+          "text": "符合历史潮流、顺应世界大势"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "是由中国共产党性质宗旨和我国社会主义制度决定的",
+        "是基于中国历史文化传统作出的必然选择",
+        "符合历史潮流、顺应世界大势"
+      ],
+      "source_answer_text": "是由中国共产党性质宗旨和我国社会主义制度决定的; 是基于中国历史文化传统作出的必然选择; 符合历史潮流、顺应世界大势",
+      "explanation": "2023版教材322页",
+      "notes": [],
+      "chapter_number": 16,
+      "chapter_title": "第十六章 中国特色大国外交和推动构建人类命运共同体"
+    },
+    {
+      "id": "xs-17-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "党跳出治乱兴衰历史周期率的第二个答案是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "让人民来监督政府"
+        },
+        {
+          "label": "B",
+          "text": "改革开放"
+        },
+        {
+          "label": "C",
+          "text": "党的自我革命"
+        },
+        {
+          "label": "D",
+          "text": "依法治国"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的自我革命"
+      ],
+      "source_answer_text": "党的自我革命",
+      "explanation": "毛泽东在延安给出了“人民监督”的第一个答案，经过百年奋斗特别是新时代实践，党又给出了“自我革命”这第二个答案。",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "中国共产党区别于其他政党的显著标志，也是我们党最大的优势、最鲜明的品格的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "勇于自我革命"
+        },
+        {
+          "label": "B",
+          "text": "密切联系群众"
+        },
+        {
+          "label": "C",
+          "text": "独立自主"
+        },
+        {
+          "label": "D",
+          "text": "守正创新"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "勇于自我革命"
+      ],
+      "source_answer_text": "勇于自我革命",
+      "explanation": "2023版教材357页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "新时代党的建设的鲜明主题是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的自我革命"
+        },
+        {
+          "label": "B",
+          "text": "全面从严治党"
+        },
+        {
+          "label": "C",
+          "text": "反腐败斗争"
+        },
+        {
+          "label": "D",
+          "text": "党的政治建设"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "全面从严治党"
+      ],
+      "source_answer_text": "全面从严治党",
+      "explanation": "全面从严治党是党永葆生机活力、走好新的赶考之路的必由之路，是新时代党的建设的鲜明主题。",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "把党的建设作为一项伟大工程来推进，是我们党的一大创举，是我们党领导人民进行伟大社会革命的重要法宝。深入推进党的建设，作为统领的是(或:摆在首位的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建设"
+        },
+        {
+          "label": "B",
+          "text": "思想建设"
+        },
+        {
+          "label": "C",
+          "text": "作风建设"
+        },
+        {
+          "label": "D",
+          "text": "制度建设"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "政治建设"
+      ],
+      "source_answer_text": "政治建设",
+      "explanation": "2023版教材344页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "腐败是危害党的生命力和战斗力的最大毒瘤，是党长期执政面临的最大威胁。反腐败是全面从严治党的“必答题”。反腐倡廉的核心是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "构建起党全面领导的反腐败工作格局"
+        },
+        {
+          "label": "B",
+          "text": "制度制约和监督权力"
+        },
+        {
+          "label": "C",
+          "text": "加强理想信念教育"
+        },
+        {
+          "label": "D",
+          "text": "党要管党、从严治党"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "制度制约和监督权力"
+      ],
+      "source_answer_text": "制度制约和监督权力",
+      "explanation": "2023版教材354页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "全面从严治党永远在路上，党的自我革命永远在路上。最彻底的自我革命是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "党风廉政建设"
+        },
+        {
+          "label": "B",
+          "text": "让人民来监督政府"
+        },
+        {
+          "label": "C",
+          "text": "建立不忘初心、牢记使命的长效制度"
+        },
+        {
+          "label": "D",
+          "text": "反腐败"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "反腐败"
+      ],
+      "source_answer_text": "反腐败",
+      "explanation": "2023版教材351页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "全面从严治党的“全面”包含的意涵有(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "内容全覆盖"
+        },
+        {
+          "label": "B",
+          "text": "对象全覆盖"
+        },
+        {
+          "label": "C",
+          "text": "责任全链条"
+        },
+        {
+          "label": "D",
+          "text": "制度全贯通"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "内容全覆盖",
+        "对象全覆盖",
+        "责任全链条",
+        "制度全贯通"
+      ],
+      "source_answer_text": "内容全覆盖; 对象全覆盖; 责任全链条; 制度全贯通",
+      "explanation": "“全面”是基础，体现为内容、对象、责任、制度四个维度的全覆盖。",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "以伟大自我革命引领伟大社会革命是新时代中国特色社会主义发展的显著特点。实现伟大自我革命的重要途径是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "自我管理"
+        },
+        {
+          "label": "B",
+          "text": "自我完善"
+        },
+        {
+          "label": "C",
+          "text": "自我革新"
+        },
+        {
+          "label": "D",
+          "text": "自我提高"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "自我完善",
+        "自我革新",
+        "自我提高"
+      ],
+      "source_answer_text": "自我完善; 自我革新; 自我提高",
+      "explanation": "2023版教材357页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "党要管党、从严治党，是党的建设的一贯要求和根本方针。全面从严治党是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "党永葆生机活力、走好新的赶考之路的必由之路"
+        },
+        {
+          "label": "B",
+          "text": "新时代党的建设的鲜明主题"
+        },
+        {
+          "label": "C",
+          "text": "党的政治建设的首要任务"
+        },
+        {
+          "label": "D",
+          "text": "新时代党的自我革命的伟大实践"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "党永葆生机活力、走好新的赶考之路的必由之路",
+        "新时代党的建设的鲜明主题",
+        "新时代党的自我革命的伟大实践"
+      ],
+      "source_answer_text": "党永葆生机活力、走好新的赶考之路的必由之路; 新时代党的建设的鲜明主题; 新时代党的自我革命的伟大实践",
+      "explanation": "2023版教材338页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "新形势下党执政面临的“四大考验”包括长期执政考验、(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "改革开放考验"
+        },
+        {
+          "label": "B",
+          "text": "市场经济考验"
+        },
+        {
+          "label": "C",
+          "text": "外部环境考验"
+        },
+        {
+          "label": "D",
+          "text": "管党治党考验"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "改革开放考验",
+        "市场经济考验",
+        "外部环境考验"
+      ],
+      "source_answer_text": "改革开放考验; 市场经济考验; 外部环境考验",
+      "explanation": "2023版教材340页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "全面从严治党是新时代党的自我革命的伟大实践。全面从严治党(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "核心是加强党的领导"
+        },
+        {
+          "label": "B",
+          "text": "基础在全面"
+        },
+        {
+          "label": "C",
+          "text": "关键在严"
+        },
+        {
+          "label": "D",
+          "text": "要害在治"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "核心是加强党的领导",
+        "基础在全面",
+        "关键在严",
+        "要害在治"
+      ],
+      "source_answer_text": "核心是加强党的领导; 基础在全面; 关键在严; 要害在治",
+      "explanation": "2023版教材341页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    },
+    {
+      "id": "xs-17-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "新形势下党执政面临的“四大危险”包括精神懈怠危险、(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "能力不足危险"
+        },
+        {
+          "label": "B",
+          "text": "脱离群众危险"
+        },
+        {
+          "label": "C",
+          "text": "消极腐败危险"
+        },
+        {
+          "label": "D",
+          "text": "动力不足考验"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "能力不足危险",
+        "脱离群众危险",
+        "消极腐败危险"
+      ],
+      "source_answer_text": "能力不足危险; 脱离群众危险; 消极腐败危险",
+      "explanation": "2023版教材340页",
+      "notes": [],
+      "chapter_number": 17,
+      "chapter_title": "第十七章 全面从严治党"
+    }
+  ]
+}

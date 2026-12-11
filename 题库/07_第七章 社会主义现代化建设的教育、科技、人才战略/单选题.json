@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "chapter_number": 7,
+  "chapter_title": "第七章 社会主义现代化建设的教育、科技、人才战略",
+  "type": "单选题",
+  "count": 5,
+  "questions": [
+    {
+      "id": "xs-07-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "教育是国之大计、党之大计，是功在当代、利在千秋的德政工程。发展教育的根本尺度是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "立德树人"
+        },
+        {
+          "label": "B",
+          "text": "价值观塑造"
+        },
+        {
+          "label": "C",
+          "text": "人民满意"
+        },
+        {
+          "label": "D",
+          "text": "服务中华民族伟大复兴"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "人民满意"
+      ],
+      "source_answer_text": "人民满意",
+      "explanation": "见教材144页",
+      "notes": []
+    },
+    {
+      "id": "xs-07-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "建设教育强国是全面建成社会主义现代化强国的战略先导。我们要建设的教育强国，是中国特色社会主义教育强国。建设中国特色社会主义教育强国的根本任务是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "立德树人"
+        },
+        {
+          "label": "B",
+          "text": "为党育人、为国育才"
+        },
+        {
+          "label": "C",
+          "text": "服务中华民族伟大复兴"
+        },
+        {
+          "label": "D",
+          "text": "支撑引领中国式现代化"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "立德树人"
+      ],
+      "source_answer_text": "立德树人",
+      "explanation": "见教材140页",
+      "notes": []
+    },
+    {
+      "id": "xs-07-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是我们攀登世界科技高峰的必由之路。",
+      "options": [
+        {
+          "label": "A",
+          "text": "技术引进"
+        },
+        {
+          "label": "B",
+          "text": "自主创新"
+        },
+        {
+          "label": "C",
+          "text": "国际合作"
+        },
+        {
+          "label": "D",
+          "text": "模仿创新"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "自主创新"
+      ],
+      "source_answer_text": "自主创新",
+      "explanation": "关键核心技术是要不来、买不来、讨不来的，必须依靠自主创新。",
+      "notes": []
+    },
+    {
+      "id": "xs-07-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "全面建设社会主义现代化国家，教育是根本，科技是关键，人才是基础。其中，科技是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "第一生产力"
+        },
+        {
+          "label": "B",
+          "text": "第一资源"
+        },
+        {
+          "label": "C",
+          "text": "第一动力"
+        },
+        {
+          "label": "D",
+          "text": "第一路径"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "第一生产力"
+      ],
+      "source_answer_text": "第一生产力",
+      "explanation": "见教材135",
+      "notes": []
+    },
+    {
+      "id": "xs-07-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "必须坚持(        )是第一生产力、(        )是第一资源、(        )是第一动力。",
+      "options": [
+        {
+          "label": "A",
+          "text": "科技;人才;创新"
+        },
+        {
+          "label": "B",
+          "text": "人才;科技;创新"
+        },
+        {
+          "label": "C",
+          "text": "科技;创新;人才"
+        },
+        {
+          "label": "D",
+          "text": "创新;科技;人才"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "科技;人才;创新"
+      ],
+      "source_answer_text": "科技;人才;创新",
+      "explanation": "这是党的二十大报告中的重要论断:科技是第一生产力，人才是第一资源，创新是第一动力。",
+      "notes": []
+    }
+  ]
+}

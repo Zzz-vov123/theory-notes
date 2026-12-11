@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "chapter_number": 10,
+  "chapter_title": "第十章 建设社会主义文化强国",
+  "type": "单选题",
+  "count": 6,
+  "questions": [
+    {
+      "id": "xs-10-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "建设社会主义文化强国，必须深化文化体制改革，推动社会主义文化大发展大繁荣。对此，我们必须坚持放在首位的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "社会效益"
+        },
+        {
+          "label": "B",
+          "text": "经济效益"
+        },
+        {
+          "label": "C",
+          "text": "人文效益"
+        },
+        {
+          "label": "D",
+          "text": "产业效益"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "社会效益"
+      ],
+      "source_answer_text": "社会效益",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-10-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "新闻舆论工作处在意识形态斗争前沿,是治国理政、定国安邦的大事。舆论导向正确,就能凝聚人心、汇聚力量,推动事业发展;舆论导向错误,就会动摇人心、瓦解斗志,危害党和人民事业。做好新闻舆论工作的第一位要求是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持正确的政治方向"
+        },
+        {
+          "label": "B",
+          "text": "做大做强主流舆论阵地"
+        },
+        {
+          "label": "C",
+          "text": "管好用好互联网"
+        },
+        {
+          "label": "D",
+          "text": "提高网络综合治理能力"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "坚持正确的政治方向"
+      ],
+      "source_answer_text": "坚持正确的政治方向",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-10-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "新闻舆论工作处在意识形态斗争前沿,是治国理政、定国安邦的大事。意识形态工作的主阵地、主战场、最前沿是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "互联网"
+        },
+        {
+          "label": "B",
+          "text": "精品读物"
+        },
+        {
+          "label": "C",
+          "text": "宗教活动"
+        },
+        {
+          "label": "D",
+          "text": "传统节日纪念活动"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "互联网"
+      ],
+      "source_answer_text": "互联网",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-10-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "文化自信是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。建设社会主义文化强国、推动社会主义文化繁荣兴盛，关键在于(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持百花齐放、百家争鸣"
+        },
+        {
+          "label": "B",
+          "text": "坚持为人民服务、为社会主义服务"
+        },
+        {
+          "label": "C",
+          "text": "坚定中国特色社会主义文化自信"
+        },
+        {
+          "label": "D",
+          "text": "坚定创新创造"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "坚定中国特色社会主义文化自信"
+      ],
+      "source_answer_text": "坚定中国特色社会主义文化自信",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-10-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "习近平总书记深刻指出:\"意识形态工作是为国家立心、为民族立魂的工作。”之所以要建设具有强大凝聚力和引领力的社会主义意识形态，是因为(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "做好意识形态工作是中国共产党的中心任务"
+        },
+        {
+          "label": "B",
+          "text": "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路"
+        },
+        {
+          "label": "C",
+          "text": "意识形态领域的矛盾是当前我国社会的主要矛盾"
+        },
+        {
+          "label": "D",
+          "text": "做好意识形态工作是全面建设社会主义现代化国家的基础性、战略性支撑"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路"
+      ],
+      "source_answer_text": "意识形态关乎旗帜、关乎道路、关乎国家政治安全，决定文化前进方向和发展道路",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-10-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "“当今世界,要说哪个政党、哪个国家、哪个民族能够自信的话,那中国共产党、中华人民共和国、中华民族是最有理由自信的。”我们坚定文化自信的深厚基础是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "中华优秀传统文化"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义伟大实践"
+        },
+        {
+          "label": "C",
+          "text": "革命文化"
+        },
+        {
+          "label": "D",
+          "text": "社会主义先进文化"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "中华优秀传统文化"
+      ],
+      "source_answer_text": "中华优秀传统文化",
+      "explanation": "",
+      "notes": []
+    }
+  ]
+}

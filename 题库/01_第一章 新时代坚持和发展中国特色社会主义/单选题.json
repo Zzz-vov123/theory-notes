@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "chapter_number": 1,
+  "chapter_title": "第一章 新时代坚持和发展中国特色社会主义",
+  "type": "单选题",
+  "count": 8,
+  "questions": [
+    {
+      "id": "xs-01-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "中国共产党为什么能，中国特色社会主义为什么好，归根到底是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党能"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义好"
+        },
+        {
+          "label": "C",
+          "text": "马克思主义行，是中国化时代化的马克思主义行"
+        },
+        {
+          "label": "D",
+          "text": "人民力量"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "马克思主义行，是中国化时代化的马克思主义行"
+      ],
+      "source_answer_text": "马克思主义行，是中国化时代化的马克思主义行",
+      "explanation": "见2023版教材29-30页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是坚持和发展中国特色社会主义的行动指南。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的基本理论"
+        },
+        {
+          "label": "B",
+          "text": "党的基本路线"
+        },
+        {
+          "label": "C",
+          "text": "党的基本方略"
+        },
+        {
+          "label": "D",
+          "text": "党的基本政策"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "党的基本理论"
+      ],
+      "source_answer_text": "党的基本理论",
+      "explanation": "见2023版教材29页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "习近平总书记在十九大报告中指出，中国特色社会主义进入新时代，我国社会主要矛盾(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+        },
+        {
+          "label": "B",
+          "text": "无产阶级同资产阶级之间的矛盾"
+        },
+        {
+          "label": "C",
+          "text": "官僚资本同民族资本之间的矛盾"
+        },
+        {
+          "label": "D",
+          "text": "是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾"
+      ],
+      "source_answer_text": "已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾",
+      "explanation": "见2023版教材25页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是国家的生命线、人民的幸福线。",
+      "options": [
+        {
+          "label": "A",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "B",
+          "text": "党的基本路线"
+        },
+        {
+          "label": "C",
+          "text": "中国特色社会主义道路"
+        },
+        {
+          "label": "D",
+          "text": "全面建成小康社会"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "党的基本路线"
+      ],
+      "source_answer_text": "党的基本路线",
+      "explanation": "见2023版教材30页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "经过长期努力，中国特色社会主义事业进入了新的发展阶段，新时代是我国发展新的(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "历史地位"
+        },
+        {
+          "label": "B",
+          "text": "历史时期"
+        },
+        {
+          "label": "C",
+          "text": "历史阶段"
+        },
+        {
+          "label": "D",
+          "text": "历史方位"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "历史方位"
+      ],
+      "source_answer_text": "历史方位",
+      "explanation": "见2023版教材22页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "(        )是关系党的事业兴衰成败的第一位的问题。",
+      "options": [
+        {
+          "label": "A",
+          "text": "道路问题"
+        },
+        {
+          "label": "B",
+          "text": "制度问题"
+        },
+        {
+          "label": "C",
+          "text": "路线问题"
+        },
+        {
+          "label": "D",
+          "text": "方法问题"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "道路问题"
+      ],
+      "source_answer_text": "道路问题",
+      "explanation": "见2023版教材15页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "中国特色社会主义是(        )和人民的选择。",
+      "options": [
+        {
+          "label": "A",
+          "text": "中国共产党"
+        },
+        {
+          "label": "B",
+          "text": "历史"
+        },
+        {
+          "label": "C",
+          "text": "实践"
+        },
+        {
+          "label": "D",
+          "text": "现实"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "历史"
+      ],
+      "source_answer_text": "历史",
+      "explanation": "见2023版教材15页。",
+      "notes": []
+    },
+    {
+      "id": "xs-01-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "(        )是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。",
+      "options": [
+        {
+          "label": "A",
+          "text": "道路自信"
+        },
+        {
+          "label": "B",
+          "text": "制度自信"
+        },
+        {
+          "label": "C",
+          "text": "文化自信"
+        },
+        {
+          "label": "D",
+          "text": "理论自信"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "文化自信"
+      ],
+      "source_answer_text": "文化自信",
+      "explanation": "见2023版教材22页。",
+      "notes": []
+    }
+  ]
+}

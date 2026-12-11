@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "chapter_number": 8,
+  "chapter_title": "第八章 发展全过程人民民主",
+  "type": "单选题",
+  "count": 6,
+  "questions": [
+    {
+      "id": "xs-08-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "统一战线是中国共产党夺取革命、建设、改革事业胜利的重要法宝，也是实现中华民族伟大复兴的重要法宝。统战工作的本质要求是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "大团结大联合"
+        },
+        {
+          "label": "B",
+          "text": "围绕中心、服务大局"
+        },
+        {
+          "label": "C",
+          "text": "在尊重多样性中寻求一致性"
+        },
+        {
+          "label": "D",
+          "text": "统一思想"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "大团结大联合"
+      ],
+      "source_answer_text": "大团结大联合",
+      "explanation": "见教材175页",
+      "notes": []
+    },
+    {
+      "id": "xs-08-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "中国特色社会主义政治发展道路，是近代以来中国人民长期奋斗历史逻辑、理论逻辑、实践逻辑的必然结果，是坚持党的本质属性、践行党的根本宗旨的必然要求。走中国特色社会主义政治发展道路，最根本的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持人民当家作主"
+        },
+        {
+          "label": "B",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "C",
+          "text": "坚持以人民为中心"
+        },
+        {
+          "label": "D",
+          "text": "坚持独立自主"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "坚持党的领导"
+      ],
+      "source_answer_text": "坚持党的领导",
+      "explanation": "见教材163页",
+      "notes": []
+    },
+    {
+      "id": "xs-08-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "多民族是我国的一大特色，也是我国发展的一大有利因素。中华民族和各民族的关系，是一个大家庭和家庭成员的关系，各民族的关系是一个大家庭里不同成员的关系。民族团结之本是 (        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "民族区域自治制度"
+        },
+        {
+          "label": "B",
+          "text": "各民族共同团结奋斗、共同繁荣发展"
+        },
+        {
+          "label": "C",
+          "text": "保障少数民族当家作主，管理本民族、本地区事务的权利"
+        },
+        {
+          "label": "D",
+          "text": "中华民族共同体意识"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "中华民族共同体意识"
+      ],
+      "source_answer_text": "中华民族共同体意识",
+      "explanation": "见教材177页",
+      "notes": []
+    },
+    {
+      "id": "xs-08-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "统一战线是凝聚人心、汇聚力量的强大法宝。统一战线最鲜明的特征(或:统一战线最核心最根本的问题)是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民至上"
+        },
+        {
+          "label": "B",
+          "text": "求同存异"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "团结奋斗"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的领导"
+      ],
+      "source_answer_text": "党的领导",
+      "explanation": "见教材176页",
+      "notes": []
+    },
+    {
+      "id": "xs-08-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "新时代我国民主政治领域具有重大创新意义的标志性成果是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "协商民主"
+        },
+        {
+          "label": "B",
+          "text": "中国特色社会主义政治发展道路"
+        },
+        {
+          "label": "C",
+          "text": "党内民主"
+        },
+        {
+          "label": "D",
+          "text": "全过程人民民主"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "全过程人民民主"
+      ],
+      "source_answer_text": "全过程人民民主",
+      "explanation": "见教材164页",
+      "notes": []
+    },
+    {
+      "id": "xs-08-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "制度优势是一个政党、一个国家的最大优势。坚定中国特色社会主义制度自信，首先要(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚定对社会主义基本经济制度的自信"
+        },
+        {
+          "label": "B",
+          "text": "坚定对中国特色社会主义政治制度的自信"
+        },
+        {
+          "label": "C",
+          "text": "坚定对中国传统文化的自信"
+        },
+        {
+          "label": "D",
+          "text": "坚定对马克思主义立场观点方法的自信"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "坚定对中国特色社会主义政治制度的自信"
+      ],
+      "source_answer_text": "坚定对中国特色社会主义政治制度的自信",
+      "explanation": "见教材158页",
+      "notes": []
+    }
+  ]
+}

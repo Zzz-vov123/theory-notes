@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "chapter_number": 5,
+  "chapter_title": "第五章 全面深化改革开放",
+  "type": "多选题",
+  "count": 2,
+  "questions": [
+    {
+      "id": "xs-05-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "全面深化改革总目标是:(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "完善和发展中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "推进国家治理体系和治理能力现代化"
+        },
+        {
+          "label": "C",
+          "text": "促进经济社会发展"
+        },
+        {
+          "label": "D",
+          "text": "加强政府宏观调控"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "correct_answer_text": [
+        "完善和发展中国特色社会主义制度",
+        "推进国家治理体系和治理能力现代化"
+      ],
+      "source_answer_text": "完善和发展中国特色社会主义制度; 推进国家治理体系和治理能力现代化",
+      "explanation": "教材98页",
+      "notes": []
+    },
+    {
+      "id": "xs-05-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "推进国家治理体系和治理能力现代化，必须把中国特色社会主义制度优势转化为国家治理效能。要更加注重治理能力建设，增强按制度办事、依法办事意识，善于运用制度和法律治理国家，把各方面制度优势转化为管理国家的效能，提高党(        )水平。",
+      "options": [
+        {
+          "label": "A",
+          "text": "科学执政"
+        },
+        {
+          "label": "B",
+          "text": "民主执政"
+        },
+        {
+          "label": "C",
+          "text": "依法执政"
+        },
+        {
+          "label": "D",
+          "text": "合理执政"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "科学执政",
+        "民主执政",
+        "依法执政"
+      ],
+      "source_answer_text": "科学执政; 民主执政; 依法执政",
+      "explanation": "教材102页",
+      "notes": []
+    }
+  ]
+}

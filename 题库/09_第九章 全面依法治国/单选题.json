@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "chapter_number": 9,
+  "chapter_title": "第九章 全面依法治国",
+  "type": "单选题",
+  "count": 5,
+  "questions": [
+    {
+      "id": "xs-09-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "坚持依法治国首先要坚持依宪治国，坚持依法执政首先要坚持以宪执政。坚持依宪治国、以宪执政，作为首要任务的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "全面贯彻实施宪法"
+        },
+        {
+          "label": "B",
+          "text": "法治国家建设"
+        },
+        {
+          "label": "C",
+          "text": "法治社会建设"
+        },
+        {
+          "label": "D",
+          "text": "法治政府建设"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "全面贯彻实施宪法"
+      ],
+      "source_answer_text": "全面贯彻实施宪法",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-09-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "全面推进依法治国涉及很多方面，在实际工作中必须有一个总揽全局、牵引各方的总抓手，这个总抓手是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "建设社会主义法治国家"
+        },
+        {
+          "label": "B",
+          "text": "建设中国特色社会主义法治体系"
+        },
+        {
+          "label": "C",
+          "text": "坚持依法治国、依法执政、依法行政共同推进"
+        },
+        {
+          "label": "D",
+          "text": "坚持法治国家、法治政府、法治社会一体建设"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "建设中国特色社会主义法治体系"
+      ],
+      "source_answer_text": "建设中国特色社会主义法治体系",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-09-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "全面依法治国是“四个全面”战略布局的重要内容之一。推进全面依法治国，根本目的是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法保障人民群益"
+        },
+        {
+          "label": "B",
+          "text": "努力让人民群众在每一司法案件中感受到公平正义"
+        },
+        {
+          "label": "C",
+          "text": "提高依法执政水平"
+        },
+        {
+          "label": "D",
+          "text": "保障法律面前人人平等"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "依法保障人民群益"
+      ],
+      "source_answer_text": "依法保障人民群益",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-09-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是中国特色社会主义法治体系的根本制度基础，是全面推进依法治国的根本制度保障。",
+      "options": [
+        {
+          "label": "A",
+          "text": "坚持中国特色社会主义制度"
+        },
+        {
+          "label": "B",
+          "text": "坚持党的领导"
+        },
+        {
+          "label": "C",
+          "text": "贯彻中国特色社会主义法治理论"
+        },
+        {
+          "label": "D",
+          "text": "中国特色社会主义基本经济制度"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "坚持中国特色社会主义制度"
+      ],
+      "source_answer_text": "坚持中国特色社会主义制度",
+      "explanation": "",
+      "notes": []
+    },
+    {
+      "id": "xs-09-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "习近平指出:“全面推进依法治国，必须走对路。如果路走错了，南辕北辙了，那再提什么要求和举措也都没有意义了。”我们党长期探索走出的中国特色社会主义道路，是全面依法治国的唯一正确道路。中国特色社会主义法治之魂是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "依法治国和以德治国相结合"
+        },
+        {
+          "label": "B",
+          "text": "以人民为中心"
+        },
+        {
+          "label": "C",
+          "text": "党的领导"
+        },
+        {
+          "label": "D",
+          "text": "法律面前人人平等"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "党的领导"
+      ],
+      "source_answer_text": "党的领导",
+      "explanation": "",
+      "notes": []
+    }
+  ]
+}

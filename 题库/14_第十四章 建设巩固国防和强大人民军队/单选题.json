@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "chapter_number": 14,
+  "chapter_title": "第十四章 建设巩固国防和强大人民军队",
+  "type": "单选题",
+  "count": 5,
+  "questions": [
+    {
+      "id": "xs-14-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "习近平强军思想明确(        )是人民军队建军之本、强军之魂.",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治工作"
+        },
+        {
+          "label": "B",
+          "text": "党对人民军队的绝对领导"
+        },
+        {
+          "label": "C",
+          "text": "练兵备战"
+        },
+        {
+          "label": "D",
+          "text": "先进科技"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "党对人民军队的绝对领导"
+      ],
+      "source_answer_text": "党对人民军队的绝对领导",
+      "explanation": "见2023版教材287页",
+      "notes": []
+    },
+    {
+      "id": "xs-14-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "在新时代的强军目标中，(        )是核心。",
+      "options": [
+        {
+          "label": "A",
+          "text": "听党指挥"
+        },
+        {
+          "label": "B",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "C",
+          "text": "作风优良"
+        },
+        {
+          "label": "D",
+          "text": "全面建成世界一流军队"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "能打胜仗"
+      ],
+      "source_answer_text": "能打胜仗",
+      "explanation": "见2023版教材283页",
+      "notes": []
+    },
+    {
+      "id": "xs-14-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "(        )是党指挥枪原则落地生根的坚实基础。",
+      "options": [
+        {
+          "label": "A",
+          "text": "支部建在排上"
+        },
+        {
+          "label": "B",
+          "text": "支部建在连上"
+        },
+        {
+          "label": "C",
+          "text": "支部建在营上"
+        },
+        {
+          "label": "D",
+          "text": "支部建在团上"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "支部建在连上"
+      ],
+      "source_answer_text": "支部建在连上",
+      "explanation": "见2023版教材287页",
+      "notes": []
+    },
+    {
+      "id": "xs-14-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "(        )是人民军队的鲜明特色和政治优势，也是人民军队战无不胜、攻无不克的重要保证。",
+      "options": [
+        {
+          "label": "A",
+          "text": "能打胜仗"
+        },
+        {
+          "label": "B",
+          "text": "军民情谊"
+        },
+        {
+          "label": "C",
+          "text": "听党指挥"
+        },
+        {
+          "label": "D",
+          "text": "作风优良"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "作风优良"
+      ],
+      "source_answer_text": "作风优良",
+      "explanation": "见2023版教材284页",
+      "notes": []
+    },
+    {
+      "id": "xs-14-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "把(        )作为唯一的根本的标准，是有效履行我军根本职能的要求，也是提高军队建设质量效益的要求。",
+      "options": [
+        {
+          "label": "A",
+          "text": "政治建军"
+        },
+        {
+          "label": "B",
+          "text": "军事改革"
+        },
+        {
+          "label": "C",
+          "text": "战斗力"
+        },
+        {
+          "label": "D",
+          "text": "军事创新"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "战斗力"
+      ],
+      "source_answer_text": "战斗力",
+      "explanation": "见2023版教材291页",
+      "notes": []
+    }
+  ]
+}

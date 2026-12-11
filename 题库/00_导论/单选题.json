@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "chapter_number": 0,
+  "chapter_title": "导论",
+  "type": "单选题",
+  "count": 11,
+  "questions": [
+    {
+      "id": "xs-00-001",
+      "number": 1,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的理论品格和鲜明特征，是习近平新时代中国特色社会主义思想的世界观、方法论和贯穿其中的立场观点方法，赋予了马克思主义世界观和方法论以新的时代内涵。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "D"
+      ],
+      "correct_answer_text": [
+        "“六个必须坚持”"
+      ],
+      "source_answer_text": "“六个必须坚持”",
+      "explanation": "见2023版教材8页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-002",
+      "number": 2,
+      "type": "单选题",
+      "stem": "(        )是我们党在探索中国特色社会主义道路中得出的规律性认识，是我们取得成功的最大法宝。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“两个确立”"
+        },
+        {
+          "label": "B",
+          "text": "马克思主义中国化时代化"
+        },
+        {
+          "label": "C",
+          "text": "“两个结合”"
+        },
+        {
+          "label": "D",
+          "text": "“两个维护”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“两个结合”"
+      ],
+      "source_answer_text": "“两个结合”",
+      "explanation": "见2023版教材4页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-003",
+      "number": 3,
+      "type": "单选题",
+      "stem": "中国特色社会主义最本质的特征是(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "人民共同富裕"
+        },
+        {
+          "label": "B",
+          "text": "人民当家作主"
+        },
+        {
+          "label": "C",
+          "text": "中国共产党领导"
+        },
+        {
+          "label": "D",
+          "text": "社会主义现代化"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "中国共产党领导"
+      ],
+      "source_answer_text": "中国共产党领导",
+      "explanation": "见2023版教材6页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-004",
+      "number": 4,
+      "type": "单选题",
+      "stem": "在深入推进新时代党的建设新的伟大工程中，以习近平同志为核心的党中央找到了(        )这个跳出治乱兴衰历史周期率的第二个答案。",
+      "options": [
+        {
+          "label": "A",
+          "text": "自我提高"
+        },
+        {
+          "label": "B",
+          "text": "自我完善"
+        },
+        {
+          "label": "C",
+          "text": "自我革命"
+        },
+        {
+          "label": "D",
+          "text": "自我革新"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "自我革命"
+      ],
+      "source_answer_text": "自我革命",
+      "explanation": "见2023版教材3页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-005",
+      "number": 5,
+      "type": "单选题",
+      "stem": "下列属于习近平新时代中国特色社会主义思想分领域重要思想的是(        ) ①习近平经济思想 ②习近平文化思想 ③习近平强军思想 ④习近平党建思想",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②③④"
+        },
+        {
+          "label": "B",
+          "text": "①②③"
+        },
+        {
+          "label": "C",
+          "text": "①②④"
+        },
+        {
+          "label": "D",
+          "text": "②③④"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "①②③④"
+      ],
+      "source_answer_text": "①②③④",
+      "explanation": "以上都属于习近平新时代中国特色社会主义思想分领域重要思想。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-006",
+      "number": 6,
+      "type": "单选题",
+      "stem": "习近平新时代中国特色社会主义思想内容十分丰富，下列属于习近平新时代中国特色社会主义思想的是(        )\n①十个明确\n②十四个坚持\n③十三个方面成就\n④建党精神",
+      "options": [
+        {
+          "label": "A",
+          "text": "①②③"
+        },
+        {
+          "label": "B",
+          "text": "①②④"
+        },
+        {
+          "label": "C",
+          "text": "①③④"
+        },
+        {
+          "label": "D",
+          "text": "②③④"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "①②③"
+      ],
+      "source_answer_text": "①②③",
+      "explanation": "“十个明确”“十四个坚持”“十三个方面成就”共同构成习近平新时代中国特色社会主义思想的主要内容。建党精神是中国共产党的精神之源，不属于该思想主要内容。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-007",
+      "number": 7,
+      "type": "单选题",
+      "stem": "党的(        )通过的宪法修正案，郑重地把习近平新时代中国特色社会主义思想载入宪法。",
+      "options": [
+        {
+          "label": "A",
+          "text": "党的十八大"
+        },
+        {
+          "label": "B",
+          "text": "党的十九大"
+        },
+        {
+          "label": "C",
+          "text": "十三届全国人大一次会议"
+        },
+        {
+          "label": "D",
+          "text": "十九届六中全会"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "十三届全国人大一次会议"
+      ],
+      "source_answer_text": "十三届全国人大一次会议",
+      "explanation": "见2023版教材9页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-008",
+      "number": 8,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的重要组成部分，是在治国理政各方面作出的理论分析和政策指导，构成了新时代坚持和发展中国特色社会主义的基本方略。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "B"
+      ],
+      "correct_answer_text": [
+        "“十四个坚持”"
+      ],
+      "source_answer_text": "“十四个坚持”",
+      "explanation": "见2023版教材7页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-009",
+      "number": 9,
+      "type": "单选题",
+      "stem": "(        )是习近平新时代中国特色社会主义思想的主体内容，集中体现了这一思想体系的主要观点和基本精神，构成了这一思想体系的四梁八柱，发挥着统摄作用。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“十三个方面成就”"
+        },
+        {
+          "label": "B",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "C",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "D",
+          "text": "“六个必须坚持”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“十个明确”"
+      ],
+      "source_answer_text": "“十个明确”",
+      "explanation": "见2023版教材7页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-010",
+      "number": 10,
+      "type": "单选题",
+      "stem": "党的二十大提出的(        )，是习近平新时代中国特色社会主义思想的世界观、方法论和贯穿其中的立场观点方法的重要体现。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“六个必须坚持”"
+        },
+        {
+          "label": "B",
+          "text": "“十个明确”"
+        },
+        {
+          "label": "C",
+          "text": "“十四个坚持”"
+        },
+        {
+          "label": "D",
+          "text": "“十三个方面成就”"
+        }
+      ],
+      "correct_answer": [
+        "A"
+      ],
+      "correct_answer_text": [
+        "“六个必须坚持”"
+      ],
+      "source_answer_text": "“六个必须坚持”",
+      "explanation": "见2023版教材6页。",
+      "notes": []
+    },
+    {
+      "id": "xs-00-011",
+      "number": 11,
+      "type": "单选题",
+      "stem": "中国共产党作为最高政治领导力量，全党必须增强“四个意识”、坚定(        )、做到“两个维护”。",
+      "options": [
+        {
+          "label": "A",
+          "text": "“四个伟大”"
+        },
+        {
+          "label": "B",
+          "text": "“四个全面”"
+        },
+        {
+          "label": "C",
+          "text": "“四个自信”"
+        },
+        {
+          "label": "D",
+          "text": "“四位一体”"
+        }
+      ],
+      "correct_answer": [
+        "C"
+      ],
+      "correct_answer_text": [
+        "“四个自信”"
+      ],
+      "source_answer_text": "“四个自信”",
+      "explanation": "见2023版教材6页。",
+      "notes": []
+    }
+  ]
+}

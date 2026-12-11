@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "chapter_number": 17,
+  "chapter_title": "第十七章 全面从严治党",
+  "type": "多选题",
+  "count": 6,
+  "questions": [
+    {
+      "id": "xs-17-007",
+      "number": 7,
+      "type": "多选题",
+      "stem": "全面从严治党的“全面”包含的意涵有(        )。",
+      "options": [
+        {
+          "label": "A",
+          "text": "内容全覆盖"
+        },
+        {
+          "label": "B",
+          "text": "对象全覆盖"
+        },
+        {
+          "label": "C",
+          "text": "责任全链条"
+        },
+        {
+          "label": "D",
+          "text": "制度全贯通"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "内容全覆盖",
+        "对象全覆盖",
+        "责任全链条",
+        "制度全贯通"
+      ],
+      "source_answer_text": "内容全覆盖; 对象全覆盖; 责任全链条; 制度全贯通",
+      "explanation": "“全面”是基础，体现为内容、对象、责任、制度四个维度的全覆盖。",
+      "notes": []
+    },
+    {
+      "id": "xs-17-008",
+      "number": 8,
+      "type": "多选题",
+      "stem": "以伟大自我革命引领伟大社会革命是新时代中国特色社会主义发展的显著特点。实现伟大自我革命的重要途径是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "自我管理"
+        },
+        {
+          "label": "B",
+          "text": "自我完善"
+        },
+        {
+          "label": "C",
+          "text": "自我革新"
+        },
+        {
+          "label": "D",
+          "text": "自我提高"
+        }
+      ],
+      "correct_answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "自我完善",
+        "自我革新",
+        "自我提高"
+      ],
+      "source_answer_text": "自我完善; 自我革新; 自我提高",
+      "explanation": "2023版教材357页",
+      "notes": []
+    },
+    {
+      "id": "xs-17-009",
+      "number": 9,
+      "type": "多选题",
+      "stem": "党要管党、从严治党，是党的建设的一贯要求和根本方针。全面从严治党是(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "党永葆生机活力、走好新的赶考之路的必由之路"
+        },
+        {
+          "label": "B",
+          "text": "新时代党的建设的鲜明主题"
+        },
+        {
+          "label": "C",
+          "text": "党的政治建设的首要任务"
+        },
+        {
+          "label": "D",
+          "text": "新时代党的自我革命的伟大实践"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "correct_answer_text": [
+        "党永葆生机活力、走好新的赶考之路的必由之路",
+        "新时代党的建设的鲜明主题",
+        "新时代党的自我革命的伟大实践"
+      ],
+      "source_answer_text": "党永葆生机活力、走好新的赶考之路的必由之路; 新时代党的建设的鲜明主题; 新时代党的自我革命的伟大实践",
+      "explanation": "2023版教材338页",
+      "notes": []
+    },
+    {
+      "id": "xs-17-010",
+      "number": 10,
+      "type": "多选题",
+      "stem": "新形势下党执政面临的“四大考验”包括长期执政考验、(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "改革开放考验"
+        },
+        {
+          "label": "B",
+          "text": "市场经济考验"
+        },
+        {
+          "label": "C",
+          "text": "外部环境考验"
+        },
+        {
+          "label": "D",
+          "text": "管党治党考验"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "改革开放考验",
+        "市场经济考验",
+        "外部环境考验"
+      ],
+      "source_answer_text": "改革开放考验; 市场经济考验; 外部环境考验",
+      "explanation": "2023版教材340页",
+      "notes": []
+    },
+    {
+      "id": "xs-17-011",
+      "number": 11,
+      "type": "多选题",
+      "stem": "全面从严治党是新时代党的自我革命的伟大实践。全面从严治党(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "核心是加强党的领导"
+        },
+        {
+          "label": "B",
+          "text": "基础在全面"
+        },
+        {
+          "label": "C",
+          "text": "关键在严"
+        },
+        {
+          "label": "D",
+          "text": "要害在治"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_answer_text": [
+        "核心是加强党的领导",
+        "基础在全面",
+        "关键在严",
+        "要害在治"
+      ],
+      "source_answer_text": "核心是加强党的领导; 基础在全面; 关键在严; 要害在治",
+      "explanation": "2023版教材341页",
+      "notes": []
+    },
+    {
+      "id": "xs-17-012",
+      "number": 12,
+      "type": "多选题",
+      "stem": "新形势下党执政面临的“四大危险”包括精神懈怠危险、(        )",
+      "options": [
+        {
+          "label": "A",
+          "text": "能力不足危险"
+        },
+        {
+          "label": "B",
+          "text": "脱离群众危险"
+        },
+        {
+          "label": "C",
+          "text": "消极腐败危险"
+        },
+        {
+          "label": "D",
+          "text": "动力不足考验"
+        }
+      ],
+      "correct_answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "correct_answer_text": [
+        "能力不足危险",
+        "脱离群众危险",
+        "消极腐败危险"
+      ],
+      "source_answer_text": "能力不足危险; 脱离群众危险; 消极腐败危险",
+      "explanation": "2023版教材340页",
+      "notes": []
+    }
+  ]
+}
