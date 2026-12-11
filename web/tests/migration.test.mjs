@@ -29,7 +29,7 @@ for (const compress of [true, false]) {
     assert.equal(restored.attempts[0].at, now);
     assert.equal(restored.drafts['all:0:pending'].submittedAttemptId, restored.attempts[0].id);
     assert.deepEqual(restored.drafts['important:0:pending'], original.drafts['important:0:pending']);
-    assert.deepEqual(summarizeRecords(restored), { chapters: 1, important: 14, pending: 14, attempts: 1 });
+    assert.deepEqual(summarizeRecords(restored), { chapters: 1, important: 1, pending: 14, attempts: 1 });
   });
 }
 

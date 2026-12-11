@@ -22,14 +22,14 @@ test('207道题按原章节顺序加载，多选必须完整选对，漏答记�
   assert.equal(grade([q], {})[0].correct, false);
 });
 
-test('错题自动加入特别注意，已有标签的时间不变，答对不移除标签', () => {
+test('错题仅自动收集到错题本，特别注意完全由用户控制', () => {
   const state = newState();
   const [q1, q2, q3] = bank.questions;
   state.bookmarks[q1.id] = now;
   state.bookmarks[q3.id] = now;
   submitSession(state, bank, session(state, 'important', 0, { [q3.id]: q3.correct_answer }, [q1.id, q2.id, q3.id]), later);
   assert.equal(state.bookmarks[q1.id], now);
-  assert.equal(state.bookmarks[q2.id], later);
+  assert.equal(state.bookmarks[q2.id], undefined);
   assert.equal(state.bookmarks[q3.id], now);
   assert.equal(state.mistakes[q1.id].wrongCount, 1);
   assert.equal(state.mistakes[q2.id].wrongCount, 1);
@@ -49,6 +49,7 @@ test('手动取消星标立即保存，当前题单不缩减，重新开始后�
 
 test('错题答对后标记已订正，星标与历史记录仍保留，手动取消不影响错题本', () => {
   const state = newState(); const q = bank.questions[0];
+  state.bookmarks[q.id] = now;
   submitSession(state, bank, session(state, 'all', 0), now);
   const wrongCount = questionPool(bank, state, 'wrong', 0).length;
   submitSession(state, bank, session(state, 'wrong', 0, { [q.id]: q.correct_answer }, [q.id]), later);

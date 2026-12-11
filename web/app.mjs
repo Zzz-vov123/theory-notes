@@ -1,5 +1,5 @@
-import { STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, validateState } from './core.mjs';
-import { encodeRecords, decodeRecords, summarizeRecords } from './migration.mjs';
+const releaseQuery = new URL(import.meta.url).search;
+const [{ STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, validateState, rollbackSubmission }, { encodeRecords, decodeRecords, summarizeRecords }] = await Promise.all([import('./core.mjs' + releaseQuery), import('./migration.mjs' + releaseQuery)]);
 
 const app = document.querySelector('#app');
 const icons = {
@@ -24,6 +24,8 @@ const ui = { mode: 'all', chapter: 0, view: 'practice', includeResolved: false, 
 let bank, state, byId, storageError = '', blockedStorage = false, toastTimer;
 let pendingImport = null, exportGeneration = 0;
 const migrationDialog = document.querySelector('#migration-dialog');
+const mobileQuery = matchMedia('(max-width:720px)');
+const sidebarPreferenceKey = () => mobileQuery.matches ? 'xisi-mobile-sidebar-collapsed' : 'xisi-sidebar-collapsed';
 
 function toast(message) {
   const el = document.querySelector('#toast');
@@ -121,7 +123,7 @@ function resultSummary(attempt) {
 }
 function emptyState() {
   const important = ui.mode === 'important';
-  return `<div class="empty-state"><span class="empty-icon">${icon(important ? 'star' : 'check')}</span><h2>${important ? '这一章还没有特别注意的题' : '这一章暂时没有待巩固错题'}</h2><p>${important ? '做题时点击星标，或提交后做错的题，会进入这里。' : '做错的题会自动收集；再答对后，会标为已订正。'}</p><button class="button primary" data-action="go-all">去做本章题目 ${icon('arrow')}</button></div>`;
+  return `<div class="empty-state"><span class="empty-icon">${icon(important ? 'star' : 'check')}</span><h2>${important ? '这一章还没有特别注意的题' : '这一章暂时没有待巩固错题'}</h2><p>${important ? '做题中或提交后点击星标，手动加入特别注意。' : '做错的题会自动收集；再答对后，会标为已订正。'}</p><button class="button primary" data-action="go-all">去做本章题目 ${icon('arrow')}</button></div>`;
 }
 function questionNavigation(questions, session, attempt) {
   return ['单选题', '多选题'].map(type => {
@@ -156,7 +158,7 @@ function history() {
     ${state.attempts.length ? `<div class="attempt-list">${[...state.attempts].reverse().map(a => {
       const correct = a.results.filter(r => r.correct).length;
       const c = bank.chapters.find(c => c.chapter_number === a.chapter);
-      return `<button class="attempt-card" data-history-id="${esc(a.id)}"><span class="attempt-icon ${a.mode}">${icon(a.mode === 'all' ? 'book' : a.mode === 'important' ? 'star' : 'wrong')}</span><span class="attempt-info"><small>${MODES[a.mode]} · ${chapterLabel(a.chapter)}</small><strong>${esc(titleOf(c))}</strong><span>${dateLabel(a.at)} · ${a.results.length} 题</span></span><span class="attempt-score"><strong>${correct}<small> / ${a.results.length}</small></strong><span>答对题数</span></span>${icon('arrow')}</button>`;
+      return `<div class="attempt-row"><button class="attempt-card" data-history-id="${esc(a.id)}"><span class="attempt-icon ${a.mode}">${icon(a.mode === 'all' ? 'book' : a.mode === 'important' ? 'star' : 'wrong')}</span><span class="attempt-info"><small>${MODES[a.mode]} · ${chapterLabel(a.chapter)}</small><strong>${esc(titleOf(c))}</strong><span>${dateLabel(a.at)} · ${a.results.length} 题</span></span><span class="attempt-score"><strong>${correct}<small> / ${a.results.length}</small></strong><span>答对题数</span></span>${icon('arrow')}</button><button class="attempt-delete" data-delete-attempt="${esc(a.id)}" aria-label="删除并回退${esc(chapterLabel(a.chapter))}${dateLabel(a.at)}的提交">删除并回退</button></div>`;
     }).join('')}</div>` : '<div class="empty-state"><span class="empty-icon">'+icon('history')+'</span><h2>从第一章练习开始留下记录</h2><p>完成一章并提交后，这里会保存你的答题结果。</p><button class="button primary" data-action="go-all">开始复习 '+icon('arrow')+'</button></div>'}`;
 }
 
@@ -164,10 +166,34 @@ function render(restoreFocus = false) {
   const active = restoreFocus ? document.activeElement?.id : null;
   const chapterScroll = document.querySelector('.chapters')?.scrollTop ?? 0;
   document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
-  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
+  app.innerHTML = `${sidebar()}<button class="sidebar-backdrop" data-action="close-sidebar" aria-label="收起目录" tabindex="${mobileQuery.matches && !ui.sidebarCollapsed ? '0' : '-1'}" aria-hidden="${!mobileQuery.matches || ui.sidebarCollapsed}"></button><main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
+  document.querySelector('.main').inert = mobileQuery.matches && !ui.sidebarCollapsed;
   document.querySelector('.chapters').scrollTop = chapterScroll;
   if (active) document.getElementById(active)?.focus({ preventScroll: true });
 }
+function setSidebarCollapsed(collapsed) {
+  const chapterList = document.querySelector('.chapters'), previousScrollTop = chapterList.scrollTop;
+  ui.sidebarCollapsed = collapsed;
+  try { localStorage.setItem(sidebarPreferenceKey(), String(collapsed)); } catch { /* 不影响答题保存 */ }
+  document.body.classList.toggle('sidebar-collapsed', collapsed);
+  const button = document.querySelector('.sidebar-toggle');
+  button.setAttribute('aria-expanded', String(!collapsed));
+  button.setAttribute('aria-label', `${collapsed ? '展开' : '收起'}左侧目录`);
+  button.title = collapsed ? '展开目录' : '收起为快捷目录';
+  button.innerHTML = icon(collapsed ? 'expand' : 'collapse');
+  const backdrop = document.querySelector('.sidebar-backdrop');
+  backdrop.setAttribute('aria-hidden', String(!mobileQuery.matches || collapsed));
+  backdrop.tabIndex = mobileQuery.matches && !collapsed ? 0 : -1;
+  document.querySelector('.main').inert = mobileQuery.matches && !collapsed;
+  chapterList.scrollTop = previousScrollTop;
+  button.focus({ preventScroll: true });
+}
+mobileQuery.addEventListener('change', () => {
+  if (!bank) return;
+  try { const saved = localStorage.getItem(sidebarPreferenceKey()); ui.sidebarCollapsed = saved === null ? mobileQuery.matches : saved === 'true'; } catch { ui.sidebarCollapsed = mobileQuery.matches; }
+  render();
+});
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && mobileQuery.matches && !ui.sidebarCollapsed && !document.querySelector('dialog[open]')) setSidebarCollapsed(true); });
 function switchChapter(chapter) {
   ui.chapter = Number(chapter); ui.view = 'practice'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0);
 }
@@ -209,25 +235,26 @@ app.addEventListener('click', async event => {
     if (!document.getElementById(`question-${id}`)) { ui.resultFilter = 'all'; render(); }
     document.getElementById(`question-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return;
   }
+  if (target.dataset.deleteAttempt) {
+    const index = state.attempts.findIndex(a => a.id === target.dataset.deleteAttempt);
+    if (index < 0) return;
+    const attempt = state.attempts[index], count = state.attempts.length - index;
+    const detail = `将删除这次${chapterLabel(attempt.chapter)}提交${count > 1 ? `及之后的${count - 1}次提交` : ''}，恢复提交前的答题进度和错题状态。${attempt.before ? '星标和未提交草稿也恢复到当时。' : '这条旧记录没有完整回退点，当前手动星标会保留。'}删除后无法自动恢复。`;
+    if (!await ask('删除记录并回退？', detail)) return;
+    const previous = state, result = rollbackSubmission(state, bank, attempt.id);
+    state = result.state; save();
+    if (storageError || blockedStorage) { state = previous; toast('回退未能保存，原记录仍保留'); return; }
+    ui.mode = attempt.mode; ui.chapter = attempt.chapter; ui.view = 'practice'; ui.resultFilter = 'all'; ui.historyId = null; ui.includeResolved = attempt.sessionKey?.endsWith(':all') ?? false;
+    render(); window.scrollTo(0, 0); toast(`已删除${result.removed}次提交，并回到提交前`); return;
+  }
   if (target.dataset.historyId) {
     ui.historyId = target.dataset.historyId; ui.view = 'history-detail'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0); return;
   }
   switch (target.dataset.action) {
     case 'migration': openMigration(); break;
     case 'toggle-sidebar':
-      // 宽度变化时关闭原生滚动锚定，保持用户正在查看的目录位置。
-      var chapterList = document.querySelector('.chapters');
-      var previousScrollTop = chapterList.scrollTop;
-      ui.sidebarCollapsed = !ui.sidebarCollapsed;
-      try { localStorage.setItem('xisi-sidebar-collapsed', String(ui.sidebarCollapsed)); } catch { /* 不影响答题保存 */ }
-      // 保留现有节点，让宽度、间距和文字在同一次过渡中变化。
-      document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
-      target.setAttribute('aria-expanded', String(!ui.sidebarCollapsed));
-      target.setAttribute('aria-label', `${ui.sidebarCollapsed ? '展开' : '收起'}左侧目录`);
-      target.title = ui.sidebarCollapsed ? '展开目录' : '收起为快捷目录';
-      target.innerHTML = icon(ui.sidebarCollapsed ? 'expand' : 'collapse');
-      chapterList.scrollTop = previousScrollTop;
-      target.focus({ preventScroll: true }); break;
+      setSidebarCollapsed(!ui.sidebarCollapsed); break;
+    case 'close-sidebar': setSidebarCollapsed(true); break;
     case 'home': ui.chapter = 0; switchMode('all'); break;
     case 'go-all': switchMode('all'); break;
     case 'history': ui.view = 'history'; render(); window.scrollTo(0, 0); break;
@@ -243,12 +270,10 @@ app.addEventListener('click', async event => {
       const { session, questions } = context();
       if (session.submittedAttemptId || !questions.length) return;
       const unanswered = questions.filter(q => !session.answers[q.id]?.length).length;
-      if (unanswered && !await ask(`还有 ${unanswered} 题没有作答`, '确认提交后，未作答题目会计为错题，并自动加入特别注意。你也可以返回继续做题。')) return;
-      const before = Object.keys(state.bookmarks).length;
+      if (unanswered && !await ask(`还有 ${unanswered} 题没有作答`, '确认提交后，未作答题目会计为错题。你也可以返回继续做题。')) return;
       const attempt = submitSession(state, bank, session);
       save(); ui.resultFilter = 'all'; render(); document.querySelector('#result-summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      const added = Object.keys(state.bookmarks).length - before;
-      toast(`提交成功，答对 ${attempt.results.filter(r => r.correct).length} / ${questions.length} 题${added ? `；${added} 道错题已加入特别注意` : ''}`); break;
+      toast(`提交成功，答对 ${attempt.results.filter(r => r.correct).length} / ${questions.length} 题`); break;
     }
   }
 });
@@ -340,7 +365,7 @@ async function init() {
     bank = await response.json(); byId = new Map(bank.questions.map(q => [q.id, q]));
     if (byId.size !== 207 || bank.chapters.length !== 18) throw new Error('题库数量不正确');
     state = newState();
-    try { ui.sidebarCollapsed = localStorage.getItem('xisi-sidebar-collapsed') === 'true'; } catch { /* 使用默认布局 */ }
+    try { const saved = localStorage.getItem(sidebarPreferenceKey()); ui.sidebarCollapsed = saved === null ? mobileQuery.matches : saved === 'true'; } catch { ui.sidebarCollapsed = mobileQuery.matches; }
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) state = validateState(JSON.parse(raw), bank);

@@ -1,4 +1,4 @@
-import { MODES, newState, uid, validateState, chapterResults } from './core.mjs';
+const { MODES, newState, uid, validateState, chapterResults } = await import('./core.mjs' + new URL(import.meta.url).search);
 
 const modes = Object.keys(MODES);
 const LIMIT = 8 * 1024 * 1024;
@@ -48,13 +48,16 @@ export async function encodeRecords(input, bank, { compress = true } = {}) {
   const state = validateState(input, bank);
   const index = new Map(bank.questions.map((q, i) => [q.id, i]));
   const attemptIndex = new Map(state.attempts.map((a, i) => [a.id, i]));
+  const packBookmarks = bookmarks => Object.entries(bookmarks).map(([id, at]) => [index.get(id), Date.parse(at)]);
+  const packDrafts = drafts => Object.values(drafts).map(d => [modes.indexOf(d.mode), d.chapter, Number(d.includeResolved), Date.parse(d.updatedAt), d.questionIds.map(id => index.get(id)), d.questionIds.map(id => Object.hasOwn(d.answers, id) ? mask(d.answers[id]) : -1), d.submittedAttemptId ? attemptIndex.get(d.submittedAttemptId) : -1]);
   // 题号和选项压成数字；错题状态由提交结果重建，不重复存储题干与答案。
   const packed = {
     k: fingerprint(bank),
-    b: Object.entries(state.bookmarks).map(([id, at]) => [index.get(id), Date.parse(at)]),
+    b: packBookmarks(state.bookmarks),
     a: state.attempts.map(a => [modes.indexOf(a.mode), a.chapter, Date.parse(a.at), a.results.map(r => [index.get(r.questionId), mask(r.selected)])]),
-    d: Object.values(state.drafts).map(d => [modes.indexOf(d.mode), d.chapter, Number(d.includeResolved), Date.parse(d.updatedAt), d.questionIds.map(id => index.get(id)), d.questionIds.map(id => Object.hasOwn(d.answers, id) ? mask(d.answers[id]) : -1), d.submittedAttemptId ? attemptIndex.get(d.submittedAttemptId) : -1]),
+    d: packDrafts(state.drafts),
   };
+  if (state.attempts.some(a => a.before || a.sessionKey)) packed.u = state.attempts.map(a => a.before ? [a.sessionKey ?? null, packBookmarks(a.before.bookmarks), packDrafts(a.before.pending), Object.entries(a.before.submitted).map(([key, id]) => [key, attemptIndex.get(id)])] : a.sessionKey ? [a.sessionKey, null, null, null] : null);
   const plain = new TextEncoder().encode(JSON.stringify(packed));
   if (plain.length > LIMIT) throw new Error('记录过多，暂时无法生成迁移编码。');
   if (compress && typeof CompressionStream !== 'undefined' && typeof DecompressionStream !== 'undefined') {
@@ -84,12 +87,18 @@ export async function decodeRecords(value, bank) {
       if (!Number.isInteger(i) || !bank.questions[i]) invalid();
       return bank.questions[i];
     };
-    for (const row of data.b) {
+    const readBookmarks = rows => {
+      if (!Array.isArray(rows)) invalid();
+      const bookmarks = {};
+      for (const row of rows) {
       if (!Array.isArray(row) || row.length !== 2) invalid();
       const [i, at] = row, q = question(i);
-      if (Object.hasOwn(state.bookmarks, q.id)) invalid();
-      state.bookmarks[q.id] = iso(at);
-    }
+      if (Object.hasOwn(bookmarks, q.id)) invalid();
+      bookmarks[q.id] = iso(at);
+      }
+      return bookmarks;
+    };
+    state.bookmarks = readBookmarks(data.b);
     for (const row of data.a) {
       if (!Array.isArray(row) || row.length !== 4) invalid();
       const [m, chapter, at, records] = row;
@@ -101,15 +110,38 @@ export async function decodeRecords(value, bank) {
       });
       state.attempts.push({ id: uid(), mode: modes[m], chapter, at: iso(at), results });
     }
-    for (const row of data.d) {
+    const readDrafts = rows => {
+      if (!Array.isArray(rows) || rows.length > 72) invalid();
+      const drafts = {};
+      for (const row of rows) {
       if (!Array.isArray(row) || row.length !== 7) invalid();
       const [m, chapter, include, at, indices, bits, submitted] = row;
       if (!Number.isInteger(m) || !modes[m] || ![0, 1].includes(include) || !Array.isArray(indices) || !Array.isArray(bits) || indices.length !== bits.length || !Number.isInteger(submitted) || submitted < -1 || submitted >= state.attempts.length) invalid();
       const questionIds = indices.map(i => question(i).id); const answers = {};
       bits.forEach((value, i) => { if (value !== -1) answers[questionIds[i]] = selected(value, question(indices[i])); });
       const mode = modes[m], key = `${mode}:${chapter}:${include ? 'all' : 'pending'}`;
-      if (Object.hasOwn(state.drafts, key)) invalid();
-      state.drafts[key] = { mode, chapter, includeResolved: Boolean(include), updatedAt: iso(at), questionIds, answers, submittedAttemptId: submitted === -1 ? null : state.attempts[submitted].id };
+      if (Object.hasOwn(drafts, key)) invalid();
+      drafts[key] = { mode, chapter, includeResolved: Boolean(include), updatedAt: iso(at), questionIds, answers, submittedAttemptId: submitted === -1 ? null : state.attempts[submitted].id };
+      }
+      return drafts;
+    };
+    state.drafts = readDrafts(data.d);
+    if (data.u !== undefined) {
+      if (!Array.isArray(data.u) || data.u.length !== state.attempts.length) invalid();
+      data.u.forEach((row, i) => {
+        if (row === null) return;
+        if (!Array.isArray(row) || row.length !== 4 || (row[0] !== null && typeof row[0] !== 'string')) invalid();
+        const [key, bookmarks, pending, submitted] = row;
+        if (key !== null) state.attempts[i].sessionKey = key;
+        if (bookmarks === null && pending === null && submitted === null) return;
+        if (!Array.isArray(submitted)) invalid();
+        const previous = {};
+        for (const item of submitted) {
+          if (!Array.isArray(item) || item.length !== 2 || typeof item[0] !== 'string' || !Number.isInteger(item[1]) || item[1] < 0 || item[1] >= i || Object.hasOwn(previous, item[0])) invalid();
+          previous[item[0]] = state.attempts[item[1]].id;
+        }
+        state.attempts[i].before = { bookmarks: readBookmarks(bookmarks), pending: readDrafts(pending), submitted: previous };
+      });
     }
     return validateState(state, bank);
   } catch (error) {
