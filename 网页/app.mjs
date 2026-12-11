@@ -241,7 +241,8 @@ app.addEventListener('click', async event => {
 
 async function init() {
   try {
-    const response = await fetch('../题库/全部题目.json');
+    // 相对地址同时适用于本地和 GitHub Pages 的仓库子路径。
+    const response = await fetch('../题库/全部题目.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error('题库文件未找到');
     bank = await response.json(); byId = new Map(bank.questions.map(q => [q.id, q]));
     if (byId.size !== 207 || bank.chapters.length !== 18) throw new Error('题库数量不正确');
@@ -263,7 +264,8 @@ async function init() {
       } catch { toast('另一个标签页的记录无法同步，请先保持本页打开'); }
     });
   } catch (error) {
-    app.innerHTML = `<div class="load-error"><span class="brand-icon">习</span><h1>暂时没有打开题库</h1><p>${location.protocol === 'file:' ? '请运行“启动网页.py”，再通过本地地址打开页面。' : esc(error.message)}</p><p>本地地址：<a href="http://127.0.0.1:8765/">http://127.0.0.1:8765/</a></p><button class="button primary" onclick="location.reload()">重新加载</button></div>`;
+    const isLocal = location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname);
+    app.innerHTML = `<div class="load-error"><span class="brand-icon">习</span><h1>暂时没有打开题库</h1><p>${location.protocol === 'file:' ? '请运行“启动网页.py”，再通过本地地址打开页面。' : isLocal ? esc(error.message) : '请检查网络连接，然后重新加载。'}</p>${isLocal ? '<p>本地地址：<a href="http://127.0.0.1:8765/">http://127.0.0.1:8765/</a></p>' : ''}<button class="button primary" onclick="location.reload()">重新加载</button></div>`;
   }
 }
 init();
