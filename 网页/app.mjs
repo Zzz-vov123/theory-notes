@@ -1,0 +1,269 @@
+import { STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, validateState } from './core.mjs';
+
+const app = document.querySelector('#app');
+const icons = {
+  book: '<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/>',
+  star: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/>',
+  wrong: '<rect x="4" y="3" width="16" height="18" rx="3"/><path d="m9 9 6 6m0-6-6 6"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  arrow: '<path d="M5 12h14m-5-5 5 5-5 5"/>',
+  history: '<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7m2-5v6l4 2"/>',
+  restart: '<path d="M4 10a8 8 0 1 1 1 8M4 4v6h6"/>',
+  leaf: '<path d="M20 4C8 2 2 8 6 15c7 5 15-1 14-11Z"/><path d="M4 21 15 10"/>',
+  collapse: '<path d="m14 6-6 6 6 6"/>',
+  expand: '<path d="m10 6 6 6-6 6"/>',
+};
+const icon = (name, cls = '') => `<svg class="icon ${cls}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] ?? ''}</svg>`;
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const titleOf = c => c.chapter_number === 0 ? '导论' : c.title.replace(/^第.+?章\s*/, '');
+const chapterLabel = n => n === 0 ? '导论' : `第${n}章`;
+const dateLabel = value => new Date(value).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+const ui = { mode: 'all', chapter: 0, view: 'practice', includeResolved: false, historyId: null, resultFilter: 'all', sidebarCollapsed: false };
+let bank, state, byId, storageError = '', blockedStorage = false, toastTimer;
+
+function toast(message) {
+  const el = document.querySelector('#toast');
+  el.textContent = message; el.classList.add('visible');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('visible'), 3200);
+}
+function save() {
+  if (blockedStorage) return;
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); storageError = ''; }
+  catch { storageError = '本地记录暂未保存。请检查浏览器存储空间，保持本页打开。'; toast(storageError); }
+}
+async function ask(title, description) {
+  const dialog = document.querySelector('#confirm-dialog');
+  document.querySelector('#dialog-title').textContent = title;
+  document.querySelector('#dialog-description').textContent = description;
+  dialog.returnValue = 'cancel';
+  return new Promise(resolve => {
+    dialog.addEventListener('close', () => resolve(dialog.returnValue === 'confirm'), { once: true });
+    dialog.showModal();
+  });
+}
+function key() { return `${ui.mode}:${ui.chapter}:${ui.includeResolved ? 'all' : 'pending'}`; }
+function ensureSession(force = false) {
+  const k = key();
+  const pool = questionPool(bank, state, ui.mode, ui.chapter, ui.includeResolved);
+  const prev = state.drafts[k];
+  if (force || !prev || (!prev.questionIds.length && pool.length)) {
+    state.drafts[k] = { mode: ui.mode, chapter: ui.chapter, includeResolved: ui.includeResolved, questionIds: pool.map(q => q.id), answers: {}, updatedAt: new Date().toISOString(), submittedAttemptId: null };
+    save();
+  }
+  return state.drafts[k];
+}
+function context() {
+  if (ui.view === 'history-detail') {
+    const attempt = state.attempts.find(a => a.id === ui.historyId);
+    return { session: null, attempt, questions: attempt.results.map(r => byId.get(r.questionId)) };
+  }
+  const session = ensureSession();
+  return { session, attempt: state.attempts.find(a => a.id === session.submittedAttemptId), questions: session.questionIds.map(id => byId.get(id)) };
+}
+function pendingCount() { return Object.values(state.mistakes).filter(m => !m.resolvedAt).length; }
+
+function sidebar() {
+  const progress = chapterResults(state);
+  const modeCounts = { all: bank.question_count, important: Object.keys(state.bookmarks).length, wrong: pendingCount() };
+  return `<aside class="sidebar" id="chapter-sidebar">
+    <button class="sidebar-toggle" data-action="toggle-sidebar" aria-controls="chapter-sidebar" aria-expanded="${!ui.sidebarCollapsed}" aria-label="${ui.sidebarCollapsed ? '展开' : '收起'}左侧目录" title="${ui.sidebarCollapsed ? '展开目录' : '收起为快捷目录'}">${icon(ui.sidebarCollapsed ? 'expand' : 'collapse')}</button>
+    <a class="brand" href="#" data-action="home"><span class="brand-icon">习</span><span><strong>习思复习</strong><small>课程题库 · 207 题</small></span></a>
+    <div class="nav-label">我的复习</div>
+    <nav class="mode-nav" aria-label="复习入口">${Object.entries(MODES).map(([mode, title]) => `<button class="mode-button ${ui.mode === mode && ui.view === 'practice' ? 'active' : ''}" data-mode="${mode}" aria-label="${title} ${modeCounts[mode]}" title="${title} · ${modeCounts[mode]}题">${icon(mode === 'all' ? 'book' : mode === 'important' ? 'star' : 'wrong')}<span>${title}</span><b>${modeCounts[mode]}</b></button>`).join('')}</nav>
+    <div class="chapter-list-head"><span>${ui.view.startsWith('history') ? '全部章节' : ui.mode === 'all' ? '章节目录' : ui.mode === 'important' ? '标记所在章节' : '错题所在章节'}</span><span>18 单元</span></div>
+    <nav class="chapters" aria-label="章节目录">${bank.chapters.map(c => {
+      const count = questionPool(bank, state, ui.mode, c.chapter_number, ui.includeResolved).length;
+      const done = progress.has(c.chapter_number);
+      const active = ui.view === 'practice' && ui.chapter === c.chapter_number;
+      return `<button class="chapter-button ${active ? 'selected' : ''} ${!count && ui.mode !== 'all' ? 'muted' : ''}" data-chapter="${c.chapter_number}" aria-label="${esc(c.title)}，${count}题${done && ui.mode === 'all' ? '，已完成' : ''}" title="${esc(c.title)} · ${count}题${done && ui.mode === 'all' ? ' · 已完成' : ''}"><span class="chapter-number ${done && ui.mode === 'all' ? 'done' : ''}">${String(c.chapter_number).padStart(2, '0')}</span><span class="chapter-name">${esc(titleOf(c))}</span><small>${count}</small></button>`;
+    }).join('')}</nav>
+    <button class="history-nav ${ui.view.startsWith('history') ? 'active' : ''}" data-action="history" aria-label="复习记录 ${state.attempts.length}" title="复习记录 · ${state.attempts.length}次">${icon('history')}<span>复习记录</span><span class="history-count">${state.attempts.length}</span></button>
+    <div class="sidebar-foot"><span class="status-dot"></span>仅在本机浏览器保存</div>
+  </aside>`;
+}
+function stats() {
+  const done = chapterResults(state).size;
+  return `<section class="stats" aria-label="复习概况">
+    <div class="stat"><span class="stat-icon green">${icon('book')}</span><div><span class="stat-label">章节已完成</span><strong>${done}<small> / 18</small></strong></div><div class="tiny-progress"><i style="width:${done / 18 * 100}%"></i></div></div>
+    <div class="stat"><span class="stat-icon amber">${icon('star')}</span><div><span class="stat-label">特别注意</span><strong>${Object.keys(state.bookmarks).length}<small> 题</small></strong></div><span class="stat-caption">由你决定保留</span></div>
+    <div class="stat"><span class="stat-icon coral">${icon('wrong')}</span><div><span class="stat-label">错题待巩固</span><strong>${pendingCount()}<small> 题</small></strong></div><span class="stat-caption">答对后标为已订正</span></div>
+  </section>`;
+}
+function heading() {
+  return `<header class="topbar"><div class="breadcrumb">习思复习 <span>/</span> ${ui.view.startsWith('history') ? '复习记录' : MODES[ui.mode]}</div><span class="save-status ${storageError ? 'error' : ''}"><span class="status-dot"></span>${storageError ? '保存遇到问题' : '本地自动保存'}</span></header>${storageError ? `<div class="storage-warning" role="alert">${esc(storageError)}</div>` : ''}`;
+}
+function questionCard(q, index, session, attempt) {
+  const result = attempt?.results.find(r => r.questionId === q.id);
+  const selected = result?.selected ?? session?.answers[q.id] ?? [];
+  const marked = Boolean(state.bookmarks[q.id]);
+  const kind = q.type === '单选题' ? 'radio' : 'checkbox';
+  const removed = ui.mode === 'important' && !marked;
+  return `<article class="question-card ${result ? (result.correct ? 'is-correct' : 'is-wrong') : ''}" id="question-${q.id}">
+    <div class="question-top"><div><span class="question-index">${String(index + 1).padStart(2, '0')}</span><span class="type-tag">${esc(q.type)}</span>${index + 1 !== q.number ? `<span class="original-number">原题 ${q.number}</span>` : ''}${result ? `<span class="result-tag ${result.correct ? 'correct' : 'wrong'}">${result.correct ? '回答正确' : selected.length ? '回答错误' : '未作答'}</span>` : ''}</div><button class="bookmark ${marked ? 'marked' : ''}" aria-pressed="${marked}" aria-label="${marked ? '取消' : '添加'}特别注意，第${q.number}题" data-bookmark="${q.id}">${icon('star')}<span>${marked ? '特别注意' : removed ? '已取消标记' : '标记注意'}</span></button></div>
+    <h3>${esc(q.stem).replace(/\n/g, '<br>')}</h3>
+    <fieldset class="options"><legend class="sr-only">第${q.number}题选项，${esc(q.type)}</legend>${q.options.map(o => {
+      const checked = selected.includes(o.label);
+      const expected = result?.expected.includes(o.label);
+      return `<label class="option ${checked ? 'chosen' : ''} ${result && expected ? 'answer-correct' : result && checked ? 'answer-wrong' : ''}"><input id="option-${q.id}-${o.label}" type="${kind}" name="${q.id}" value="${o.label}" data-question="${q.id}" ${checked ? 'checked' : ''} ${attempt ? 'disabled' : ''}><span class="option-letter ${kind === 'checkbox' ? 'square' : ''}">${esc(o.label)}</span><span class="option-text">${esc(o.text).replace(/\n/g, '<br>')}</span>${result && expected ? `<span class="option-status">${icon('check')}<span>正确项</span></span>` : ''}</label>`;
+    }).join('')}</fieldset>
+    ${result ? `<div class="answer-note"><div class="answer-line"><span>你的答案 <b class="${result.correct ? '' : 'text-wrong'}">${selected.join('、') || '未作答'}</b></span><span>正确答案 <b class="text-correct">${result.expected.join('、')}</b></span></div>${q.explanation ? `<p><span>解析</span>${esc(q.explanation)}</p>` : ''}</div>` : ''}
+  </article>`;
+}
+function resultSummary(attempt) {
+  const correct = attempt.results.filter(r => r.correct).length;
+  const wrong = attempt.results.length - correct;
+  return `<section class="result-summary" id="result-summary"><div class="result-score">${Math.round(correct / attempt.results.length * 100)}<small>%</small></div><div class="result-summary-text"><h2>本次练习已提交</h2><p>答对 ${correct} 题 · ${wrong ? `答错或漏答 ${wrong} 题` : `共 ${correct} 题，全部正确`} <span>· ${dateLabel(attempt.at)}</span></p></div>${wrong ? '<button class="button secondary compact" data-action="only-wrong">只看本次错题</button>' : icon('check', 'summary-check')}</section>`;
+}
+function emptyState() {
+  const important = ui.mode === 'important';
+  return `<div class="empty-state"><span class="empty-icon">${icon(important ? 'star' : 'check')}</span><h2>${important ? '这一章还没有特别注意的题' : '这一章暂时没有待巩固错题'}</h2><p>${important ? '做题时点击星标，或提交后做错的题，会进入这里。' : '做错的题会自动收集；再答对后，会标为已订正。'}</p><button class="button primary" data-action="go-all">去做本章题目 ${icon('arrow')}</button></div>`;
+}
+function practice() {
+  const { session, attempt, questions } = context();
+  const c = bank.chapters.find(c => c.chapter_number === (attempt?.chapter ?? ui.chapter));
+  const mode = attempt?.mode ?? ui.mode;
+  const answered = attempt ? questions.length : questions.filter(q => session.answers[q.id]?.length).length;
+  const historical = ui.view === 'history-detail';
+  const displayed = ui.resultFilter === 'wrong' && attempt ? questions.filter(q => !attempt.results.find(r => r.questionId === q.id).correct) : questions;
+  return `<section class="chapter-heading"><div><div class="eyebrow">${historical ? '历史提交' : MODES[mode]} <span>·</span> ${chapterLabel(c.chapter_number)}</div><h1>${esc(titleOf(c))}</h1><p>${mode === 'all' ? '完成本章后提交，核对答案并保存结果。' : mode === 'important' ? '取消特别注意标记后，重新开始时将移出题单。' : '答对后标为已订正；特别注意标记由你手动取消。'}</p></div></section>
+    <div class="practice-toolbar"><div class="toolbar-left"><span class="count-pill">${questions.length} 道题</span><span>${questions.filter(q => q.type === '单选题').length} 单选<span class="dot-sep">·</span>${questions.filter(q => q.type === '多选题').length} 多选</span></div><div class="toolbar-right">${ui.mode === 'wrong' && !historical ? `<label class="resolved-toggle"><input type="checkbox" id="include-resolved" ${ui.includeResolved ? 'checked' : ''}>包含已订正</label>` : ''}${historical ? '<button class="text-button" data-action="history">返回复习记录</button>' : questions.length || attempt ? `<button class="text-button" data-action="restart">${icon('restart')}${attempt ? '重新练习' : '重新开始'}</button>` : ''}</div></div>
+    <label class="mobile-chapter">选择章节<select id="mobile-chapter">${bank.chapters.map(c => `<option value="${c.chapter_number}" ${c.chapter_number === ui.chapter ? 'selected' : ''}>${c.chapter_number === 0 ? '导论' : `第${c.chapter_number}章 · ${esc(titleOf(c))}`}</option>`).join('')}</select></label>
+    ${attempt ? resultSummary(attempt) : ''}
+    ${ui.resultFilter === 'wrong' && attempt ? '<div class="filter-note">只显示本次错题 <button class="text-button" data-action="show-all">显示全部题目</button></div>' : ''}
+    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt)).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div><div class="number-grid">${questions.map((q, i) => {
+      const result = attempt?.results.find(r => r.questionId === q.id);
+      const status = result ? result.correct ? 'correct' : 'wrong' : session.answers[q.id]?.length ? 'answered' : '';
+      return `<button class="number-button ${status}" data-jump="${q.id}" aria-label="跳到第${i + 1}题${result ? result.correct ? '，正确' : '，错误' : ''}">${i + 1}${state.bookmarks[q.id] ? '<i></i>' : ''}</button>`;
+    }).join('')}</div><div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
+    ${questions.length ? `<footer class="submit-bar"><div>${attempt ? `${icon('check')}<span>本次结果已保存${historical ? '' : '，可以回看每一道题'}</span>` : `<span class="submit-count"><b>${answered}</b> / ${questions.length}</span><span>已作答<span class="draft-caption"> · 选择已自动保存</span></span>`}</div>${attempt ? historical ? '<button class="button primary" data-action="history">返回记录</button>' : `<button class="button primary" data-action="restart">重新练习 ${icon('restart')}</button>` : `<button class="button primary" data-action="submit">${mode === 'all' ? '提交本章' : '提交本次练习'} ${icon('arrow')}</button>`}</footer>` : ''}`;
+}
+function history() {
+  return `<section class="chapter-heading"><div><div class="eyebrow">练习结果</div><h1>复习记录</h1><p>每次提交单独保存。重新练习不会覆盖过去的结果。</p></div></section>
+    <div class="history-section-title"><h2>最近提交</h2><span>${state.attempts.length} 次练习</span></div>
+    ${state.attempts.length ? `<div class="attempt-list">${[...state.attempts].reverse().map(a => {
+      const correct = a.results.filter(r => r.correct).length;
+      const c = bank.chapters.find(c => c.chapter_number === a.chapter);
+      return `<button class="attempt-card" data-history-id="${esc(a.id)}"><span class="attempt-icon ${a.mode}">${icon(a.mode === 'all' ? 'book' : a.mode === 'important' ? 'star' : 'wrong')}</span><span class="attempt-info"><small>${MODES[a.mode]} · ${chapterLabel(a.chapter)}</small><strong>${esc(titleOf(c))}</strong><span>${dateLabel(a.at)} · ${a.results.length} 题</span></span><span class="attempt-score"><strong>${correct}<small> / ${a.results.length}</small></strong><span>答对题数</span></span>${icon('arrow')}</button>`;
+    }).join('')}</div>` : '<div class="empty-state"><span class="empty-icon">'+icon('history')+'</span><h2>从第一章练习开始留下记录</h2><p>完成一章并提交后，这里会保存你的答题结果。</p><button class="button primary" data-action="go-all">开始复习 '+icon('arrow')+'</button></div>'}`;
+}
+
+function render(restoreFocus = false) {
+  const active = restoreFocus ? document.activeElement?.id : null;
+  const chapterScroll = document.querySelector('.chapters')?.scrollTop ?? 0;
+  document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
+  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
+  document.querySelector('.chapters').scrollTop = chapterScroll;
+  if (active) document.getElementById(active)?.focus({ preventScroll: true });
+}
+function switchChapter(chapter) {
+  ui.chapter = Number(chapter); ui.view = 'practice'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0);
+}
+function switchMode(mode) {
+  ui.mode = mode; ui.view = 'practice'; ui.resultFilter = 'all'; ui.includeResolved = false;
+  // 专项练习已经提交后再次进入，按最新标签生成题单；未提交草稿可继续。
+  if (mode !== 'all' && state.drafts[key()]?.submittedAttemptId) ensureSession(true);
+  render(); window.scrollTo(0, 0);
+}
+
+app.addEventListener('change', event => {
+  if (event.target.id === 'mobile-chapter') return switchChapter(event.target.value);
+  if (event.target.id === 'include-resolved') {
+    ui.includeResolved = event.target.checked; ui.resultFilter = 'all'; render(); return;
+  }
+  const id = event.target.dataset.question;
+  if (!id || ui.view !== 'practice') return;
+  const session = ensureSession();
+  if (session.submittedAttemptId) return;
+  const q = byId.get(id);
+  session.answers[id] = q.type === '单选题' ? [event.target.value] : [...app.querySelectorAll(`input[name="${id}"]:checked`)].map(el => el.value).sort();
+  session.updatedAt = new Date().toISOString(); save(); render(true);
+});
+
+app.addEventListener('click', async event => {
+  const target = event.target.closest('button, a');
+  if (!target) return;
+  if (target.matches('a')) event.preventDefault();
+  if (target.dataset.mode) return switchMode(target.dataset.mode);
+  if (target.dataset.chapter !== undefined) return switchChapter(target.dataset.chapter);
+  if (target.dataset.bookmark) {
+    const id = target.dataset.bookmark;
+    if (state.bookmarks[id]) { delete state.bookmarks[id]; toast('已取消特别注意。当前练习中的题目仍会保留。'); }
+    else { state.bookmarks[id] = new Date().toISOString(); toast('已加入特别注意'); }
+    save(); render(); document.querySelector(`[data-bookmark="${id}"]`)?.focus({ preventScroll: true }); return;
+  }
+  if (target.dataset.jump) {
+    const id = target.dataset.jump;
+    if (!document.getElementById(`question-${id}`)) { ui.resultFilter = 'all'; render(); }
+    document.getElementById(`question-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return;
+  }
+  if (target.dataset.historyId) {
+    ui.historyId = target.dataset.historyId; ui.view = 'history-detail'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0); return;
+  }
+  switch (target.dataset.action) {
+    case 'toggle-sidebar':
+      // 宽度变化时关闭原生滚动锚定，保持用户正在查看的目录位置。
+      var chapterList = document.querySelector('.chapters');
+      var previousScrollTop = chapterList.scrollTop;
+      ui.sidebarCollapsed = !ui.sidebarCollapsed;
+      try { localStorage.setItem('xisi-sidebar-collapsed', String(ui.sidebarCollapsed)); } catch { /* 不影响答题保存 */ }
+      // 保留现有节点，让宽度、间距和文字在同一次过渡中变化。
+      document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
+      target.setAttribute('aria-expanded', String(!ui.sidebarCollapsed));
+      target.setAttribute('aria-label', `${ui.sidebarCollapsed ? '展开' : '收起'}左侧目录`);
+      target.title = ui.sidebarCollapsed ? '展开目录' : '收起为快捷目录';
+      target.innerHTML = icon(ui.sidebarCollapsed ? 'expand' : 'collapse');
+      chapterList.scrollTop = previousScrollTop;
+      target.focus({ preventScroll: true }); break;
+    case 'home': ui.chapter = 0; switchMode('all'); break;
+    case 'go-all': switchMode('all'); break;
+    case 'history': ui.view = 'history'; render(); window.scrollTo(0, 0); break;
+    case 'only-wrong': ui.resultFilter = 'wrong'; render(); document.querySelector('.question-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); break;
+    case 'show-all': ui.resultFilter = 'all'; render(); break;
+    case 'restart': {
+      const session = ensureSession();
+      const hasDraft = !session.submittedAttemptId && Object.values(session.answers).some(a => a.length);
+      if (hasDraft && !await ask('重新开始这次练习？', '这次尚未提交的选择会清空。已提交结果、错题和特别注意标记都会保留。')) return;
+      ensureSession(true); ui.resultFilter = 'all'; render(); window.scrollTo(0, 0); toast('已按最新题目列表开始练习'); break;
+    }
+    case 'submit': {
+      const { session, questions } = context();
+      if (session.submittedAttemptId || !questions.length) return;
+      const unanswered = questions.filter(q => !session.answers[q.id]?.length).length;
+      if (unanswered && !await ask(`还有 ${unanswered} 题没有作答`, '确认提交后，未作答题目会计为错题，并自动加入特别注意。你也可以返回继续做题。')) return;
+      const before = Object.keys(state.bookmarks).length;
+      const attempt = submitSession(state, bank, session);
+      save(); ui.resultFilter = 'all'; render(); document.querySelector('#result-summary')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const added = Object.keys(state.bookmarks).length - before;
+      toast(`提交成功，答对 ${attempt.results.filter(r => r.correct).length} / ${questions.length} 题${added ? `；${added} 道错题已加入特别注意` : ''}`); break;
+    }
+  }
+});
+
+async function init() {
+  try {
+    const response = await fetch('../题库/全部题目.json');
+    if (!response.ok) throw new Error('题库文件未找到');
+    bank = await response.json(); byId = new Map(bank.questions.map(q => [q.id, q]));
+    if (byId.size !== 207 || bank.chapters.length !== 18) throw new Error('题库数量不正确');
+    state = newState();
+    try { ui.sidebarCollapsed = localStorage.getItem('xisi-sidebar-collapsed') === 'true'; } catch { /* 使用默认布局 */ }
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) state = validateState(JSON.parse(raw), bank);
+    } catch {
+      blockedStorage = true; storageError = '无法读取已有本地记录，当前仅临时使用。原有记录已保留，请勿清除浏览器数据。';
+    }
+    render();
+    window.addEventListener('storage', event => {
+      if (event.key !== STORAGE_KEY) return;
+      try {
+        state = event.newValue ? validateState(JSON.parse(event.newValue), bank) : newState();
+        if (ui.view === 'history-detail' && !state.attempts.some(a => a.id === ui.historyId)) ui.view = 'history';
+        render(); toast('已同步另一个标签页的复习记录');
+      } catch { toast('另一个标签页的记录无法同步，请先保持本页打开'); }
+    });
+  } catch (error) {
+    app.innerHTML = `<div class="load-error"><span class="brand-icon">习</span><h1>暂时没有打开题库</h1><p>${location.protocol === 'file:' ? '请运行“启动网页.py”，再通过本地地址打开页面。' : esc(error.message)}</p><p>本地地址：<a href="http://127.0.0.1:8765/">http://127.0.0.1:8765/</a></p><button class="button primary" onclick="location.reload()">重新加载</button></div>`;
+  }
+}
+init();
