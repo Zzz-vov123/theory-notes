@@ -1,4 +1,5 @@
 import { STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, validateState } from './core.mjs';
+import { encodeRecords, decodeRecords, summarizeRecords } from './migration.mjs';
 
 const app = document.querySelector('#app');
 const icons = {
@@ -20,6 +21,8 @@ const chapterLabel = n => n === 0 ? '导论' : `第${n}章`;
 const dateLabel = value => new Date(value).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
 const ui = { mode: 'all', chapter: 0, view: 'practice', includeResolved: false, historyId: null, resultFilter: 'all', sidebarCollapsed: false };
 let bank, state, byId, storageError = '', blockedStorage = false, toastTimer;
+let pendingImport = null, exportGeneration = 0;
+const migrationDialog = document.querySelector('#migration-dialog');
 
 function toast(message) {
   const el = document.querySelector('#toast');
@@ -118,6 +121,18 @@ function emptyState() {
   const important = ui.mode === 'important';
   return `<div class="empty-state"><span class="empty-icon">${icon(important ? 'star' : 'check')}</span><h2>${important ? '这一章还没有特别注意的题' : '这一章暂时没有待巩固错题'}</h2><p>${important ? '做题时点击星标，或提交后做错的题，会进入这里。' : '做错的题会自动收集；再答对后，会标为已订正。'}</p><button class="button primary" data-action="go-all">去做本章题目 ${icon('arrow')}</button></div>`;
 }
+function questionNavigation(questions, session, attempt) {
+  return ['单选题', '多选题'].map(type => {
+    const group = questions.filter(q => q.type === type);
+    if (!group.length) return '';
+    return `<section class="nav-group" aria-label="${type}导航"><h4>${type}</h4><div class="number-grid">${group.map(q => {
+      const number = questions.indexOf(q) + 1;
+      const result = attempt?.results.find(r => r.questionId === q.id);
+      const status = result ? result.correct ? 'correct' : 'wrong' : session.answers[q.id]?.length ? 'answered' : '';
+      return `<button class="number-button ${status}" data-jump="${q.id}" aria-label="跳到第${number}题${result ? result.correct ? '，正确' : '，错误' : ''}">${number}${state.bookmarks[q.id] ? '<i></i>' : ''}</button>`;
+    }).join('')}</div></section>`;
+  }).join('');
+}
 function practice() {
   const { session, attempt, questions } = context();
   const c = bank.chapters.find(c => c.chapter_number === (attempt?.chapter ?? ui.chapter));
@@ -130,15 +145,11 @@ function practice() {
     <label class="mobile-chapter">选择章节<select id="mobile-chapter">${bank.chapters.map(c => `<option value="${c.chapter_number}" ${c.chapter_number === ui.chapter ? 'selected' : ''}>${c.chapter_number === 0 ? '导论' : `第${c.chapter_number}章 · ${esc(titleOf(c))}`}</option>`).join('')}</select></label>
     ${attempt ? resultSummary(attempt) : ''}
     ${ui.resultFilter === 'wrong' && attempt ? '<div class="filter-note">只显示本次错题 <button class="text-button" data-action="show-all">显示全部题目</button></div>' : ''}
-    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt)).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div><div class="number-grid">${questions.map((q, i) => {
-      const result = attempt?.results.find(r => r.questionId === q.id);
-      const status = result ? result.correct ? 'correct' : 'wrong' : session.answers[q.id]?.length ? 'answered' : '';
-      return `<button class="number-button ${status}" data-jump="${q.id}" aria-label="跳到第${i + 1}题${result ? result.correct ? '，正确' : '，错误' : ''}">${i + 1}${state.bookmarks[q.id] ? '<i></i>' : ''}</button>`;
-    }).join('')}</div><div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
+    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt)).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div>${questionNavigation(questions, session, attempt)}<div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
     ${questions.length ? `<footer class="submit-bar"><div>${attempt ? `${icon('check')}<span>本次结果已保存${historical ? '' : '，可以回看每一道题'}</span>` : `<span class="submit-count"><b>${answered}</b> / ${questions.length}</span><span>已作答<span class="draft-caption"> · 选择已自动保存</span></span>`}</div>${attempt ? historical ? '<button class="button primary" data-action="history">返回记录</button>' : `<button class="button primary" data-action="restart">重新练习 ${icon('restart')}</button>` : `<button class="button primary" data-action="submit">${mode === 'all' ? '提交本章' : '提交本次练习'} ${icon('arrow')}</button>`}</footer>` : ''}`;
 }
 function history() {
-  return `<section class="chapter-heading"><div><div class="eyebrow">练习结果</div><h1>复习记录</h1><p>每次提交单独保存。重新练习不会覆盖过去的结果。</p></div></section>
+  return `<section class="chapter-heading"><div><div class="eyebrow">练习结果</div><h1>复习记录</h1><p>每次提交单独保存。重新练习不会覆盖过去的结果。</p></div><button class="text-button" data-action="migration">记录迁移</button></section>
     <div class="history-section-title"><h2>最近提交</h2><span>${state.attempts.length} 次练习</span></div>
     ${state.attempts.length ? `<div class="attempt-list">${[...state.attempts].reverse().map(a => {
       const correct = a.results.filter(r => r.correct).length;
@@ -151,7 +162,7 @@ function render(restoreFocus = false) {
   const active = restoreFocus ? document.activeElement?.id : null;
   const chapterScroll = document.querySelector('.chapters')?.scrollTop ?? 0;
   document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
-  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
+  app.innerHTML = `${sidebar()}<main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题 <span>·</span> <button class="migration-entry" data-action="migration">记录迁移</button></div></div></main>`;
   document.querySelector('.chapters').scrollTop = chapterScroll;
   if (active) document.getElementById(active)?.focus({ preventScroll: true });
 }
@@ -200,6 +211,7 @@ app.addEventListener('click', async event => {
     ui.historyId = target.dataset.historyId; ui.view = 'history-detail'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0); return;
   }
   switch (target.dataset.action) {
+    case 'migration': openMigration(); break;
     case 'toggle-sidebar':
       // 宽度变化时关闭原生滚动锚定，保持用户正在查看的目录位置。
       var chapterList = document.querySelector('.chapters');
@@ -236,6 +248,85 @@ app.addEventListener('click', async event => {
       const added = Object.keys(state.bookmarks).length - before;
       toast(`提交成功，答对 ${attempt.results.filter(r => r.correct).length} / ${questions.length} 题${added ? `；${added} 道错题已加入特别注意` : ''}`); break;
     }
+  }
+});
+
+function migrationError(message = '') {
+  const el = document.querySelector('#migration-error');
+  el.textContent = message; el.hidden = !message;
+}
+async function migrationTab(tab) {
+  migrationError();
+  for (const name of ['export', 'import']) {
+    document.querySelector(`#${name}-panel`).hidden = tab !== name;
+    const button = document.querySelector(`#${name}-tab`);
+    button.setAttribute('aria-selected', String(tab === name));
+    button.tabIndex = tab === name ? 0 : -1;
+  }
+  if (tab !== 'export') return;
+  const generation = ++exportGeneration;
+  const text = document.querySelector('#export-code'), copy = migrationDialog.querySelector('[data-migrate="copy"]');
+  text.value = ''; copy.disabled = true; document.querySelector('#export-info').textContent = '';
+  try {
+    const code = await encodeRecords(state, bank);
+    if (generation !== exportGeneration || !migrationDialog.open) return;
+    text.value = code; copy.disabled = false;
+    const counts = summarizeRecords(state);
+    document.querySelector('#export-info').textContent = `${counts.important} 道特别注意 · ${counts.pending} 道待巩固错题 · ${counts.attempts} 次提交 · ${code.length.toLocaleString()} 字符`;
+  } catch (error) { if (generation === exportGeneration) migrationError(error.message); }
+}
+function openMigration() {
+  pendingImport = null;
+  document.querySelector('#import-code').value = '';
+  document.querySelector('#import-summary').hidden = true;
+  migrationDialog.querySelector('[data-migrate="restore"]').hidden = true;
+  migrationDialog.showModal(); migrationTab('export');
+}
+migrationDialog.addEventListener('close', () => { pendingImport = null; exportGeneration++; });
+document.querySelector('#import-code').addEventListener('input', () => {
+  pendingImport = null; document.querySelector('#import-summary').hidden = true;
+  migrationDialog.querySelector('[data-migrate="restore"]').hidden = true; migrationError();
+});
+migrationDialog.querySelector('[role="tablist"]').addEventListener('keydown', event => {
+  if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+  event.preventDefault();
+  const tab = event.key === 'Home' ? 'export' : event.key === 'End' ? 'import' : event.target.id === 'export-tab' ? 'import' : 'export';
+  migrationTab(tab); document.querySelector(`#${tab}-tab`).focus();
+});
+migrationDialog.addEventListener('click', async event => {
+  const button = event.target.closest('button[data-migrate]');
+  if (!button) return;
+  const action = button.dataset.migrate;
+  if (action === 'close') return migrationDialog.close();
+  if (action === 'export' || action === 'import') return migrationTab(action);
+  migrationError();
+  if (action === 'copy') {
+    const text = document.querySelector('#export-code');
+    try { await navigator.clipboard.writeText(text.value); toast('编码已复制，可在另一台设备粘贴导入'); }
+    catch { text.focus(); text.select(); migrationError('已选中编码，请使用复制快捷键或长按复制。'); }
+  } else if (action === 'inspect') {
+    button.disabled = true; pendingImport = null;
+    document.querySelector('#import-summary').hidden = true;
+    migrationDialog.querySelector('[data-migrate="restore"]').hidden = true;
+    const original = document.querySelector('#import-code').value;
+    try {
+      const restored = await decodeRecords(original, bank);
+      if (document.querySelector('#import-code').value !== original || !migrationDialog.open) return;
+      pendingImport = restored;
+      const counts = summarizeRecords(restored), summary = document.querySelector('#import-summary');
+      summary.textContent = `编码有效：完成 ${counts.chapters} 章，特别注意 ${counts.important} 题，待巩固错题 ${counts.pending} 题，提交记录 ${counts.attempts} 次。确认后将替换本机当前记录。`;
+      summary.hidden = false; migrationDialog.querySelector('[data-migrate="restore"]').hidden = false;
+    } catch (error) { migrationError(error.message); }
+    finally { button.disabled = false; }
+  } else if (action === 'restore' && pendingImport) {
+    const previous = state, wasBlocked = blockedStorage;
+    state = pendingImport; blockedStorage = false; save();
+    if (storageError) {
+      state = previous; blockedStorage = wasBlocked;
+      migrationError('本机存储暂时不可用，未替换原有记录。请检查浏览器设置或存储空间后重试。'); return;
+    }
+    ui.mode = 'all'; ui.chapter = 0; ui.view = 'practice'; ui.resultFilter = 'all'; ui.includeResolved = false;
+    migrationDialog.close(); render(); window.scrollTo(0, 0); toast('记录已导入并保存在当前浏览器');
   }
 });
 

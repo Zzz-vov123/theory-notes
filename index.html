@@ -12,6 +12,13 @@
   <div id="app"><div class="loading">正在加载题库…</div></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <dialog id="confirm-dialog"><form method="dialog"><div class="dialog-icon">?</div><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-actions"><button value="cancel" class="button secondary">再想一下</button><button value="confirm" class="button primary">确认</button></div></form></dialog>
+  <dialog id="migration-dialog" aria-labelledby="migration-title">
+    <div class="migration-heading"><h2 id="migration-title">记录迁移</h2><button class="dialog-close" data-migrate="close" aria-label="关闭记录迁移">×</button></div>
+    <div class="migration-tabs" role="tablist" aria-label="迁移方式"><button role="tab" id="export-tab" aria-selected="true" aria-controls="export-panel" data-migrate="export">导出编码</button><button role="tab" id="import-tab" aria-selected="false" aria-controls="import-panel" data-migrate="import">导入编码</button></div>
+    <section id="export-panel" role="tabpanel" aria-labelledby="export-tab"><p>复制编码，在另一台设备粘贴导入。包含错题、特别注意、答题草稿和历史提交。</p><label class="sr-only" for="export-code">导出的记录编码</label><textarea id="export-code" readonly spellcheck="false" placeholder="正在生成编码…"></textarea><small id="export-info"></small><div class="dialog-actions"><button class="button primary" data-migrate="copy" disabled>复制编码</button></div></section>
+    <section id="import-panel" role="tabpanel" aria-labelledby="import-tab" hidden><p>粘贴另一台设备导出的完整编码。确认导入会替换本机记录，不会自动合并。</p><label class="sr-only" for="import-code">粘贴记录编码</label><textarea id="import-code" spellcheck="false" placeholder="在这里粘贴 TN1 开头的编码"></textarea><div id="import-summary" class="migration-summary" hidden></div><div class="dialog-actions"><button class="button secondary" data-migrate="inspect">检查编码</button><button class="button primary" data-migrate="restore" hidden>确认替换并导入</button></div></section>
+    <p id="migration-error" class="migration-error" role="alert" hidden></p>
+  </dialog>
   <script type="module" src="./web/app.mjs"></script>
 </body>
 </html>
