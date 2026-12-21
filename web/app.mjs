@@ -1,5 +1,5 @@
 const releaseQuery = new URL(import.meta.url).search;
-const [{ STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, validateState, rollbackSubmission }, { encodeRecords, decodeRecords, summarizeRecords }] = await Promise.all([import('./core.mjs' + releaseQuery), import('./migration.mjs' + releaseQuery)]);
+const [{ STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, questionAccuracy, validateState, rollbackSubmission }, { encodeRecords, decodeRecords, summarizeRecords }] = await Promise.all([import('./core.mjs' + releaseQuery), import('./migration.mjs' + releaseQuery)]);
 
 const app = document.querySelector('#app');
 const icons = {
@@ -14,12 +14,14 @@ const icons = {
   collapse: '<path d="m14 6-6 6 6 6"/>',
   expand: '<path d="m10 6 6 6-6 6"/>',
   transfer: '<path d="M7 4v16m-4-4 4 4 4-4M17 20V4m-4 4 4-4 4 4"/>',
+  accuracy: '<path d="M5 19v-4m5 4v-7m5 7V8m5 11V4"/>',
 };
 const icon = (name, cls = '') => `<svg class="icon ${cls}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name] ?? ''}</svg>`;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const titleOf = c => c.chapter_number === 0 ? '导论' : c.title.replace(/^第.+?章\s*/, '');
 const chapterLabel = n => n === 0 ? '导论' : `第${n}章`;
 const dateLabel = value => new Date(value).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+const accuracyFormat = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1 });
 const ui = { mode: 'all', chapter: 0, view: 'practice', includeResolved: false, historyId: null, resultFilter: 'all', sidebarCollapsed: false };
 let bank, state, byId, storageError = '', blockedStorage = false, toastTimer;
 let pendingImport = null, exportGeneration = 0;
@@ -99,14 +101,19 @@ function stats() {
 function heading() {
   return `<header class="topbar"><div class="breadcrumb">习思复习 <span>/</span> ${ui.view.startsWith('history') ? '复习记录' : MODES[ui.mode]}</div><span class="save-status ${storageError ? 'error' : ''}"><span class="status-dot"></span>${storageError ? '保存遇到问题' : '本地自动保存'}</span></header>${storageError ? `<div class="storage-warning" role="alert">${esc(storageError)}</div>` : ''}`;
 }
-function questionCard(q, index, session, attempt) {
+function accuracyBadge({ correct = 0, total = 0 } = {}) {
+  const rate = total ? accuracyFormat.format(correct / total) : '—';
+  const label = total ? `历史正确率 ${rate}，答对 ${correct} 次，共作答 ${total} 次` : '暂无已提交的作答，答对 0 次，共作答 0 次';
+  return `<span class="question-accuracy" title="${label}">${icon('accuracy')}<span aria-hidden="true"><strong>${rate}</strong><span class="accuracy-count">${correct}/${total}</span></span><span class="sr-only">${label}</span></span>`;
+}
+function questionCard(q, index, session, attempt, accuracy) {
   const result = attempt?.results.find(r => r.questionId === q.id);
   const selected = result?.selected ?? session?.answers[q.id] ?? [];
   const marked = Boolean(state.bookmarks[q.id]);
   const kind = q.type === '单选题' ? 'radio' : 'checkbox';
   const removed = ui.mode === 'important' && !marked;
   return `<article class="question-card ${result ? (result.correct ? 'is-correct' : 'is-wrong') : ''}" id="question-${q.id}">
-    <div class="question-top"><div><span class="question-index">${String(index + 1).padStart(2, '0')}</span><span class="type-tag">${esc(q.type)}</span>${index + 1 !== q.number ? `<span class="original-number">原题 ${q.number}</span>` : ''}${result ? `<span class="result-tag ${result.correct ? 'correct' : 'wrong'}">${result.correct ? '回答正确' : selected.length ? '回答错误' : '未作答'}</span>` : ''}</div><button class="bookmark ${marked ? 'marked' : ''}" aria-pressed="${marked}" aria-label="${marked ? '取消' : '添加'}特别注意，第${q.number}题" data-bookmark="${q.id}">${icon('star')}<span>${marked ? '特别注意' : removed ? '已取消标记' : '标记注意'}</span></button></div>
+    <div class="question-top"><div><span class="question-index">${String(index + 1).padStart(2, '0')}</span><span class="type-tag">${esc(q.type)}</span>${index + 1 !== q.number ? `<span class="original-number">原题 ${q.number}</span>` : ''}${result ? `<span class="result-tag ${result.correct ? 'correct' : 'wrong'}">${result.correct ? '回答正确' : selected.length ? '回答错误' : '未作答'}</span>` : ''}${accuracyBadge(accuracy)}</div><button class="bookmark ${marked ? 'marked' : ''}" aria-pressed="${marked}" aria-label="${marked ? '取消' : '添加'}特别注意，第${q.number}题" data-bookmark="${q.id}">${icon('star')}<span>${marked ? '特别注意' : removed ? '已取消标记' : '标记注意'}</span></button></div>
     <h3>${esc(q.stem).replace(/\n/g, '<br>')}</h3>
     <fieldset class="options"><legend class="sr-only">第${q.number}题选项，${esc(q.type)}</legend>${q.options.map(o => {
       const checked = selected.includes(o.label);
@@ -139,6 +146,7 @@ function questionNavigation(questions, session, attempt) {
 }
 function practice() {
   const { session, attempt, questions } = context();
+  const accuracy = questionAccuracy(state);
   const c = bank.chapters.find(c => c.chapter_number === (attempt?.chapter ?? ui.chapter));
   const mode = attempt?.mode ?? ui.mode;
   const answered = attempt ? questions.length : questions.filter(q => session.answers[q.id]?.length).length;
@@ -149,7 +157,7 @@ function practice() {
     <label class="mobile-chapter">选择章节<select id="mobile-chapter">${bank.chapters.map(c => `<option value="${c.chapter_number}" ${c.chapter_number === ui.chapter ? 'selected' : ''}>${c.chapter_number === 0 ? '导论' : `第${c.chapter_number}章 · ${esc(titleOf(c))}`}</option>`).join('')}</select></label>
     ${attempt ? resultSummary(attempt) : ''}
     ${ui.resultFilter === 'wrong' && attempt ? '<div class="filter-note">只显示本次错题 <button class="text-button" data-action="show-all">显示全部题目</button></div>' : ''}
-    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt)).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div>${questionNavigation(questions, session, attempt)}<div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
+    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt, accuracy.get(q.id))).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div>${questionNavigation(questions, session, attempt)}<div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
     ${questions.length ? `<footer class="submit-bar"><div>${attempt ? `${icon('check')}<span>本次结果已保存${historical ? '' : '，可以回看每一道题'}</span>` : `<span class="submit-count"><b>${answered}</b> / ${questions.length}</span><span>已作答<span class="draft-caption"> · 选择已自动保存</span></span>`}</div>${attempt ? historical ? '<button class="button primary" data-action="history">返回记录</button>' : `<button class="button primary" data-action="restart">重新练习 ${icon('restart')}</button>` : `<button class="button primary" data-action="submit">${mode === 'all' ? '提交本章' : '提交本次练习'} ${icon('arrow')}</button>`}</footer>` : ''}`;
 }
 function history() {

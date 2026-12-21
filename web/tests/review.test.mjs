@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { newState, questionPool, grade, submitSession, chapterResults, validateState } from '../core.mjs';
+import { newState, questionPool, grade, submitSession, chapterResults, questionAccuracy, rollbackSubmission, validateState } from '../core.mjs';
+import { encodeRecords, decodeRecords } from '../migration.mjs';
 
 const bank = JSON.parse(await readFile(new URL('../../题库/全部题目.json', import.meta.url), 'utf8'));
 const now = '2026-12-11T12:00:00.000Z';
@@ -83,4 +84,23 @@ test('无法把未知题号或无效选项当成有效本地记录恢复', () =>
   assert.throws(() => validateState(state, bank));
   state.drafts = {}; state.bookmarks.unknown = now;
   assert.throws(() => validateState(state, bank));
+});
+
+test('单题正确率汇总各模式的已提交作答，导入与回退后按当前历史统计', async () => {
+  const state = newState();
+  const [question, skipped] = bank.questions;
+  const id = question.id;
+  const wrong = [question.options.find(o => !question.correct_answer.includes(o.label)).label];
+  const initial = session(state, 'all', 0, { [id]: wrong });
+  assert.equal(questionAccuracy(state).size, 0);
+  submitSession(state, bank, initial, now);
+  submitSession(state, bank, session(state, 'important', 0, { [id]: wrong }, [id]), later);
+  submitSession(state, bank, session(state, 'wrong', 0, { [id]: question.correct_answer }, [id]), later);
+  assert.deepEqual(questionAccuracy(state).get(id), { correct: 1, total: 3 });
+  assert.equal(questionAccuracy(state).has(skipped.id), false);
+
+  const imported = await decodeRecords(await encodeRecords(state, bank), bank);
+  assert.deepEqual(questionAccuracy(imported), questionAccuracy(state));
+  const { state: restored } = rollbackSubmission(imported, bank, imported.attempts.at(-1).id);
+  assert.deepEqual(questionAccuracy(restored).get(id), { correct: 0, total: 2 });
 });

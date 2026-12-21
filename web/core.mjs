@@ -63,6 +63,23 @@ export function chapterResults(state) {
   return result;
 }
 
+export function questionAccuracy(state) {
+  const byQuestion = new Map();
+  for (const attempt of state.attempts) {
+    for (const result of attempt.results) {
+      if (!result.selected.length) continue;
+      let counts = byQuestion.get(result.questionId);
+      if (!counts) {
+        counts = { correct: 0, total: 0 };
+        byQuestion.set(result.questionId, counts);
+      }
+      counts.total++;
+      if (result.correct) counts.correct++;
+    }
+  }
+  return byQuestion;
+}
+
 function draftFromAttempt(attempt, key, submitted = true) {
   return { mode: attempt.mode, chapter: attempt.chapter, includeResolved: key.endsWith(':all'), updatedAt: attempt.at,
     questionIds: attempt.results.map(r => r.questionId), answers: Object.fromEntries(attempt.results.filter(r => r.selected.length).map(r => [r.questionId, [...r.selected]])), submittedAttemptId: submitted ? attempt.id : null };
