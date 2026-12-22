@@ -1,5 +1,5 @@
 const releaseQuery = new URL(import.meta.url).search;
-const [{ STORAGE_KEY, MODES, newState, questionPool, submitSession, chapterResults, questionAccuracy, validateState, rollbackSubmission }, { encodeRecords, decodeRecords, summarizeRecords }] = await Promise.all([import('./core.mjs' + releaseQuery), import('./migration.mjs' + releaseQuery)]);
+const [{ STORAGE_KEY, MODES, WEAK_LIMITS, newState, questionPool, weakQuestionPool, sessionKey, submitSession, chapterResults, questionAccuracy, validateState, rollbackSubmission }, { encodeRecords, decodeRecords, summarizeRecords }] = await Promise.all([import('./core.mjs' + releaseQuery), import('./migration.mjs' + releaseQuery)]);
 
 const app = document.querySelector('#app');
 const icons = {
@@ -20,9 +20,12 @@ const icon = (name, cls = '') => `<svg class="icon ${cls}" aria-hidden="true" vi
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const titleOf = c => c.chapter_number === 0 ? '导论' : c.title.replace(/^第.+?章\s*/, '');
 const chapterLabel = n => n === 0 ? '导论' : `第${n}章`;
+const modeIcon = { all: 'book', important: 'star', wrong: 'wrong', weak: 'accuracy' };
+const scopeLabel = practice => practice.mode === 'weak' ? `Top ${practice.limit}` : chapterLabel(practice.chapter);
 const dateLabel = value => new Date(value).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
 const accuracyFormat = new Intl.NumberFormat('zh-CN', { style: 'percent', maximumFractionDigits: 1 });
-const ui = { mode: 'all', chapter: 0, view: 'practice', includeResolved: false, historyId: null, resultFilter: 'all', sidebarCollapsed: false };
+const WEAK_VIEW_KEY = 'xisi-weak-practice';
+const ui = { mode: 'all', chapter: 0, limit: WEAK_LIMITS[0], view: 'practice', includeResolved: false, historyId: null, resultFilter: 'all', sidebarCollapsed: false };
 let bank, state, byId, storageError = '', blockedStorage = false, toastTimer;
 let pendingImport = null, exportGeneration = 0;
 const migrationDialog = document.querySelector('#migration-dialog');
@@ -49,13 +52,15 @@ async function ask(title, description) {
     dialog.showModal();
   });
 }
-function key() { return `${ui.mode}:${ui.chapter}:${ui.includeResolved ? 'all' : 'pending'}`; }
 function ensureSession(force = false) {
-  const k = key();
-  const pool = questionPool(bank, state, ui.mode, ui.chapter, ui.includeResolved);
+  const k = sessionKey(ui);
   const prev = state.drafts[k];
+  const weak = ui.mode === 'weak';
+  if (weak && prev && !force) return prev;
+  const pool = weak ? weakQuestionPool(bank, state, ui.limit) : questionPool(bank, state, ui.mode, ui.chapter, ui.includeResolved);
   if (force || !prev || (!prev.questionIds.length && pool.length)) {
-    state.drafts[k] = { mode: ui.mode, chapter: ui.chapter, includeResolved: ui.includeResolved, questionIds: pool.map(q => q.id), answers: {}, updatedAt: new Date().toISOString(), submittedAttemptId: null };
+    const scope = weak ? { chapter: null, limit: ui.limit } : { chapter: ui.chapter };
+    state.drafts[k] = { mode: ui.mode, ...scope, includeResolved: ui.includeResolved, questionIds: pool.map(q => q.id), answers: {}, updatedAt: new Date().toISOString(), submittedAttemptId: null };
     save();
   }
   return state.drafts[k];
@@ -72,18 +77,19 @@ function pendingCount() { return Object.values(state.mistakes).filter(m => !m.re
 
 function sidebar() {
   const progress = chapterResults(state);
-  const modeCounts = { all: bank.question_count, important: Object.keys(state.bookmarks).length, wrong: pendingCount() };
+  const modeCounts = { all: bank.question_count, important: Object.keys(state.bookmarks).length, wrong: pendingCount(), weak: bank.question_count };
+  const chapterMode = ui.mode === 'weak' ? 'all' : ui.mode;
   return `<aside class="sidebar" id="chapter-sidebar">
     <button class="sidebar-toggle" data-action="toggle-sidebar" aria-controls="chapter-sidebar" aria-expanded="${!ui.sidebarCollapsed}" aria-label="${ui.sidebarCollapsed ? '展开' : '收起'}左侧目录" title="${ui.sidebarCollapsed ? '展开目录' : '收起为快捷目录'}">${icon(ui.sidebarCollapsed ? 'expand' : 'collapse')}</button>
     <a class="brand" href="#" data-action="home"><span class="brand-icon">习</span><span><strong>习思复习</strong><small>课程题库 · 207 题</small></span></a>
     <div class="nav-label">我的复习</div>
-    <nav class="mode-nav" aria-label="复习入口">${Object.entries(MODES).map(([mode, title]) => `<button class="mode-button ${ui.mode === mode && ui.view === 'practice' ? 'active' : ''}" data-mode="${mode}" aria-label="${title} ${modeCounts[mode]}" title="${title} · ${modeCounts[mode]}题">${icon(mode === 'all' ? 'book' : mode === 'important' ? 'star' : 'wrong')}<span>${title}</span><b>${modeCounts[mode]}</b></button>`).join('')}</nav>
-    <div class="chapter-list-head"><span>${ui.view.startsWith('history') ? '全部章节' : ui.mode === 'all' ? '章节目录' : ui.mode === 'important' ? '标记所在章节' : '错题所在章节'}</span><span>18 单元</span></div>
+    <nav class="mode-nav" aria-label="复习入口">${Object.entries(MODES).map(([mode, title]) => `<button class="mode-button ${ui.mode === mode && ui.view === 'practice' ? 'active' : ''}" data-mode="${mode}" aria-label="${title} ${modeCounts[mode]}" title="${title} · ${modeCounts[mode]}题">${icon(modeIcon[mode])}<span>${title}</span><b>${modeCounts[mode]}</b></button>`).join('')}</nav>
+    <div class="chapter-list-head"><span>${ui.view.startsWith('history') ? '全部章节' : chapterMode === 'all' ? '章节目录' : chapterMode === 'important' ? '标记所在章节' : '错题所在章节'}</span><span>18 单元</span></div>
     <nav class="chapters" aria-label="章节目录">${bank.chapters.map(c => {
-      const count = questionPool(bank, state, ui.mode, c.chapter_number, ui.includeResolved).length;
+      const count = questionPool(bank, state, chapterMode, c.chapter_number, ui.includeResolved).length;
       const done = progress.has(c.chapter_number);
-      const active = ui.view === 'practice' && ui.chapter === c.chapter_number;
-      return `<button class="chapter-button ${active ? 'selected' : ''} ${!count && ui.mode !== 'all' ? 'muted' : ''}" data-chapter="${c.chapter_number}" aria-label="${esc(c.title)}，${count}题${done && ui.mode === 'all' ? '，已完成' : ''}" title="${esc(c.title)} · ${count}题${done && ui.mode === 'all' ? ' · 已完成' : ''}"><span class="chapter-number ${done && ui.mode === 'all' ? 'done' : ''}">${String(c.chapter_number).padStart(2, '0')}</span><span class="chapter-name">${esc(titleOf(c))}</span><small>${count}</small></button>`;
+      const active = ui.view === 'practice' && ui.mode !== 'weak' && ui.chapter === c.chapter_number;
+      return `<button class="chapter-button ${active ? 'selected' : ''} ${!count && chapterMode !== 'all' ? 'muted' : ''}" data-chapter="${c.chapter_number}" aria-label="${esc(c.title)}，${count}题${done && chapterMode === 'all' ? '，已完成' : ''}" title="${esc(c.title)} · ${count}题${done && chapterMode === 'all' ? ' · 已完成' : ''}"><span class="chapter-number ${done && chapterMode === 'all' ? 'done' : ''}">${String(c.chapter_number).padStart(2, '0')}</span><span class="chapter-name">${esc(titleOf(c))}</span><small>${count}</small></button>`;
     }).join('')}</nav>
     <button class="history-nav ${ui.view.startsWith('history') ? 'active' : ''}" data-action="history" aria-label="复习记录 ${state.attempts.length}" title="复习记录 · ${state.attempts.length}次">${icon('history')}<span>复习记录</span><span class="history-count">${state.attempts.length}</span></button>
     <button class="transfer-nav" data-action="migration" aria-label="记录迁移" title="记录迁移">${icon('transfer')}<span>记录迁移</span></button>
@@ -106,14 +112,14 @@ function accuracyBadge({ correct = 0, total = 0 } = {}) {
   const label = total ? `历史正确率 ${rate}，答对 ${correct} 次，共作答 ${total} 次` : '暂无已提交的作答，答对 0 次，共作答 0 次';
   return `<span class="question-accuracy" title="${label}">${icon('accuracy')}<span aria-hidden="true"><strong>${rate}</strong><span class="accuracy-count">${correct}/${total}</span></span><span class="sr-only">${label}</span></span>`;
 }
-function questionCard(q, index, session, attempt, accuracy) {
+function questionCard(q, index, session, attempt, accuracy, weak) {
   const result = attempt?.results.find(r => r.questionId === q.id);
   const selected = result?.selected ?? session?.answers[q.id] ?? [];
   const marked = Boolean(state.bookmarks[q.id]);
   const kind = q.type === '单选题' ? 'radio' : 'checkbox';
   const removed = ui.mode === 'important' && !marked;
   return `<article class="question-card ${result ? (result.correct ? 'is-correct' : 'is-wrong') : ''}" id="question-${q.id}">
-    <div class="question-top"><div><span class="question-index">${String(index + 1).padStart(2, '0')}</span><span class="type-tag">${esc(q.type)}</span>${index + 1 !== q.number ? `<span class="original-number">原题 ${q.number}</span>` : ''}${result ? `<span class="result-tag ${result.correct ? 'correct' : 'wrong'}">${result.correct ? '回答正确' : selected.length ? '回答错误' : '未作答'}</span>` : ''}${accuracyBadge(accuracy)}</div><button class="bookmark ${marked ? 'marked' : ''}" aria-pressed="${marked}" aria-label="${marked ? '取消' : '添加'}特别注意，第${q.number}题" data-bookmark="${q.id}">${icon('star')}<span>${marked ? '特别注意' : removed ? '已取消标记' : '标记注意'}</span></button></div>
+    <div class="question-top"><div><span class="question-index">${String(index + 1).padStart(2, '0')}</span><span class="type-tag">${esc(q.type)}</span>${weak ? `<span class="question-source">${chapterLabel(q.chapter_number)} · 第${q.number}题</span>` : index + 1 !== q.number ? `<span class="original-number">原题 ${q.number}</span>` : ''}${result ? `<span class="result-tag ${result.correct ? 'correct' : 'wrong'}">${result.correct ? '回答正确' : selected.length ? '回答错误' : '未作答'}</span>` : ''}${accuracyBadge(accuracy)}</div><button class="bookmark ${marked ? 'marked' : ''}" aria-pressed="${marked}" aria-label="${marked ? '取消' : '添加'}特别注意，第${q.number}题" data-bookmark="${q.id}">${icon('star')}<span>${marked ? '特别注意' : removed ? '已取消标记' : '标记注意'}</span></button></div>
     <h3>${esc(q.stem).replace(/\n/g, '<br>')}</h3>
     <fieldset class="options"><legend class="sr-only">第${q.number}题选项，${esc(q.type)}</legend>${q.options.map(o => {
       const checked = selected.includes(o.label);
@@ -132,32 +138,41 @@ function emptyState() {
   const important = ui.mode === 'important';
   return `<div class="empty-state"><span class="empty-icon">${icon(important ? 'star' : 'check')}</span><h2>${important ? '这一章还没有特别注意的题' : '这一章暂时没有待巩固错题'}</h2><p>${important ? '做题中或提交后点击星标，手动加入特别注意。' : '做错的题会自动收集；再答对后，会标为已订正。'}</p><button class="button primary" data-action="go-all">去做本章题目 ${icon('arrow')}</button></div>`;
 }
-function questionNavigation(questions, session, attempt) {
+function questionNavigation(questions, session, attempt, weak) {
+  const buttons = questions.map((q, index) => {
+    const number = index + 1;
+    const result = attempt?.results.find(r => r.questionId === q.id);
+    const status = result ? result.correct ? 'correct' : 'wrong' : session.answers[q.id]?.length ? 'answered' : '';
+    return `<button class="number-button ${status}" data-jump="${q.id}" aria-label="跳到第${number}题${result ? result.correct ? '，正确' : '，错误' : ''}">${number}${state.bookmarks[q.id] ? '<i></i>' : ''}</button>`;
+  });
+  if (weak) return `<div class="number-grid" role="group" aria-label="按本轮顺序跳题">${buttons.join('')}</div>`;
   return ['单选题', '多选题'].map(type => {
-    const group = questions.filter(q => q.type === type);
+    const group = buttons.filter((_, index) => questions[index].type === type);
     if (!group.length) return '';
-    return `<section class="nav-group" aria-label="${type}导航"><h4>${type}</h4><div class="number-grid">${group.map(q => {
-      const number = questions.indexOf(q) + 1;
-      const result = attempt?.results.find(r => r.questionId === q.id);
-      const status = result ? result.correct ? 'correct' : 'wrong' : session.answers[q.id]?.length ? 'answered' : '';
-      return `<button class="number-button ${status}" data-jump="${q.id}" aria-label="跳到第${number}题${result ? result.correct ? '，正确' : '，错误' : ''}">${number}${state.bookmarks[q.id] ? '<i></i>' : ''}</button>`;
-    }).join('')}</div></section>`;
+    return `<section class="nav-group" aria-label="${type}导航"><h4>${type}</h4><div class="number-grid">${group.join('')}</div></section>`;
   }).join('');
+}
+function weakLimitPicker() {
+  return `<div class="weak-limit-picker" role="group" aria-label="薄弱题数量">${WEAK_LIMITS.map(limit =>
+    `<button class="button compact" data-weak-limit="${limit}" aria-pressed="${ui.limit === limit}">Top ${limit}</button>`
+  ).join('')}</div>`;
 }
 function practice() {
   const { session, attempt, questions } = context();
   const accuracy = questionAccuracy(state);
-  const c = bank.chapters.find(c => c.chapter_number === (attempt?.chapter ?? ui.chapter));
-  const mode = attempt?.mode ?? ui.mode;
+  const record = attempt ?? session;
+  const { mode } = record;
+  const weak = mode === 'weak';
+  const c = bank.chapters.find(c => c.chapter_number === record.chapter);
   const answered = attempt ? questions.length : questions.filter(q => session.answers[q.id]?.length).length;
   const historical = ui.view === 'history-detail';
   const displayed = ui.resultFilter === 'wrong' && attempt ? questions.filter(q => !attempt.results.find(r => r.questionId === q.id).correct) : questions;
-  return `<section class="chapter-heading"><div><div class="eyebrow">${historical ? '历史提交' : MODES[mode]} <span>·</span> ${chapterLabel(c.chapter_number)}</div><h1>${esc(titleOf(c))}</h1><p>${mode === 'all' ? '完成本章后提交，核对答案并保存结果。' : mode === 'important' ? '取消特别注意标记后，重新开始时将移出题单。' : '答对后标为已订正；特别注意标记由你手动取消。'}</p></div></section>
-    <div class="practice-toolbar"><div class="toolbar-left"><span class="count-pill">${questions.length} 道题</span><span>${questions.filter(q => q.type === '单选题').length} 单选<span class="dot-sep">·</span>${questions.filter(q => q.type === '多选题').length} 多选</span></div><div class="toolbar-right">${ui.mode === 'wrong' && !historical ? `<label class="resolved-toggle"><input type="checkbox" id="include-resolved" ${ui.includeResolved ? 'checked' : ''}>包含已订正</label>` : ''}${historical ? '<button class="text-button" data-action="history">返回复习记录</button>' : questions.length || attempt ? `<button class="text-button" data-action="restart">${icon('restart')}${attempt ? '重新练习' : '重新开始'}</button>` : ''}</div></div>
-    <label class="mobile-chapter">选择章节<select id="mobile-chapter">${bank.chapters.map(c => `<option value="${c.chapter_number}" ${c.chapter_number === ui.chapter ? 'selected' : ''}>${c.chapter_number === 0 ? '导论' : `第${c.chapter_number}章 · ${esc(titleOf(c))}`}</option>`).join('')}</select></label>
+  return `<section class="chapter-heading"><div><div class="eyebrow">${historical ? '历史提交' : weak ? '跨章节练习' : MODES[mode]} <span>·</span> ${scopeLabel(record)}</div><h1>${esc(weak ? MODES.weak : titleOf(c))}</h1><p>${weak ? '按正确率从低到高选题，重新练习时更新题单。' : mode === 'all' ? '完成本章后提交，核对答案并保存结果。' : mode === 'important' ? '取消特别注意标记后，重新开始时将移出题单。' : '答对后标为已订正；特别注意标记由你手动取消。'}</p></div></section>
+    <div class="practice-toolbar"><div class="toolbar-left"><span class="count-pill">${questions.length} 道题</span><span>${questions.filter(q => q.type === '单选题').length} 单选<span class="dot-sep">·</span>${questions.filter(q => q.type === '多选题').length} 多选</span></div><div class="toolbar-right">${ui.mode === 'wrong' && !historical ? `<label class="resolved-toggle"><input type="checkbox" id="include-resolved" ${ui.includeResolved ? 'checked' : ''}>包含已订正</label>` : ''}${historical ? '<button class="text-button" data-action="history">返回复习记录</button>' : questions.length || attempt ? `<button class="text-button" data-action="restart">${icon('restart')}${attempt || weak ? '重新练习' : '重新开始'}</button>` : ''}</div></div>
+    ${weak ? (historical ? '' : weakLimitPicker()) : `<label class="mobile-chapter">选择章节<select id="mobile-chapter">${bank.chapters.map(c => `<option value="${c.chapter_number}" ${c.chapter_number === ui.chapter ? 'selected' : ''}>${c.chapter_number === 0 ? '导论' : `第${c.chapter_number}章 · ${esc(titleOf(c))}`}</option>`).join('')}</select></label>`}
     ${attempt ? resultSummary(attempt) : ''}
     ${ui.resultFilter === 'wrong' && attempt ? '<div class="filter-note">只显示本次错题 <button class="text-button" data-action="show-all">显示全部题目</button></div>' : ''}
-    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt, accuracy.get(q.id))).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map"><div class="map-heading">题目导航 <span>${questions.length}</span></div>${questionNavigation(questions, session, attempt)}<div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
+    ${!questions.length ? emptyState() : `<div class="practice-layout"><div class="question-list">${displayed.map(q => questionCard(q, questions.indexOf(q), session, attempt, accuracy.get(q.id), weak)).join('')}${!displayed.length ? '<div class="empty-state"><h2>这次没有错题</h2></div>' : ''}</div><aside class="question-map${weak ? ' weak-map' : ''}"><div class="map-heading">题目导航 <span>${questions.length}</span></div>${questionNavigation(questions, session, attempt, weak)}<div class="map-legend"><span><i class="${attempt ? 'correct' : 'answered'}"></i>${attempt ? '正确' : '已作答'}</span><span><i class="${attempt ? 'wrong' : 'marked'}"></i>${attempt ? '错误 / 未答' : '特别注意'}</span></div><div class="map-tip"><p>${attempt ? '错题已自动收集。<br>星标只由你手动取消。' : '提交后显示答案。<br>星标可随时添加或取消。'}</p></div></aside></div>`}
     ${questions.length ? `<footer class="submit-bar"><div>${attempt ? `${icon('check')}<span>本次结果已保存${historical ? '' : '，可以回看每一道题'}</span>` : `<span class="submit-count"><b>${answered}</b> / ${questions.length}</span><span>已作答<span class="draft-caption"> · 选择已自动保存</span></span>`}</div>${attempt ? historical ? '<button class="button primary" data-action="history">返回记录</button>' : `<button class="button primary" data-action="restart">重新练习 ${icon('restart')}</button>` : `<button class="button primary" data-action="submit">${mode === 'all' ? '提交本章' : '提交本次练习'} ${icon('arrow')}</button>`}</footer>` : ''}`;
 }
 function history() {
@@ -165,18 +180,25 @@ function history() {
     <div class="history-section-title"><h2>最近提交</h2><span>${state.attempts.length} 次练习</span></div>
     ${state.attempts.length ? `<div class="attempt-list">${[...state.attempts].reverse().map(a => {
       const correct = a.results.filter(r => r.correct).length;
-      const c = bank.chapters.find(c => c.chapter_number === a.chapter);
-      return `<div class="attempt-row"><button class="attempt-card" data-history-id="${esc(a.id)}"><span class="attempt-icon ${a.mode}">${icon(a.mode === 'all' ? 'book' : a.mode === 'important' ? 'star' : 'wrong')}</span><span class="attempt-info"><small>${MODES[a.mode]} · ${chapterLabel(a.chapter)}</small><strong>${esc(titleOf(c))}</strong><span>${dateLabel(a.at)} · ${a.results.length} 题</span></span><span class="attempt-score"><strong>${correct}<small> / ${a.results.length}</small></strong><span>答对题数</span></span>${icon('arrow')}</button><button class="attempt-delete" data-delete-attempt="${esc(a.id)}" aria-label="删除并回退${esc(chapterLabel(a.chapter))}${dateLabel(a.at)}的提交">删除并回退</button></div>`;
+      const title = a.mode === 'weak' ? '跨章节练习' : titleOf(bank.chapters.find(c => c.chapter_number === a.chapter));
+      return `<div class="attempt-row"><button class="attempt-card" data-history-id="${esc(a.id)}"><span class="attempt-icon ${a.mode}">${icon(modeIcon[a.mode])}</span><span class="attempt-info"><small>${MODES[a.mode]} · ${scopeLabel(a)}</small><strong>${esc(title)}</strong><span>${dateLabel(a.at)} · ${a.results.length} 题</span></span><span class="attempt-score"><strong>${correct}<small> / ${a.results.length}</small></strong><span>答对题数</span></span>${icon('arrow')}</button><button class="attempt-delete" data-delete-attempt="${esc(a.id)}" aria-label="删除并回退${esc(scopeLabel(a))}${dateLabel(a.at)}的提交">删除并回退</button></div>`;
     }).join('')}</div>` : '<div class="empty-state"><span class="empty-icon">'+icon('history')+'</span><h2>从第一章练习开始留下记录</h2><p>完成一章并提交后，这里会保存你的答题结果。</p><button class="button primary" data-action="go-all">开始复习 '+icon('arrow')+'</button></div>'}`;
 }
 
 function render(restoreFocus = false) {
   const active = restoreFocus ? document.activeElement?.id : null;
   const chapterScroll = document.querySelector('.chapters')?.scrollTop ?? 0;
+  const questionScroll = restoreFocus ? document.querySelector('.weak-map .number-grid')?.scrollTop : null;
+  try {
+    if (ui.mode === 'weak' && ui.view === 'practice') sessionStorage.setItem(WEAK_VIEW_KEY, String(ui.limit));
+    else sessionStorage.removeItem(WEAK_VIEW_KEY);
+  } catch { /* 题单仍保存于答题记录 */ }
   document.body.classList.toggle('sidebar-collapsed', ui.sidebarCollapsed);
   app.innerHTML = `${sidebar()}<button class="sidebar-backdrop" data-action="close-sidebar" aria-label="收起目录" tabindex="${mobileQuery.matches && !ui.sidebarCollapsed ? '0' : '-1'}" aria-hidden="${!mobileQuery.matches || ui.sidebarCollapsed}"></button><main class="main">${heading()}<div class="content">${stats()}${ui.view === 'history' ? history() : practice()}<div class="page-foot">习近平新时代中国特色社会主义思想概论 <span>·</span> 18 个单元 / 207 题</div></div></main>`;
   document.querySelector('.main').inert = mobileQuery.matches && !ui.sidebarCollapsed;
   document.querySelector('.chapters').scrollTop = chapterScroll;
+  const weakGrid = document.querySelector('.weak-map .number-grid');
+  if (weakGrid && questionScroll != null) weakGrid.scrollTop = questionScroll;
   if (active) document.getElementById(active)?.focus({ preventScroll: true });
 }
 function setSidebarCollapsed(collapsed) {
@@ -203,12 +225,13 @@ mobileQuery.addEventListener('change', () => {
 });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && mobileQuery.matches && !ui.sidebarCollapsed && !document.querySelector('dialog[open]')) setSidebarCollapsed(true); });
 function switchChapter(chapter) {
+  if (ui.mode === 'weak') ui.mode = 'all';
   ui.chapter = Number(chapter); ui.view = 'practice'; ui.resultFilter = 'all'; render(); window.scrollTo(0, 0);
 }
 function switchMode(mode) {
   ui.mode = mode; ui.view = 'practice'; ui.resultFilter = 'all'; ui.includeResolved = false;
   // 专项练习已经提交后再次进入，按最新标签生成题单；未提交草稿可继续。
-  if (mode !== 'all' && state.drafts[key()]?.submittedAttemptId) ensureSession(true);
+  if ((mode === 'important' || mode === 'wrong') && state.drafts[sessionKey(ui)]?.submittedAttemptId) ensureSession(true);
   render(); window.scrollTo(0, 0);
 }
 
@@ -232,6 +255,15 @@ app.addEventListener('click', async event => {
   if (target.matches('a')) event.preventDefault();
   if (target.dataset.mode) return switchMode(target.dataset.mode);
   if (target.dataset.chapter !== undefined) return switchChapter(target.dataset.chapter);
+  if (target.dataset.weakLimit !== undefined) {
+    const limit = Number(target.dataset.weakLimit);
+    if (ui.mode === 'weak' && ui.view === 'practice' && WEAK_LIMITS.includes(limit) && limit !== ui.limit) {
+      ui.limit = limit; ui.resultFilter = 'all';
+      render();
+      document.querySelector(`[data-weak-limit="${limit}"]`)?.focus({ preventScroll: true });
+    }
+    return;
+  }
   if (target.dataset.bookmark) {
     const id = target.dataset.bookmark;
     if (state.bookmarks[id]) { delete state.bookmarks[id]; toast('已取消特别注意。当前练习中的题目仍会保留。'); }
@@ -247,12 +279,14 @@ app.addEventListener('click', async event => {
     const index = state.attempts.findIndex(a => a.id === target.dataset.deleteAttempt);
     if (index < 0) return;
     const attempt = state.attempts[index], count = state.attempts.length - index;
-    const detail = `将删除这次${chapterLabel(attempt.chapter)}提交${count > 1 ? `及之后的${count - 1}次提交` : ''}，恢复提交前的答题进度和错题状态。${attempt.before ? '星标和未提交草稿也恢复到当时。' : '这条旧记录没有完整回退点，当前手动星标会保留。'}删除后无法自动恢复。`;
+    const detail = `将删除这次 ${scopeLabel(attempt)} 提交${count > 1 ? `及之后的${count - 1}次提交` : ''}，恢复提交前的答题进度和错题状态。${attempt.before ? '星标和未提交草稿也恢复到当时。' : '这条旧记录没有完整回退点，当前手动星标会保留。'}删除后无法自动恢复。`;
     if (!await ask('删除记录并回退？', detail)) return;
     const previous = state, result = rollbackSubmission(state, bank, attempt.id);
     state = result.state; save();
     if (storageError || blockedStorage) { state = previous; toast('回退未能保存，原记录仍保留'); return; }
-    ui.mode = attempt.mode; ui.chapter = attempt.chapter; ui.view = 'practice'; ui.resultFilter = 'all'; ui.historyId = null; ui.includeResolved = attempt.sessionKey?.endsWith(':all') ?? false;
+    ui.mode = attempt.mode; ui.view = 'practice'; ui.resultFilter = 'all'; ui.historyId = null; ui.includeResolved = attempt.sessionKey?.endsWith(':all') ?? false;
+    if (attempt.mode === 'weak') ui.limit = attempt.limit;
+    else ui.chapter = attempt.chapter;
     render(); window.scrollTo(0, 0); toast(`已删除${result.removed}次提交，并回到提交前`); return;
   }
   if (target.dataset.historyId) {
@@ -380,6 +414,12 @@ async function init() {
     } catch {
       blockedStorage = true; storageError = '无法读取已有本地记录，当前仅临时使用。原有记录已保留，请勿清除浏览器数据。';
     }
+    try {
+      const limit = Number(sessionStorage.getItem(WEAK_VIEW_KEY));
+      if (WEAK_LIMITS.includes(limit) && state.drafts[sessionKey({ mode: 'weak', limit })]) {
+        ui.mode = 'weak'; ui.limit = limit;
+      }
+    } catch { /* 仍可通过侧栏继续薄弱题练习 */ }
     render();
     window.addEventListener('storage', event => {
       if (event.key !== STORAGE_KEY) return;

@@ -277,3 +277,11 @@
 .question-accuracy>.icon{width:12px;height:12px}
 .question-accuracy strong{font-weight:600}
 .accuracy-count{margin-left:5px;padding-left:5px;border-left:1px solid var(--line);color:#6b6b6b}
+
+.weak-limit-picker{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}
+.weak-limit-picker .button{color:#555;background:#fff;border-color:var(--line);font-variant-numeric:tabular-nums}
+.weak-limit-picker .button:hover{border-color:var(--accent);color:var(--accent)}
+.weak-limit-picker .button[aria-pressed="true"]{color:var(--accent);border-color:var(--accent);background:var(--red-soft)}
+.question-source{font-size:10px;color:#666;white-space:nowrap}
+.weak-map .number-grid{display:grid;max-height:min(220px,40vh);overflow:auto;overscroll-behavior:contain;padding:2px;scrollbar-width:thin}
+@media(max-width:1100px){.weak-map .number-grid{grid-template-columns:repeat(auto-fill,minmax(28px,1fr))}}

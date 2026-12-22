@@ -1,7 +1,10 @@
-const { MODES, newState, uid, validateState, chapterResults } = await import('./core.mjs' + new URL(import.meta.url).search);
+const { MODES, WEAK_LIMITS, newState, uid, validateState, chapterResults, sessionKey } = await import('./core.mjs' + new URL(import.meta.url).search);
 
 const modes = Object.keys(MODES);
 const LIMIT = 8 * 1024 * 1024;
+// 保留原来的模式编号和记录结构。薄弱题模式在章节字段的位置保存 Top 档位。
+const packScope = record => record.mode === 'weak' ? record.limit : record.chapter;
+const unpackScope = (mode, value) => mode === 'weak' ? { chapter: null, limit: value } : { chapter: value };
 const invalid = () => { throw new Error('编码不完整或格式不正确，请重新复制完整编码。'); };
 function base64(bytes) {
   let text = '';
@@ -49,12 +52,12 @@ export async function encodeRecords(input, bank, { compress = true } = {}) {
   const index = new Map(bank.questions.map((q, i) => [q.id, i]));
   const attemptIndex = new Map(state.attempts.map((a, i) => [a.id, i]));
   const packBookmarks = bookmarks => Object.entries(bookmarks).map(([id, at]) => [index.get(id), Date.parse(at)]);
-  const packDrafts = drafts => Object.values(drafts).map(d => [modes.indexOf(d.mode), d.chapter, Number(d.includeResolved), Date.parse(d.updatedAt), d.questionIds.map(id => index.get(id)), d.questionIds.map(id => Object.hasOwn(d.answers, id) ? mask(d.answers[id]) : -1), d.submittedAttemptId ? attemptIndex.get(d.submittedAttemptId) : -1]);
+  const packDrafts = drafts => Object.values(drafts).map(d => [modes.indexOf(d.mode), packScope(d), Number(d.includeResolved), Date.parse(d.updatedAt), d.questionIds.map(id => index.get(id)), d.questionIds.map(id => Object.hasOwn(d.answers, id) ? mask(d.answers[id]) : -1), d.submittedAttemptId ? attemptIndex.get(d.submittedAttemptId) : -1]);
   // 题号和选项压成数字；错题状态由提交结果重建，不重复存储题干与答案。
   const packed = {
     k: fingerprint(bank),
     b: packBookmarks(state.bookmarks),
-    a: state.attempts.map(a => [modes.indexOf(a.mode), a.chapter, Date.parse(a.at), a.results.map(r => [index.get(r.questionId), mask(r.selected)])]),
+    a: state.attempts.map(a => [modes.indexOf(a.mode), packScope(a), Date.parse(a.at), a.results.map(r => [index.get(r.questionId), mask(r.selected)])]),
     d: packDrafts(state.drafts),
   };
   if (state.attempts.some(a => a.before || a.sessionKey)) packed.u = state.attempts.map(a => a.before ? [a.sessionKey ?? null, packBookmarks(a.before.bookmarks), packDrafts(a.before.pending), Object.entries(a.before.submitted).map(([key, id]) => [key, attemptIndex.get(id)])] : a.sessionKey ? [a.sessionKey, null, null, null] : null);
@@ -81,7 +84,8 @@ export async function decodeRecords(value, bank) {
     if (bytes.length > LIMIT) invalid();
     const data = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
     if (data?.k !== fingerprint(bank)) throw new Error('这段编码不属于当前题库版本，无法导入。');
-    if (![data.b, data.a, data.d].every(Array.isArray) || data.a.length > 100000 || data.d.length > 72) invalid();
+    const maxDrafts = bank.chapters.length * 4 + WEAK_LIMITS.length;
+    if (![data.b, data.a, data.d].every(Array.isArray) || data.a.length > 100000 || data.d.length > maxDrafts) invalid();
     const state = newState();
     const question = i => {
       if (!Number.isInteger(i) || !bank.questions[i]) invalid();
@@ -101,27 +105,29 @@ export async function decodeRecords(value, bank) {
     state.bookmarks = readBookmarks(data.b);
     for (const row of data.a) {
       if (!Array.isArray(row) || row.length !== 4) invalid();
-      const [m, chapter, at, records] = row;
+      const [m, scope, at, records] = row;
       if (!Number.isInteger(m) || !modes[m] || !Array.isArray(records)) invalid();
       const results = records.map(r => {
         if (!Array.isArray(r) || r.length !== 2) invalid();
         const [i, bits] = r, q = question(i), answer = selected(bits, q), expected = [...q.correct_answer].sort();
         return { questionId: q.id, selected: answer, expected, correct: mask(answer) === mask(expected) };
       });
-      state.attempts.push({ id: uid(), mode: modes[m], chapter, at: iso(at), results });
+      const mode = modes[m];
+      state.attempts.push({ id: uid(), mode, ...unpackScope(mode, scope), at: iso(at), results });
     }
     const readDrafts = rows => {
-      if (!Array.isArray(rows) || rows.length > 72) invalid();
+      if (!Array.isArray(rows) || rows.length > maxDrafts) invalid();
       const drafts = {};
       for (const row of rows) {
       if (!Array.isArray(row) || row.length !== 7) invalid();
-      const [m, chapter, include, at, indices, bits, submitted] = row;
+      const [m, scope, include, at, indices, bits, submitted] = row;
       if (!Number.isInteger(m) || !modes[m] || ![0, 1].includes(include) || !Array.isArray(indices) || !Array.isArray(bits) || indices.length !== bits.length || !Number.isInteger(submitted) || submitted < -1 || submitted >= state.attempts.length) invalid();
       const questionIds = indices.map(i => question(i).id); const answers = {};
       bits.forEach((value, i) => { if (value !== -1) answers[questionIds[i]] = selected(value, question(indices[i])); });
-      const mode = modes[m], key = `${mode}:${chapter}:${include ? 'all' : 'pending'}`;
+      const mode = modes[m], draft = { mode, ...unpackScope(mode, scope), includeResolved: Boolean(include), updatedAt: iso(at), questionIds, answers, submittedAttemptId: submitted === -1 ? null : state.attempts[submitted].id };
+      const key = sessionKey(draft);
       if (Object.hasOwn(drafts, key)) invalid();
-      drafts[key] = { mode, chapter, includeResolved: Boolean(include), updatedAt: iso(at), questionIds, answers, submittedAttemptId: submitted === -1 ? null : state.attempts[submitted].id };
+      drafts[key] = draft;
       }
       return drafts;
     };

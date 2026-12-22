@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { newState, questionPool, grade, submitSession, chapterResults, questionAccuracy, rollbackSubmission, validateState } from '../core.mjs';
+import { WEAK_LIMITS, newState, questionPool, weakQuestionPool, sessionKey, grade, submitSession, chapterResults, questionAccuracy, rollbackSubmission, validateState } from '../core.mjs';
 import { encodeRecords, decodeRecords } from '../migration.mjs';
 
 const bank = JSON.parse(await readFile(new URL('../../题库/全部题目.json', import.meta.url), 'utf8'));
@@ -103,4 +103,55 @@ test('单题正确率汇总各模式的已提交作答，导入与回退后按�
   assert.deepEqual(questionAccuracy(imported), questionAccuracy(state));
   const { state: restored } = rollbackSubmission(imported, bank, imported.attempts.at(-1).id);
   assert.deepEqual(questionAccuracy(restored).get(id), { correct: 0, total: 2 });
+});
+
+test('薄弱题排序跨章节，同正确率时错得更多的题优先，未作答排在末尾', () => {
+  const state = newState();
+  const first = bank.questions[0], second = bank.questions.at(-1), third = bank.questions.at(-2);
+  function record(q, correct) {
+    const answer = correct ? q.correct_answer : [q.options.find(o => !q.correct_answer.includes(o.label))?.label ?? q.correct_answer[0]];
+    submitSession(state, bank, session(state, 'important', q.chapter_number, { [q.id]: answer }, [q.id]), now);
+  }
+  [true, false].forEach(correct => record(first, correct));
+  [true, true, false, false].forEach(correct => record(second, correct));
+  record(third, false);
+  const full = weakQuestionPool(bank, state, bank.questions.length);
+  assert.deepEqual(full.slice(0, 3).map(q => q.id), [third.id, second.id, first.id]);
+  assert.equal(full[3].id, bank.questions[1].id);
+  for (const n of WEAK_LIMITS) assert.deepEqual(weakQuestionPool(bank, state, n), full.slice(0, n));
+});
+
+test('薄弱题提交、迁移和回退保留跨章题序、各档草稿和统计', async () => {
+  const state = newState();
+  const last = bank.questions.at(-1);
+  const oldAttempt = submitSession(state, bank, session(state, 'all', 0), now);
+  submitSession(state, bank, session(state, 'important', last.chapter_number, { [last.id]: last.correct_answer }, [last.id]), now);
+
+  function start(limit) {
+    const questions = weakQuestionPool(bank, state, limit);
+    const draft = { mode: 'weak', chapter: null, limit, includeResolved: false, questionIds: questions.map(q => q.id), answers: Object.fromEntries(questions.map(q => [q.id, q.correct_answer])), updatedAt: now, submittedAttemptId: null };
+    state.drafts[sessionKey(draft)] = draft;
+    return draft;
+  }
+  const top50 = start(50), top75 = start(75), originalOrder = [...top50.questionIds];
+  const first = submitSession(state, bank, top50, later);
+  const second = submitSession(state, bank, top75, later);
+  assert.deepEqual(first.results.map(r => r.questionId), originalOrder);
+  assert.notDeepEqual(weakQuestionPool(bank, state, 50).map(q => q.id), originalOrder);
+  assert.equal(first.before.pending['weak:75'].questionIds.length, 75);
+  assert.equal(second.before.submitted['weak:50'], first.id);
+  assert.equal(chapterResults(state).get(0), oldAttempt);
+
+  const restored = await decodeRecords(await encodeRecords(state, bank), bank);
+  assert.deepEqual(restored.drafts['weak:50'].questionIds, originalOrder);
+  assert.deepEqual(questionAccuracy(restored), questionAccuracy(state));
+  assert.equal(restored.attempts.at(-1).limit, 75);
+  const { state: rolledBack } = rollbackSubmission(restored, bank, restored.attempts.at(-1).id);
+  assert.equal(rolledBack.drafts['weak:75'].submittedAttemptId, null);
+  assert.deepEqual(rolledBack.drafts['weak:50'].questionIds, originalOrder);
+  assert.equal(rolledBack.drafts['weak:50'].submittedAttemptId, restored.attempts.at(-2).id);
+  assert.deepEqual(questionAccuracy(rolledBack).get(last.id), { correct: 2, total: 2 });
+  const wrongLimit = structuredClone(restored);
+  wrongLimit.attempts.at(-1).limit = 100;
+  assert.throws(() => validateState(wrongLimit, bank));
 });

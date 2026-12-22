@@ -1,10 +1,14 @@
 export const STORAGE_KEY = 'xisi-review-v1';
-export const MODES = { all: '全部题目', important: '特别注意', wrong: '错题巩固' };
+export const MODES = { all: '全部题目', important: '特别注意', wrong: '错题巩固', weak: '薄弱题强化' };
+export const WEAK_LIMITS = [50, 75, 100];
 export const uid = () => globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 export const newState = () => ({ version: 1, bookmarks: {}, mistakes: {}, drafts: {}, attempts: [] });
 export const sameAnswer = (a, b) => a.length === b.length && [...a].sort().every((v, i) => v === [...b].sort()[i]);
 const clone = value => JSON.parse(JSON.stringify(value));
-const sessionKey = session => `${session.mode}:${session.chapter}:${session.includeResolved ? 'all' : 'pending'}`;
+export function sessionKey(session) {
+  if (session.mode === 'weak') return `weak:${session.limit}`;
+  return `${session.mode}:${session.chapter}:${session.includeResolved ? 'all' : 'pending'}`;
+}
 
 function checkpoint(state, session) {
   const pending = {}, submitted = {};
@@ -38,6 +42,7 @@ export function submitSession(state, bank, session, now = new Date().toISOString
   if (!questions.length || questions.some(q => !q)) throw new Error('练习题目不完整');
   const results = grade(questions, session.answers);
   const attempt = { id: uid(), mode: session.mode, chapter: session.chapter, at: now, results, sessionKey: sessionKey(session), before: checkpoint(state, session) };
+  if (session.mode === 'weak') attempt.limit = session.limit;
   state.attempts.push(attempt);
   session.submittedAttemptId = attempt.id;
   session.updatedAt = now;
@@ -80,8 +85,24 @@ export function questionAccuracy(state) {
   return byQuestion;
 }
 
+export function weakQuestionPool(bank, state, limit) {
+  const accuracy = questionAccuracy(state);
+  return [...bank.questions].sort((a, b) => {
+    const first = accuracy.get(a.id), second = accuracy.get(b.id);
+    if (first && second) {
+      const rateOrder = first.correct * second.total - second.correct * first.total;
+      const wrongOrder = (second.total - second.correct) - (first.total - first.correct);
+      if (rateOrder || wrongOrder) return rateOrder || wrongOrder;
+    } else if (first || second) {
+      return first ? -1 : 1;
+    }
+    return a.chapter_number - b.chapter_number || a.number - b.number;
+  }).slice(0, limit);
+}
+
 function draftFromAttempt(attempt, key, submitted = true) {
-  return { mode: attempt.mode, chapter: attempt.chapter, includeResolved: key.endsWith(':all'), updatedAt: attempt.at,
+  const scope = attempt.mode === 'weak' ? { chapter: null, limit: attempt.limit } : { chapter: attempt.chapter };
+  return { mode: attempt.mode, ...scope, includeResolved: key.endsWith(':all'), updatedAt: attempt.at,
     questionIds: attempt.results.map(r => r.questionId), answers: Object.fromEntries(attempt.results.filter(r => r.selected.length).map(r => [r.questionId, [...r.selected]])), submittedAttemptId: submitted ? attempt.id : null };
 }
 
@@ -102,10 +123,10 @@ export function rollbackSubmission(input, bank, id) {
     // 旧版记录没有星标快照；保留当前手动标记，只重建提交进度。
     state.bookmarks = { ...input.bookmarks };
     for (const a of state.attempts) {
-      const key = a.sessionKey ?? `${a.mode}:${a.chapter}:pending`;
+      const key = a.sessionKey ?? sessionKey(a);
       state.drafts[key] = draftFromAttempt(a, key);
     }
-    const key = target.sessionKey ?? `${target.mode}:${target.chapter}:pending`;
+    const key = target.sessionKey ?? sessionKey(target);
     state.drafts[key] = draftFromAttempt(target, key, false);
   }
   return { state: validateState(state, bank), exact: Boolean(target.before), removed: input.attempts.length - index };
@@ -132,38 +153,46 @@ export function validateState(input, bank) {
     }
     return result;
   };
-  const validKey = (key, a) => key === `${a.mode}:${a.chapter}:pending` || key === `${a.mode}:${a.chapter}:all`;
+  const validKey = (key, a) => a.mode === 'weak' ? key === sessionKey(a)
+    : key === `${a.mode}:${a.chapter}:pending` || key === `${a.mode}:${a.chapter}:all`;
+  const validScope = (record, size) => record.mode === 'weak'
+    ? record.chapter === null && WEAK_LIMITS.includes(record.limit) && size === Math.min(record.limit, bank.questions.length)
+    : chapter(record.chapter);
+  const inScope = (q, record) => q && (record.mode === 'weak' || q.chapter_number === record.chapter);
   const attemptLookup = new Map();
   const readDrafts = map => {
     if (!object(map)) fail();
     const result = {};
     for (const [key, d] of Object.entries(map)) {
-      if (!object(d) || !validModes.includes(d.mode) || !chapter(d.chapter) || key !== sessionKey(d) || !date(d.updatedAt) || !Array.isArray(d.questionIds) || !object(d.answers) || new Set(d.questionIds).size !== d.questionIds.length) fail();
-      if (d.questionIds.some(id => !qById.has(id) || qById.get(id).chapter_number !== d.chapter)) fail();
+      if (!object(d) || !validModes.includes(d.mode) || key !== sessionKey(d) || !date(d.updatedAt) || !Array.isArray(d.questionIds) || !object(d.answers) || new Set(d.questionIds).size !== d.questionIds.length) fail();
+      if (!validScope(d, d.questionIds.length) || d.questionIds.some(id => !inScope(qById.get(id), d))) fail();
       const resultAnswers = {};
       for (const [id, a] of Object.entries(d.answers)) {
         if (!d.questionIds.includes(id) || !answers(a, qById.get(id)) || (qById.get(id).type === '单选题' && a.length > 1)) fail();
         resultAnswers[id] = [...a];
       }
       const attempt = attemptLookup.get(d.submittedAttemptId);
-      if (d.submittedAttemptId && (!attempt || attempt.mode !== d.mode || attempt.chapter !== d.chapter || !sameAnswer(attempt.results.map(r => r.questionId), d.questionIds))) fail();
+      if (d.submittedAttemptId && (!attempt || !validKey(key, attempt) || !sameAnswer(attempt.results.map(r => r.questionId), d.questionIds))) fail();
+      if (d.mode === 'weak' && attempt && attempt.results.some((r, i) => r.questionId !== d.questionIds[i])) fail();
       result[key] = { mode: d.mode, chapter: d.chapter, includeResolved: Boolean(d.includeResolved), questionIds: [...d.questionIds], answers: resultAnswers, updatedAt: d.updatedAt, submittedAttemptId: d.submittedAttemptId ?? null };
+      if (d.mode === 'weak') result[key].limit = d.limit;
     }
     return result;
   };
   state.bookmarks = readBookmarks(input.bookmarks);
   for (const a of input.attempts) {
-    if (!object(a) || typeof a.id !== 'string' || !a.id || attemptLookup.has(a.id) || !validModes.includes(a.mode) || !chapter(a.chapter) || !date(a.at) || !Array.isArray(a.results) || !a.results.length) fail();
+    if (!object(a) || typeof a.id !== 'string' || !a.id || attemptLookup.has(a.id) || !validModes.includes(a.mode) || !date(a.at) || !Array.isArray(a.results) || !a.results.length || !validScope(a, a.results.length)) fail();
     const ids = new Set();
     const results = a.results.map(r => {
       const q = qById.get(r?.questionId);
-      if (!q || q.chapter_number !== a.chapter || ids.has(q.id) || !answers(r.selected, q) || !answers(r.expected, q) || !sameAnswer(r.expected, q.correct_answer) || r.correct !== sameAnswer(r.selected, r.expected)) fail();
+      if (!inScope(q, a) || ids.has(q.id) || !answers(r.selected, q) || !answers(r.expected, q) || !sameAnswer(r.expected, q.correct_answer) || r.correct !== sameAnswer(r.selected, r.expected)) fail();
       if (q.type === '单选题' && r.selected.length > 1) fail();
       ids.add(q.id);
       return { questionId: q.id, selected: [...r.selected], expected: [...r.expected], correct: r.correct };
     });
     if (a.mode === 'all' && results.length !== bank.questions.filter(q => q.chapter_number === a.chapter).length) fail();
     const result = { id: a.id, mode: a.mode, chapter: a.chapter, at: a.at, results };
+    if (a.mode === 'weak') result.limit = a.limit;
     if (a.sessionKey !== undefined) { if (!validKey(a.sessionKey, a)) fail(); result.sessionKey = a.sessionKey; }
     if (a.before !== undefined) {
       if (!object(a.before) || !object(a.before.submitted)) fail();
