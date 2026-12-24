@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a8212b">
+  <title>微处理器刷题</title>
+  <link rel="stylesheet" href="./review.css">
+  <script defer src="./question-bank.js"></script>
+  <script defer src="./review.js"></script>
+</head>
+<body>
+  <aside class="sidebar" id="chapter-sidebar" aria-label="复习目录">
+    <button type="button" class="rail-toggle" id="rail-toggle" aria-controls="chapter-sidebar" aria-expanded="true" aria-label="收起目录" title="收起目录">‹</button>
+    <button type="button" class="drawer-close" id="drawer-close" aria-label="关闭目录">×</button>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">微</span>
+      <div class="rail-text"><strong>微处理器刷题</strong><small id="bank-summary"></small></div>
+    </div>
+    <nav class="modes" aria-label="复习方式">
+      <button type="button" class="mode" data-mode="all" aria-label="章节练习" aria-pressed="true">
+        <span class="mode-symbol" aria-hidden="true">▤</span><span class="rail-text">章节练习</span><small class="rail-text" id="bank-count"></small>
+      </button>
+      <button type="button" class="mode" data-mode="marked" aria-label="特别注意题目" aria-pressed="false">
+        <span class="mode-symbol" aria-hidden="true">☆</span><span class="rail-text">特别注意</span><small class="rail-text" id="marked-total">0</small>
+      </button>
+    </nav>
+    <p class="sidebar-label"><span class="rail-text">章节目录</span></p>
+    <nav class="chapters" id="chapters" aria-label="章节"></nav>
+    <p class="sidebar-note rail-text" id="sidebar-note"></p>
+  </aside>
+  <button type="button" class="scrim" id="scrim" aria-label="关闭目录" tabindex="-1" hidden></button>
+
+  <div class="main" id="main">
+    <header class="topbar">
+      <button type="button" class="mobile-menu" id="mobile-menu" aria-controls="chapter-sidebar" aria-expanded="false" aria-label="打开章节目录">☰ <span>目录</span></button>
+      <span class="breadcrumb">微处理器原理与接口技术 <span aria-hidden="true">/</span> <strong id="breadcrumb-mode">章节练习</strong></span>
+      <span class="offline">离线题库</span>
+    </header>
+    <main class="content" id="content">
+      <noscript>请在浏览器中启用 JavaScript 后重新打开此页。</noscript>
+    </main>
+  </div>
+</body>
+</html>
